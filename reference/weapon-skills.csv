@@ -1,0 +1,193 @@
+Item,Item ID,Skill,Skill ID
+Pig Slayer,aether:pig_slayer,Fan of Knives,rpg_series:fan_of_knives
+Valkyrie Lance,aether:valkyrie_lance,Thrust,rpg_series:thrust
+Dreadwake,aquamirae:dreadwake,Swift Strikes,rpg_series:swift_strikes
+Jawbreaker,aquamirae:jawbreaker,Swift Strikes,rpg_series:swift_strikes
+Maze Rose,aquamirae:maze_rose,Fan of Knives,rpg_series:fan_of_knives
+Remnant Saber,aquamirae:remnant_saber,Swift Strikes,rpg_series:swift_strikes
+Shatterblade,aquamirae:shatterblade,Cleave,rpg_series:cleave
+Shatterspike,aquamirae:shatterspike,Thrust,rpg_series:thrust
+Tempest Trident,aquamirae:tempest_trident,Impale,rpg_series:impale
+Terrible Blade,aquamirae:terrible_blade,Swipe,rpg_series:swipe
+Terrible Chakram,aquamirae:terrible_chakram,Fan of Knives,rpg_series:fan_of_knives
+Terrible Cleaver,aquamirae:terrible_cleaver,Flurry,rpg_series:flurry
+Terrible Fang,aquamirae:terrible_fang,Swift Strikes,rpg_series:swift_strikes
+Tidepiercer,aquamirae:tidepiercer,Swift Strikes,rpg_series:swift_strikes
+Aeternium Smith Hammer,betterend:aeternium_hammer,Smash,rpg_series:smash
+Diamond Smith Hammer,betterend:diamond_hammer,Smash,rpg_series:smash
+Golden Smith Hammer,betterend:golden_hammer,Smash,rpg_series:smash
+Iron Smith Hammer,betterend:iron_hammer,Smash,rpg_series:smash
+Netherite Smith Hammer,betterend:netherite_hammer,Smash,rpg_series:smash
+Terminite Smith Hammer,betterend:terminite_hammer,Smash,rpg_series:smash
+Thallasium Hammer,betterend:thallasium_hammer,Smash,rpg_series:smash
+Skor Gauntlet,block_factorys_bosses:ice_gauntlet,Burstcrack,more_rpg_classes:burstcrack
+Helvar's Sword,block_factorys_bosses:knight_sword,Flurry,rpg_series:flurry
+Kraken Trident,block_factorys_bosses:kraken_trident,Impale,rpg_series:impale
+Large Sword,block_factorys_bosses:large_sword,Flurry,rpg_series:flurry
+Pirate Saber,block_factorys_bosses:pirate_saber,Swift Strikes,rpg_series:swift_strikes
+Ancient Spear,cataclysm:ancient_spear,Impale,rpg_series:impale
+Astrape,cataclysm:astrape,Impale,rpg_series:impale
+Athame,cataclysm:athame,Fan of Knives,rpg_series:fan_of_knives
+Bulwark of the Flame,cataclysm:bulwark_of_the_flame,Burstcrack,more_rpg_classes:burstcrack
+Ceraunus,cataclysm:ceraunus,Smash,rpg_series:smash
+Coral Bardiche,cataclysm:coral_bardiche,Thrust,rpg_series:thrust
+Coral Spear,cataclysm:coral_spear,Impale,rpg_series:impale
+Gauntlet of Bulwark,cataclysm:gauntlet_of_bulwark,Burstcrack,more_rpg_classes:burstcrack
+Gauntlet of Guard,cataclysm:gauntlet_of_guard,Burstcrack,more_rpg_classes:burstcrack
+Gauntlet of Maelstrom,cataclysm:gauntlet_of_maelstrom,Burstcrack,more_rpg_classes:burstcrack
+Infernal Forge,cataclysm:infernal_forge,Smash,rpg_series:smash
+Khopesh,cataclysm:khopesh,Swift Strikes,rpg_series:swift_strikes
+Meat Shredder,cataclysm:meat_shredder,Smash,rpg_series:smash
+Soul Render,cataclysm:soul_render,Thrust,rpg_series:thrust
+The Annihilator,cataclysm:the_annihilator,Smash,rpg_series:smash
+The Immolator,cataclysm:the_immolator,Smash,rpg_series:smash
+The Incinerator,cataclysm:the_incinerator,Flurry,rpg_series:flurry
+Tidal Claws,cataclysm:tidal_claws,Burstcrack,more_rpg_classes:burstcrack
+Void Forge,cataclysm:void_forge,Smash,rpg_series:smash
+Hellfire Forge,cataclysm_spellbooks:hellfire_forge,Smash,rpg_series:smash
+Monstrous Flamberge,cataclysm_spellbooks:monstrous_flamberge,Flurry,rpg_series:flurry
+Spellstealer,cataclysm_spellbooks:spellstealer,Swipe,rpg_series:swipe
+Cataclysm,discerning_the_eldritch:cataclysm,Swift Strikes,rpg_series:swift_strikes
+Awakened Cataclysm,discerning_the_eldritch:cataclysm_awakened,Swift Strikes,rpg_series:swift_strikes
+Devourer,discerning_the_eldritch:devourer,Swipe,rpg_series:swipe
+Awakened Devourer,discerning_the_eldritch:devourer_awakened,Swipe,rpg_series:swipe
+Forsaken Flamberge,discerning_the_eldritch:forsaken_flamberge,Flurry,rpg_series:flurry
+Mourning Star,discerning_the_eldritch:mourning_star,Smash,rpg_series:smash
+Awakened Mourning Star,discerning_the_eldritch:mourning_star_awakened,Smash,rpg_series:smash
+The Snowgrave,discerning_the_eldritch:snowgrave,Thrust,rpg_series:thrust
+"Ymir, Apothic Eldritch Blade",discerning_the_eldritch:ymir,Swift Strikes,rpg_series:swift_strikes
+Catastrophe,elemental_synergies:catastrophe,Impale,rpg_series:impale
+Excelsior,elemental_synergies:excelsior,Swift Strikes,rpg_series:swift_strikes
+Stormseeker,elemental_synergies:stormseeker,Impale,rpg_series:impale
+Violence,elemental_synergies:violence,Impale,rpg_series:impale
+Cutlass,eternalnether:cutlass,Swift Strikes,rpg_series:swift_strikes
+Astralite Cleaver,hazennstuff:astralite_cleaver,Swift Strikes,rpg_series:swift_strikes
+Beongae,hazennstuff:beongae,Cleave,rpg_series:cleave
+Blade of Grass,hazennstuff:blade_of_grass,Flurry,rpg_series:flurry
+Bountiful Harvest,hazennstuff:bountiful_harvest,Swipe,rpg_series:swipe
+Dawnmaker,hazennstuff:dawnmaker,Flurry,rpg_series:flurry
+Devastator,hazennstuff:devastator_dormant,Whirlwind,rpg_series:whirlwind
+Draconic Splitter,hazennstuff:draconic_splitter,Flurry,rpg_series:flurry
+Excalibur,hazennstuff:excalibur,Flurry,rpg_series:flurry
+Excalibur,hazennstuff:excalibur_divine_gold,Flurry,rpg_series:flurry
+Firebrand,hazennstuff:firebrand,Cleave,rpg_series:cleave
+Hammush,hazennstuff:hammush,Smash,rpg_series:smash
+Excalibur,hazennstuff:hazens_excalibur,Flurry,rpg_series:flurry
+Ice Pike,hazennstuff:ice_pike,Impale,rpg_series:impale
+Ionic Splitter,hazennstuff:ionic_splitter_dormant,Smash,rpg_series:smash
+Ionic Splitter,hazennstuff:ionic_splitter_t1,Flurry,rpg_series:flurry
+Ionic Splitter,hazennstuff:ionic_splitter_t2,Flurry,rpg_series:flurry
+Ionic Splitter,hazennstuff:ionic_splitter_t3,Flurry,rpg_series:flurry
+Legionnaire Warlock Axe,hazennstuff:legionnaire_warlock_axe,Whirlwind,rpg_series:whirlwind
+Light's Bane,hazennstuff:lights_bane,Swift Strikes,rpg_series:swift_strikes
+Magebane,hazennstuff:mage_bane,Flurry,rpg_series:flurry
+Malice,hazennstuff:malice,Swift Strikes,rpg_series:swift_strikes
+Meowmere,hazennstuff:meowmere,Flurry,rpg_series:flurry
+Muramasa,hazennstuff:muramasa,Swipe,rpg_series:swipe
+Night's Edge,hazennstuff:nights_edge,Flurry,rpg_series:flurry
+O' Fortuna,hazennstuff:o_fortuna_dormant,Whirlwind,rpg_series:whirlwind
+Provocation,hazennstuff:provocation_dormant,Swift Strikes,rpg_series:swift_strikes
+Raven's Bane,hazennstuff:ravens_bane,Thrust,rpg_series:thrust
+Skyscorcher,hazennstuff:skyscorcher,Whirlwind,rpg_series:whirlwind
+Soul Reaper,hazennstuff:soul_reaper,Swipe,rpg_series:swipe
+Spectrum,hazennstuff:spectrum,Flurry,rpg_series:flurry
+Starfury,hazennstuff:starfury,Swift Strikes,rpg_series:swift_strikes
+Terraprisma,hazennstuff:terraprisma,Flurry,rpg_series:flurry
+The Devourer,hazennstuff:the_devourer,Flurry,rpg_series:flurry
+Tidal Wave,hazennstuff:tidal_wave,Swift Strikes,rpg_series:swift_strikes
+True Night's Edge,hazennstuff:true_nights_edge,Flurry,rpg_series:flurry
+Umbranova,hazennstuff:umbranova_dormant,Thrust,rpg_series:thrust
+Vampire Knives,hazennstuff:vampire_knives,Fan of Knives,rpg_series:fan_of_knives
+Volcano,hazennstuff:volcano,Flurry,rpg_series:flurry
+War-Flaming Lance,hazennstuff:war_flaming_lance,Thrust,rpg_series:thrust
+Amphithere Macuahuitl,iceandfire:amphithere_macuahuitl,Fan of Knives,rpg_series:fan_of_knives
+Fire Dragonsteel Axe,iceandfire:dragonsteel_fire_axe,Whirlwind,rpg_series:whirlwind
+Fire Dragonsteel Sword,iceandfire:dragonsteel_fire_sword,Flurry,rpg_series:flurry
+Ice Dragonsteel Axe,iceandfire:dragonsteel_ice_axe,Whirlwind,rpg_series:whirlwind
+Ice Dragonsteel Sword,iceandfire:dragonsteel_ice_sword,Flurry,rpg_series:flurry
+Lightning Dragonsteel Axe,iceandfire:dragonsteel_lightning_axe,Whirlwind,rpg_series:whirlwind
+Lightning Dragonsteel Sword,iceandfire:dragonsteel_lightning_sword,Flurry,rpg_series:flurry
+Hippocampus Slapper,iceandfire:hippocampus_slapper,Fan of Knives,rpg_series:fan_of_knives
+Tide Trident,iceandfire:tide_trident,Impale,rpg_series:impale
+Troll's Axe,iceandfire:troll_weapon_axe,Smash,rpg_series:smash
+Troll's Stone Column,iceandfire:troll_weapon_column,Smash,rpg_series:smash
+Troll's Mossy Column,iceandfire:troll_weapon_column_forest,Smash,rpg_series:smash
+Troll's Frosted Col,iceandfire:troll_weapon_column_frost,Smash,rpg_series:smash
+Troll's Tree Trunk,iceandfire:troll_weapon_trunk,Smash,rpg_series:smash
+Troll's Frosted Tree Trunk,iceandfire:troll_weapon_trunk_frost,Smash,rpg_series:smash
+Boreal Blade,irons_spellbooks:boreal_blade,Flurry,rpg_series:flurry
+Hellrazor,irons_spellbooks:hellrazor,Swipe,rpg_series:swipe
+Decrepit Flamberge,irons_spellbooks:keeper_flamberge,Flurry,rpg_series:flurry
+Legionnaire Flamberge,irons_spellbooks:legionnaire_flamberge,Flurry,rpg_series:flurry
+Magehunter,irons_spellbooks:magehunter,Swift Strikes,rpg_series:swift_strikes
+Misery,irons_spellbooks:misery,Thrust,rpg_series:thrust
+Twilight Gale,irons_spellbooks:twilight_gale,Impale,rpg_series:impale
+Anchor Handle,legendary_monsters:anchor_handle,Swift Strikes,rpg_series:swift_strikes
+Dinosaur Bone Club,legendary_monsters:dinosaur_bone_club,Swift Strikes,rpg_series:swift_strikes
+Golden Halberd,legendary_monsters:golden_halbert,Flurry,rpg_series:flurry
+Monstrous Anchor,legendary_monsters:monstrous_anchor,Smash,rpg_series:smash
+Mossy Hammer,legendary_monsters:mossy_hammer,Smash,rpg_series:smash
+The Great Frost,legendary_monsters:the_great_frost,Flurry,rpg_series:flurry
+The Tesseract,legendary_monsters:the_tesseract,Flurry,rpg_series:flurry
+Withered Scythe,legendary_monsters:withered_scythe,Swipe,rpg_series:swipe
+Trident,minecraft:trident,Impale,rpg_series:impale
+Earthrend Gauntlet,mowziesmobs:earthrend_gauntlet,Burstcrack,more_rpg_classes:burstcrack
+Naga Fang Dagger,mowziesmobs:naga_fang_dagger,Fan of Knives,rpg_series:fan_of_knives
+Spear,mowziesmobs:spear,Impale,rpg_series:impale
+Broken Trident,seadwellers:broken_trident,Impale,rpg_series:impale
+Depth Axe,seadwellers:depth_axe,Cleave,rpg_series:cleave
+Arcanethyst,simplyswords:arcanethyst,Thrust,rpg_series:thrust
+Awakened Lichblade,simplyswords:awakened_lichblade,Flurry,rpg_series:flurry
+Bloodwake,simplyswords:bloodwake,Swipe,rpg_series:swipe
+Bramblethorn,simplyswords:bramblethorn,Thrust,rpg_series:thrust
+Caelestis,simplyswords:caelestis,Flurry,rpg_series:flurry
+Chomp'olotl,simplyswords:chompolotl,Fan of Knives,rpg_series:fan_of_knives
+Dawnquiver,simplyswords:dawnquiver,Flurry,rpg_series:flurry
+Decaying relic,simplyswords:decaying_relic,Swipe,rpg_series:swipe
+Diamond Cutlass,simplyswords:diamond_cutlass,Swipe,rpg_series:swipe
+Dormant Relic,simplyswords:dormant_relic,Swift Strikes,rpg_series:swift_strikes
+Dreadwhisper,simplyswords:dreadwhisper,Swipe,rpg_series:swipe
+Emberlash,simplyswords:emberlash,Fan of Knives,rpg_series:fan_of_knives
+Enigma,simplyswords:enigma,Flurry,rpg_series:flurry
+Flamewind,simplyswords:flamewind,Thrust,rpg_series:thrust
+Frostfall,simplyswords:frostfall,Smash,rpg_series:smash
+Gloampiercer,simplyswords:gloampiercer,Impale,rpg_series:impale
+Gold Cutlass,simplyswords:gold_cutlass,Swipe,rpg_series:swipe
+Harbinger,simplyswords:harbinger,Swift Strikes,rpg_series:swift_strikes
+Hearthflame,simplyswords:hearthflame,Ground Slam,rpg_series:ground_slam
+Hiveheart,simplyswords:hiveheart,Ground Slam,rpg_series:ground_slam
+Icewhisper,simplyswords:icewhisper,Thrust,rpg_series:thrust
+Ionbound Stormscale,simplyswords:ionbound_stormscale,Thrust,rpg_series:thrust
+Iron Cutlass,simplyswords:iron_cutlass,Swipe,rpg_series:swipe
+Livyatan,simplyswords:livyatan,Swipe,rpg_series:swipe
+Mjolnir,simplyswords:mjolnir,Fan of Knives,rpg_series:fan_of_knives
+Molten Edge,simplyswords:molten_edge,Swipe,rpg_series:swipe
+Netherite Cutlass,simplyswords:netherite_cutlass,Swipe,rpg_series:swipe
+Ribboncleaver,simplyswords:ribboncleaver,Flurry,rpg_series:flurry
+Riftmane,simplyswords:riftmane,Flurry,rpg_series:flurry
+Righteous Relic,simplyswords:righteous_relic,Swift Strikes,rpg_series:swift_strikes
+Runic Cutlass,simplyswords:runic_cutlass,Swipe,rpg_series:swipe
+Shadowsting,simplyswords:shadowsting,Thrust,rpg_series:thrust
+Slumbering Lichblade,simplyswords:slumbering_lichblade,Flurry,rpg_series:flurry
+Soulkeeper,simplyswords:soulkeeper,Ground Slam,rpg_series:ground_slam
+Soul Pyre,simplyswords:soulpyre,Whirlwind,rpg_series:whirlwind
+Soulrender,simplyswords:soulrender,Swipe,rpg_series:swipe
+Soulstalker,simplyswords:soulstalker,Swipe,rpg_series:swipe
+Soulstealer,simplyswords:soulstealer,Fan of Knives,rpg_series:fan_of_knives
+Star's Edge,simplyswords:stars_edge,Swift Strikes,rpg_series:swift_strikes
+Stormbringer,simplyswords:stormbringer,Swift Strikes,rpg_series:swift_strikes
+Storm's Edge,simplyswords:storms_edge,Swift Strikes,rpg_series:swift_strikes
+Stormscale,simplyswords:stormscale,Thrust,rpg_series:thrust
+Sunfire,simplyswords:sunfire,Swift Strikes,rpg_series:swift_strikes
+Sword on a Stick,simplyswords:sword_on_a_stick,Impale,rpg_series:impale
+Tainted Relic,simplyswords:tainted_relic,Swift Strikes,rpg_series:swift_strikes
+Tempest,simplyswords:tempest,Fan of Knives,rpg_series:fan_of_knives
+The Devourer,simplyswords:the_devourer,Flurry,rpg_series:flurry
+Thunderbrand,simplyswords:thunderbrand,Thrust,rpg_series:thrust
+Twisted Blade,simplyswords:twisted_blade,Flurry,rpg_series:flurry
+Waking Lichblade,simplyswords:waking_lichblade,Flurry,rpg_series:flurry
+Waxweaver,simplyswords:waxweaver,Flurry,rpg_series:flurry
+Whisperwind,simplyswords:whisperwind,Swipe,rpg_series:swipe
+Wickpiercer,simplyswords:wickpiercer,Impale,rpg_series:impale
+Wraithfang,simplyswords:wraithfang,Swipe,rpg_series:swipe
+Wraithmaw,simplyswords:wraithmaw,Swipe,rpg_series:swipe

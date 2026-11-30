@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Multiplayer setup, updates and troubleshooting.">
+<meta name="theme-color" content="#11121b">
+<title>Server and troubleshooting · Raven High Fantasy Wiki</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="crest" aria-hidden="true"><b>R</b></span><span class="brand-name">Raven High Fantasy</span></a>
+<div class="header-actions">
+<button type="button" class="search-trigger" aria-label="Search wiki"><span class="mag" aria-hidden="true">⌕</span><span>Search wiki</span><kbd>Ctrl K</kbd></button>
+<a class="locale" href="ru/start.html" aria-label="Read in Russian">RU</a>
+<button type="button" class="menu-toggle" aria-controls="sidebar" aria-expanded="false">Menu</button>
+</div>
+</header>
+<div class="shell">
+<aside class="sidebar" id="sidebar"><nav aria-label="Wiki pages"><a class="side-link" href="index.html"><span class="side-icon" aria-hidden="true">⌂</span>Wiki home</a><p class="nav-heading">Player guides</p><a class="side-link" href="getting-started.html"><span class="side-icon" aria-hidden="true">✧</span>Getting started</a><a class="side-link" href="progression.html"><span class="side-icon" aria-hidden="true">◇</span>Progression</a><a class="side-link" href="weapons.html"><span class="side-icon" aria-hidden="true">⚔</span>Weapons</a><a class="side-link" href="tools.html"><span class="side-icon" aria-hidden="true">⛏</span>Tools &amp; supplies</a><a class="side-link" href="armor.html"><span class="side-icon" aria-hidden="true">⬟</span>Armor &amp; upgrades</a><a class="side-link" href="curios.html"><span class="side-icon" aria-hidden="true">◉</span>Curios &amp; artifacts</a><a class="side-link" href="magic.html"><span class="side-icon" aria-hidden="true">✦</span>Magic &amp; spellcasting</a><a class="side-link" href="combat.html"><span class="side-icon" aria-hidden="true">⟡</span>Combat &amp; runes</a><a class="side-link" href="exploration.html"><span class="side-icon" aria-hidden="true">◈</span>Exploration &amp; quests</a><a class="side-link" href="server.html" aria-current="page"><span class="side-icon" aria-hidden="true">▤</span>Server guide</a><p class="nav-heading">Reference</p><a class="side-link" href="reference/classes-and-schools.html"><span class="side-icon" aria-hidden="true">♜</span>Classes &amp; schools</a><a class="side-link" href="reference/spell-studies.html"><span class="side-icon" aria-hidden="true">✦</span>Spell Studies</a><a class="side-link" href="reference/atlas-tree.html"><span class="side-icon" aria-hidden="true">◇</span>Atlas nodes</a><a class="side-link" href="reference/weapon-skills.html"><span class="side-icon" aria-hidden="true">⚔</span>Weapon skill lookup</a><a class="side-link" href="reference/mods.html"><span class="side-icon" aria-hidden="true">▤</span>Mod inventory</a><a class="side-link" href="sources.html"><span class="side-icon" aria-hidden="true">☷</span>Sources &amp; coverage</a><p class="nav-heading">Русский</p><a class="side-link" href="ru/start.html"><span class="side-icon" aria-hidden="true">✧</span>Краткое руководство</a><a class="side-link" href="ru/progression.html"><span class="side-icon" aria-hidden="true">◇</span>Прогрессия</a><a class="side-link" href="ru/equipment.html"><span class="side-icon" aria-hidden="true">⬟</span>Экипировка</a><a class="side-link" href="reference/spell-studies-ru.html"><span class="side-icon" aria-hidden="true">✦</span>Изучение заклинаний</a></nav></aside>
+<main class="content" id="main">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Wiki</a><span aria-hidden="true">/</span><span>Player guides</span></nav>
+<header class="article-head"><h1>Server and troubleshooting</h1></header>
+<div class="reading">
+<article class="article"><h2 id="deploy-and-update">Deploy and update</h2>
+<p>Use the matching server bundle and Java 21. Back up the world, configs and player data before swapping mod versions. On a hosted service, use its panel to start and stop the server. Apply server-specific hotfixes and check the loaded NeoForge version in the log. Keep mod and config changes together with the build they were intended for.</p>
+<p>When a player sees <strong>channel missing on server</strong>, compare both sides’ versions of the named mod and any other IDs from the disconnect screen. For example, a missing Recolor channel points at the two sides having different Recolor installations. Use the matching client and server releases and the startup logs to confirm.</p>
+<h2 id="distant-horizons-and-living-horizon">Distant Horizons and Living Horizon</h2>
+<p>Distant Horizons adds lower-detail terrain outside normal chunk view. Server support can supply distant terrain and run generation. Scheduling large generation workloads during quiet hours gives players more server resources while online. Living Horizon is a separate feature for distant entity visibility. Use the matching client and server release when testing it, and confirm which entity types and ranges your configuration exposes.</p>
+<h2 id="death-and-respawn">Death and respawn</h2>
+<p>Hardcore Revival can put a player into a knockout state. Allies can rescue them while the timer is still active. The normal death screen appears when rescue fails. If the screen responds to keys but clicking fails, try <strong>Tab</strong> to focus <strong>Respawn</strong>, then <strong>Enter</strong>.</p>
+<p>For a total client freeze, capture a Java thread dump before closing the process if possible. In the documented incident, two dumps showed the render thread repeatedly in Neo Magic Circles 1.0.2. The add-on was disabled locally as a workaround. The hosted server stayed up. A successful respawn with this workaround still needs an in-game check.</p>
+<p><strong>What Hit Me?</strong> can provide a server-side chat recap after the JAR loads at startup. Use <strong>/whm</strong> for recent damage or <strong>/whm last</strong> for the last death. The optional client panel shows a graphical recap. On the snapshot date, the server upload was verified and activation still needed a restart check.</p>
+<h2 id="diagnose-slow-joins-and-crashes">Diagnose slow joins and crashes</h2>
+<ol>
+<li>Note the time you click Join and the time the HUD and controls become usable.</li>
+<li>Check the client’s <code>logs/latest.log</code> and the server log at the same timestamp. Save a copy before restarting.</li>
+<li>Separate connection and registry handshake from recipe/JEI sync and the first terrain load. Each shows up at a different point in the logs.</li>
+<li>For a loader dependency error, read the named mod, required range, and installed version. Apply the matching pack dependency files before changing unrelated mods.</li>
+<li>For a repeatable crash, keep the crash report and the smallest trigger you can describe, such as opening an item tooltip or joining a specific world.</li>
+</ol>
+<p>Upstream references include <a href="https://www.curseforge.com/minecraft/mc-mods/what-hit-me">What Hit Me?</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/neo-magic-circles-isas-addon">Neo Magic Circles</a>.</p></article>
+<aside class="toc" aria-label="On this page"><div class="section-label">On this page</div><a href="#deploy-and-update">Deploy and update</a><a href="#distant-horizons-and-living-horizon">Distant Horizons and Living Horizon</a><a href="#death-and-respawn">Death and respawn</a><a href="#diagnose-slow-joins-and-crashes">Diagnose slow joins and crashes</a></aside>
+</div>
+<footer class="footer"><span>Raven High Fantasy · Add-on Test edition</span><a href="sources.html">Sources &amp; coverage</a></footer>
+</main>
+</div>
+<dialog id="wiki-search" aria-label="Search the wiki">
+<div class="dialog-head"><input type="search" id="query" aria-label="Search query" placeholder="Search the wiki…" autocomplete="off"><button type="button" class="dialog-close" aria-label="Close search">Esc</button></div>
+<div class="search-results" id="results" aria-live="polite"></div>
+</dialog>
+</body>
+</html>

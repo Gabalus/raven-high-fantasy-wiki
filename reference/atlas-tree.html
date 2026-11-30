@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Search nodes and explore the connected Atlas map.">
+<meta name="theme-color" content="#11121b">
+<title>Atlas passive tree · Raven High Fantasy Wiki</title>
+<link rel="stylesheet" href="../style.css">
+<script defer src="../search-index.js"></script>
+<script defer src="../wiki.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+<a class="brand" href="../index.html"><span class="crest" aria-hidden="true"><b>R</b></span><span class="brand-name">Raven High Fantasy</span></a>
+<div class="header-actions">
+<button type="button" class="search-trigger" aria-label="Search wiki"><span class="mag" aria-hidden="true">⌕</span><span>Search wiki</span><kbd>Ctrl K</kbd></button>
+<a class="locale" href="../ru/start.html" aria-label="Read in Russian">RU</a>
+<button type="button" class="menu-toggle" aria-controls="sidebar" aria-expanded="false">Menu</button>
+</div>
+</header>
+<div class="shell">
+<aside class="sidebar" id="sidebar"><nav aria-label="Wiki pages"><a class="side-link" href="../index.html"><span class="side-icon" aria-hidden="true">⌂</span>Wiki home</a><p class="nav-heading">Player guides</p><a class="side-link" href="../getting-started.html"><span class="side-icon" aria-hidden="true">✧</span>Getting started</a><a class="side-link" href="../progression.html"><span class="side-icon" aria-hidden="true">◇</span>Progression</a><a class="side-link" href="../weapons.html"><span class="side-icon" aria-hidden="true">⚔</span>Weapons</a><a class="side-link" href="../tools.html"><span class="side-icon" aria-hidden="true">⛏</span>Tools &amp; supplies</a><a class="side-link" href="../armor.html"><span class="side-icon" aria-hidden="true">⬟</span>Armor &amp; upgrades</a><a class="side-link" href="../curios.html"><span class="side-icon" aria-hidden="true">◉</span>Curios &amp; artifacts</a><a class="side-link" href="../magic.html"><span class="side-icon" aria-hidden="true">✦</span>Magic &amp; spellcasting</a><a class="side-link" href="../combat.html"><span class="side-icon" aria-hidden="true">⟡</span>Combat &amp; runes</a><a class="side-link" href="../exploration.html"><span class="side-icon" aria-hidden="true">◈</span>Exploration &amp; quests</a><a class="side-link" href="../server.html"><span class="side-icon" aria-hidden="true">▤</span>Server guide</a><p class="nav-heading">Reference</p><a class="side-link" href="../reference/classes-and-schools.html"><span class="side-icon" aria-hidden="true">♜</span>Classes &amp; schools</a><a class="side-link" href="../reference/spell-studies.html"><span class="side-icon" aria-hidden="true">✦</span>Spell Studies</a><a class="side-link" href="../reference/atlas-tree.html" aria-current="page"><span class="side-icon" aria-hidden="true">◇</span>Atlas nodes</a><a class="side-link" href="../reference/weapon-skills.html"><span class="side-icon" aria-hidden="true">⚔</span>Weapon skill lookup</a><a class="side-link" href="../reference/mods.html"><span class="side-icon" aria-hidden="true">▤</span>Mod inventory</a><a class="side-link" href="../sources.html"><span class="side-icon" aria-hidden="true">☷</span>Sources &amp; coverage</a><p class="nav-heading">Русский</p><a class="side-link" href="../ru/start.html"><span class="side-icon" aria-hidden="true">✧</span>Краткое руководство</a><a class="side-link" href="../ru/progression.html"><span class="side-icon" aria-hidden="true">◇</span>Прогрессия</a><a class="side-link" href="../ru/equipment.html"><span class="side-icon" aria-hidden="true">⬟</span>Экипировка</a><a class="side-link" href="../reference/spell-studies-ru.html"><span class="side-icon" aria-hidden="true">✦</span>Изучение заклинаний</a></nav></aside>
+<main class="content" id="main">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Wiki</a><span aria-hidden="true">/</span><span>Reference</span></nav>
+<header class="article-head"><h1>Atlas passive tree</h1></header>
+
+<section class="atlas-tool" aria-label="Atlas explorer" hidden>
+<div class="atlas-heading">
+  <div><p class="eyebrow">Passive Skill Tree</p><h2>Explore the Atlas</h2></div>
+  <div class="atlas-actions" aria-label="Map controls">
+    <button type="button" data-zoom="-1" aria-label="Zoom out">−</button>
+    <button type="button" data-zoom="1" aria-label="Zoom in">+</button>
+    <button type="button" id="atlas-fit">Fit map</button>
+  </div>
+</div>
+<p class="atlas-help">Drag to pan. Select a node on the map or in the results to read its bonuses and follow its links.</p>
+<div class="atlas-filters">
+  <label>Search nodes<input id="atlas-search" type="search" placeholder="Name, region, or bonus"></label>
+  <label>Region<select id="atlas-region"><option value="">All regions</option></select></label>
+  <label>Node type<select id="atlas-type"><option value="">All types</option></select></label>
+</div>
+<div class="atlas-grid">
+  <div class="atlas-map">
+    <canvas id="atlas-canvas" aria-label="Atlas map. Browse and select nodes using the adjacent results."></canvas>
+    <div class="atlas-legend"><span><i class="dot start"></i>Start</span><span><i class="dot keystone"></i>Keystone</span><span><i class="dot notable"></i>Notable</span><span><i class="dot minor"></i>Minor</span></div>
+  </div>
+  <div class="atlas-side">
+    <p id="atlas-count" class="atlas-count" aria-live="polite"></p>
+    <ul id="atlas-results" class="atlas-results" aria-label="Matching nodes"></ul>
+    <div class="atlas-paging"><button id="atlas-prev" type="button">Previous</button><span id="atlas-page"></span><button id="atlas-next" type="button">Next</button></div>
+  </div>
+</div>
+<div class="atlas-detail" id="atlas-detail" aria-live="polite">Select a node to see its bonuses and links.</div>
+</section>
+<p id="atlas-unavailable" hidden>The interactive Atlas could not load. The node CSV remains available below.</p>
+
+<script defer src="atlas-data.js"></script>
+<script defer src="../atlas.js"></script>
+<div class="reading">
+<article class="article"><p>The installed main tree contains <strong>2,028 nodes</strong> and <strong>6 starting points</strong>.</p>
+<p>Use the map to inspect links, or search and select a node from the keyboard-accessible results. Select a connected node to follow its link. The map shows the saved graph and bonus conditions. The in-game tree determines which nodes you can buy.</p>
+<h2 id="regional-starts">Regional starts</h2>
+<ul>
+<li><code>raven_passives:marksman/1</code></li>
+<li><code>raven_passives:relic_hunter/1</code></li>
+<li><code>raven_passives:spellcraft/1</code></li>
+<li><code>raven_passives:vanguard/1</code></li>
+<li><code>raven_passives:warden/1</code></li>
+<li><code>raven_passives:wayfarer/1</code></li>
+</ul>
+<h2 id="node-inventory">Node inventory</h2>
+<p><a href="atlas-nodes.csv" download>Download the node index (CSV)</a>. Each row includes the saved node ID and coordinates.
+Use the in-game tree to check the purchase rules and effective route costs.</p></article>
+<aside class="toc" aria-label="On this page"><div class="section-label">On this page</div><a href="#regional-starts">Regional starts</a><a href="#node-inventory">Node inventory</a></aside>
+</div>
+<footer class="footer"><span>Raven High Fantasy · Add-on Test edition</span><a href="../sources.html">Sources &amp; coverage</a></footer>
+</main>
+</div>
+<dialog id="wiki-search" aria-label="Search the wiki">
+<div class="dialog-head"><input type="search" id="query" aria-label="Search query" placeholder="Search the wiki…" autocomplete="off"><button type="button" class="dialog-close" aria-label="Close search">Esc</button></div>
+<div class="search-results" id="results" aria-live="polite"></div>
+</dialog>
+</body>
+</html>

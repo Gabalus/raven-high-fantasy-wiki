@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="See what the wiki covers and where the details came from.">
+<meta name="theme-color" content="#11121b">
+<title>Sources and coverage · Raven High Fantasy Wiki</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="search-index.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="crest" aria-hidden="true"><b>R</b></span><span class="brand-name">Raven High Fantasy</span></a>
+<div class="header-actions">
+<button type="button" class="search-trigger" aria-label="Search wiki"><span class="mag" aria-hidden="true">⌕</span><span>Search wiki</span><kbd>Ctrl K</kbd></button>
+<a class="locale" href="ru/start.html" aria-label="Read in Russian">RU</a>
+<button type="button" class="menu-toggle" aria-controls="sidebar" aria-expanded="false">Menu</button>
+</div>
+</header>
+<div class="shell">
+<aside class="sidebar" id="sidebar"><nav aria-label="Wiki pages"><a class="side-link" href="index.html"><span class="side-icon" aria-hidden="true">⌂</span>Wiki home</a><p class="nav-heading">Player guides</p><a class="side-link" href="getting-started.html"><span class="side-icon" aria-hidden="true">✧</span>Getting started</a><a class="side-link" href="progression.html"><span class="side-icon" aria-hidden="true">◇</span>Progression</a><a class="side-link" href="weapons.html"><span class="side-icon" aria-hidden="true">⚔</span>Weapons</a><a class="side-link" href="tools.html"><span class="side-icon" aria-hidden="true">⛏</span>Tools &amp; supplies</a><a class="side-link" href="armor.html"><span class="side-icon" aria-hidden="true">⬟</span>Armor &amp; upgrades</a><a class="side-link" href="curios.html"><span class="side-icon" aria-hidden="true">◉</span>Curios &amp; artifacts</a><a class="side-link" href="magic.html"><span class="side-icon" aria-hidden="true">✦</span>Magic &amp; spellcasting</a><a class="side-link" href="combat.html"><span class="side-icon" aria-hidden="true">⟡</span>Combat &amp; runes</a><a class="side-link" href="exploration.html"><span class="side-icon" aria-hidden="true">◈</span>Exploration &amp; quests</a><a class="side-link" href="server.html"><span class="side-icon" aria-hidden="true">▤</span>Server guide</a><p class="nav-heading">Reference</p><a class="side-link" href="reference/classes-and-schools.html"><span class="side-icon" aria-hidden="true">♜</span>Classes &amp; schools</a><a class="side-link" href="reference/spell-studies.html"><span class="side-icon" aria-hidden="true">✦</span>Spell Studies</a><a class="side-link" href="reference/atlas-tree.html"><span class="side-icon" aria-hidden="true">◇</span>Atlas nodes</a><a class="side-link" href="reference/weapon-skills.html"><span class="side-icon" aria-hidden="true">⚔</span>Weapon skill lookup</a><a class="side-link" href="reference/mods.html"><span class="side-icon" aria-hidden="true">▤</span>Mod inventory</a><a class="side-link" href="sources.html" aria-current="page"><span class="side-icon" aria-hidden="true">☷</span>Sources &amp; coverage</a><p class="nav-heading">Русский</p><a class="side-link" href="ru/start.html"><span class="side-icon" aria-hidden="true">✧</span>Краткое руководство</a><a class="side-link" href="ru/progression.html"><span class="side-icon" aria-hidden="true">◇</span>Прогрессия</a><a class="side-link" href="ru/equipment.html"><span class="side-icon" aria-hidden="true">⬟</span>Экипировка</a><a class="side-link" href="reference/spell-studies-ru.html"><span class="side-icon" aria-hidden="true">✦</span>Изучение заклинаний</a></nav></aside>
+<main class="content" id="main">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Wiki</a><span aria-hidden="true">/</span><span>Reference</span></nav>
+<header class="article-head"><h1>Sources and coverage</h1></header>
+<div class="reading">
+<article class="article"><p>The equipment and progression pages were updated against the local Prism test copy on <strong>30 November 2026</strong>. The dimension list comes from an earlier hosted server log. A world can override pack recipes or configuration, and gameplay combinations require separate testing. The current Atlas registry and node definitions both contain 2,028 nodes.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable reference table"><table>
+<thead>
+<tr>
+<th>Documentation</th>
+<th>Owning source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Default of this profile’s controls</td>
+<td><code>options.txt</code></td>
+</tr>
+<tr>
+<td>Chapters and rune guide</td>
+<td><code>config/ftbquests/quests/lang/en_us.snbt</code> and <code>ru_ru.snbt</code></td>
+</tr>
+<tr>
+<td>Main tree</td>
+<td><code>config/paxi/datapacks/raven_passive_tree.zip</code> and <code>config/skilltree-common.toml</code></td>
+</tr>
+<tr>
+<td>Raven classes, school feats and Spell Studies</td>
+<td>Installed Raven DnD Origins and Raven Ascendancy JAR data and language files</td>
+</tr>
+<tr>
+<td>Frontier check and dummy Rage</td>
+<td><code>atlas-build/frontier-level-fix/WorldTierCharacterLevelMixin.java</code> and <code>atlas-build/dummy-rage/src/DummyRageMixin.java</code></td>
+</tr>
+<tr>
+<td>Existing integration design and verification notes</td>
+<td><code>atlas-build/continuation-handoff/HANDOFF.md</code></td>
+</tr>
+<tr>
+<td>Mod inventory</td>
+<td>Local <code>mods</code> files, with SHA-256 digests</td>
+</tr>
+<tr>
+<td>Character levels and story bands</td>
+<td>Raven Core <code>LevelingUtils</code> and <code>StoryLevelGate</code>, the Just Leveling Fork config and the FTB Leveling quest</td>
+</tr>
+<tr>
+<td>Apotheosis levels and upgrades</td>
+<td>Installed <code>config/apotheosis/raven_apoth.cfg</code>, Raven Apotheosis, and Apotheosis JAR data</td>
+</tr>
+<tr>
+<td>Weapon lookup and socket guide</td>
+<td><code>config/raven_core/weapon_skills.json</code>, installed spell translations, and Simply Swords’ embedded Gem Socketing guide</td>
+</tr>
+<tr>
+<td>Starter items, pendants and healing recipe</td>
+<td>Raven DnD Origins starter kit, Raven Ascendancy recipe data, and Raven Core recipe data</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="expansion-checklist">Expansion checklist</h2>
+<ul>
+<li>Add full race and subclass walkthroughs, including feature unlock levels, character XP sources and recommended early paths.</li>
+<li>Map the complete main tree and each subclass’s Ascendancy, with screenshots and legal point paths checked in game.</li>
+<li>Build school and spell indexes across Iron’s, Spell Engine, Witcher Signs and installed addons. Mark wheel integration per spell where it has been tested.</li>
+<li>Catalogue traits, boss encounters, dimension entrances, gear and survival systems. Verify progression and resistances before publishing numerical claims.</li>
+<li>Complete Russian translations, add screenshots and establish a release-by-release changelog.</li>
+</ul>
+<p>To refresh the generated reference pages, run <code>python wiki/build_reference.py</code> from the profile directory. The script reads installed JARs and writes reference files inside the wiki. Review changes to the generated pages after every pack update.</p></article>
+<aside class="toc" aria-label="On this page"><div class="section-label">On this page</div><a href="#expansion-checklist">Expansion checklist</a></aside>
+</div>
+<footer class="footer"><span>Raven High Fantasy · Add-on Test edition</span><a href="sources.html">Sources &amp; coverage</a></footer>
+</main>
+</div>
+<dialog id="wiki-search" aria-label="Search the wiki">
+<div class="dialog-head"><input type="search" id="query" aria-label="Search query" placeholder="Search the wiki…" autocomplete="off"><button type="button" class="dialog-close" aria-label="Close search">Esc</button></div>
+<div class="search-results" id="results" aria-live="polite"></div>
+</dialog>
+</body>
+</html>

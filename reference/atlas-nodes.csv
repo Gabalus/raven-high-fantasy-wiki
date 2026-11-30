@@ -1,0 +1,2029 @@
+﻿Node ID,Title,Starting point,X,Y
+raven_passives:crossing/marksman,Crossroads,False,110.0,190.53
+raven_passives:crossing/relic_hunter,Crossroads,False,-110.0,-190.53
+raven_passives:crossing/spellcraft,Crossroads,False,220.0,-0.0
+raven_passives:crossing/vanguard,Crossroads,False,110.0,-190.53
+raven_passives:crossing/warden,Crossroads,False,-220.0,0.0
+raven_passives:crossing/wayfarer,Crossroads,False,-110.0,190.53
+raven_passives:marksman/1,Marksman,True,65.82,38.0
+raven_passives:marksman/2,Steady Aim,False,99.59,57.5
+raven_passives:marksman/3,Breathe Out,False,135.1,78.0
+raven_passives:marksman/4,Follow Through,False,171.47,99.0
+raven_passives:marksman/5,Dead Center,False,210.44,121.5
+raven_passives:marksman/6,Stand and Aim,False,254.61,147.0
+raven_passives:marksman/7,Light Gear,False,115.97,113.14
+raven_passives:marksman/8,Reposition,False,146.07,149.0
+raven_passives:marksman/9,Skirmisher,False,180.58,171.23
+raven_passives:marksman/bowyer/1/1,Patch Up · Briarpost Bowyer,False,483.93,200.45
+raven_passives:marksman/bowyer/1/10,Reforge · Briarpost Bowyer,False,713.42,295.51
+raven_passives:marksman/bowyer/1/11,Briarpost Bowyer,False,629.28,263.45
+raven_passives:marksman/bowyer/1/12,Held Breath · Briarpost Bowyer,False,741.69,307.22
+raven_passives:marksman/bowyer/1/2,Loose · Briarpost Bowyer,False,528.72,191.84
+raven_passives:marksman/bowyer/1/3,True Flight · Briarpost Bowyer,False,576.99,189.57
+raven_passives:marksman/bowyer/1/4,Refit · Briarpost Bowyer,False,637.26,200.09
+raven_passives:marksman/bowyer/1/5,Read the Wind · Briarpost Bowyer,False,669.57,237.75
+raven_passives:marksman/bowyer/1/6,Recover · Briarpost Bowyer,False,522.26,240.16
+raven_passives:marksman/bowyer/1/7,Rebind · Briarpost Bowyer,False,572.25,275.31
+raven_passives:marksman/bowyer/1/8,Temper · Briarpost Bowyer,False,610.03,312.38
+raven_passives:marksman/bowyer/1/9,New Fletching · Briarpost Bowyer,False,652.71,301.58
+raven_passives:marksman/bowyer/2/1,Patch Up · Foxhill Bowyer,False,824.83,341.66
+raven_passives:marksman/bowyer/2/10,Reforge · Foxhill Bowyer,False,1060.97,439.47
+raven_passives:marksman/bowyer/2/11,Marked Quarry,False,978.33,399.12
+raven_passives:marksman/bowyer/2/12,Held Breath · Foxhill Bowyer,False,1082.61,448.43
+raven_passives:marksman/bowyer/2/2,Loose · Foxhill Bowyer,False,881.87,313.14
+raven_passives:marksman/bowyer/2/3,True Flight · Foxhill Bowyer,False,943.1,316.61
+raven_passives:marksman/bowyer/2/4,Refit · Foxhill Bowyer,False,1002.76,332.69
+raven_passives:marksman/bowyer/2/5,Fletcher's Ledger,False,1037.65,388.06
+raven_passives:marksman/bowyer/2/6,Recover · Foxhill Bowyer,False,846.65,402.86
+raven_passives:marksman/bowyer/2/7,Rebind · Foxhill Bowyer,False,891.89,445.01
+raven_passives:marksman/bowyer/2/8,Temper · Foxhill Bowyer,False,947.32,461.25
+raven_passives:marksman/bowyer/2/9,New Fletching · Foxhill Bowyer,False,1009.78,460.03
+raven_passives:marksman/bowyer/3/1,Patch Up · Hartwood Bowyer,False,1165.75,482.87
+raven_passives:marksman/bowyer/3/10,Reforge · Hartwood Bowyer,False,1397.41,582.1
+raven_passives:marksman/bowyer/3/11,Hartwood Bowyer,False,1317.08,545.55
+raven_passives:marksman/bowyer/3/12,Held Breath · Hartwood Bowyer,False,1423.51,589.64
+raven_passives:marksman/bowyer/3/2,Loose · Hartwood Bowyer,False,1211.71,447.74
+raven_passives:marksman/bowyer/3/3,True Flight · Hartwood Bowyer,False,1273.05,427.85
+raven_passives:marksman/bowyer/3/4,Refit · Hartwood Bowyer,False,1313.65,474.67
+raven_passives:marksman/bowyer/3/5,Read the Wind · Hartwood Bowyer,False,1373.49,481.09
+raven_passives:marksman/bowyer/3/6,Recover · Hartwood Bowyer,False,1183.36,539.61
+raven_passives:marksman/bowyer/3/7,Rebind · Hartwood Bowyer,False,1215.38,594.99
+raven_passives:marksman/bowyer/3/8,Temper · Hartwood Bowyer,False,1275.04,596.07
+raven_passives:marksman/bowyer/3/9,New Fletching · Hartwood Bowyer,False,1316.92,631.74
+raven_passives:marksman/bowyer/4/1,Patch Up · Hawkgate Bowyer,False,1506.67,624.08
+raven_passives:marksman/bowyer/4/10,Reforge · Hawkgate Bowyer,False,1736.16,719.14
+raven_passives:marksman/bowyer/4/11,Hawkgate Bowyer,False,1651.23,688.99
+raven_passives:marksman/bowyer/4/12,Held Breath · Hawkgate Bowyer,False,1764.43,730.85
+raven_passives:marksman/bowyer/4/2,Loose · Hawkgate Bowyer,False,1559.91,594.62
+raven_passives:marksman/bowyer/4/3,True Flight · Hawkgate Bowyer,False,1614.27,576.9
+raven_passives:marksman/bowyer/4/4,Refit · Hawkgate Bowyer,False,1677.76,579.28
+raven_passives:marksman/bowyer/4/5,Read the Wind · Hawkgate Bowyer,False,1703.1,634.81
+raven_passives:marksman/bowyer/4/6,Recover · Hawkgate Bowyer,False,1537.44,681.74
+raven_passives:marksman/bowyer/4/7,Rebind · Hawkgate Bowyer,False,1583.47,726.11
+raven_passives:marksman/bowyer/4/8,Temper · Hawkgate Bowyer,False,1615.44,776.56
+raven_passives:marksman/bowyer/4/9,New Fletching · Hawkgate Bowyer,False,1666.74,745.92
+raven_passives:marksman/bowyer/5/1,Patch Up · Cloudperch Bowyer,False,1847.57,765.29
+raven_passives:marksman/bowyer/5/10,Reforge · Cloudperch Bowyer,False,2083.72,863.1
+raven_passives:marksman/bowyer/5/11,Cloudperch Bowyer,False,2001.34,822.1
+raven_passives:marksman/bowyer/5/12,Held Breath · Cloudperch Bowyer,False,2105.33,872.06
+raven_passives:marksman/bowyer/5/2,Loose · Cloudperch Bowyer,False,1907.05,730.16
+raven_passives:marksman/bowyer/5/3,True Flight · Cloudperch Bowyer,False,1968.9,731.59
+raven_passives:marksman/bowyer/5/4,Refit · Cloudperch Bowyer,False,2028.61,747.44
+raven_passives:marksman/bowyer/5/5,Read the Wind · Cloudperch Bowyer,False,2061.98,807.55
+raven_passives:marksman/bowyer/5/6,Recover · Cloudperch Bowyer,False,1866.45,832.88
+raven_passives:marksman/bowyer/5/7,Rebind · Cloudperch Bowyer,False,1910.6,877.07
+raven_passives:marksman/bowyer/5/8,Temper · Cloudperch Bowyer,False,1966.71,892.0
+raven_passives:marksman/bowyer/5/9,New Fletching · Cloudperch Bowyer,False,2030.72,887.71
+raven_passives:marksman/falcon_wing/1/1,Spring · Briarpost Falcon Wing,False,415.55,318.87
+raven_passives:marksman/falcon_wing/1/10,Clear the Gap · Briarpost Falcon Wing,False,614.05,471.18
+raven_passives:marksman/falcon_wing/1/11,Briarpost Falcon Wing,False,532.38,415.0
+raven_passives:marksman/falcon_wing/1/12,Long Stride · Briarpost Falcon Wing,False,636.9,488.71
+raven_passives:marksman/falcon_wing/1/2,First Step · Briarpost Falcon Wing,False,461.3,313.27
+raven_passives:marksman/falcon_wing/1/3,Slip Away · Briarpost Falcon Wing,False,512.09,336.27
+raven_passives:marksman/falcon_wing/1/4,Vault · Briarpost Falcon Wing,False,546.07,377.05
+raven_passives:marksman/falcon_wing/1/5,Sure Foot · Briarpost Falcon Wing,False,590.91,424.69
+raven_passives:marksman/falcon_wing/1/6,Loose · Briarpost Falcon Wing,False,433.34,361.12
+raven_passives:marksman/falcon_wing/1/7,True Flight · Briarpost Falcon Wing,False,453.15,404.22
+raven_passives:marksman/falcon_wing/1/8,High Step · Briarpost Falcon Wing,False,496.7,451.3
+raven_passives:marksman/falcon_wing/1/9,Read the Wind · Briarpost Falcon Wing,False,544.02,462.51
+raven_passives:marksman/falcon_wing/2/1,Spring · Foxhill Falcon Wing,False,708.31,543.51
+raven_passives:marksman/falcon_wing/2/10,Clear the Gap · Foxhill Falcon Wing,False,902.11,704.91
+raven_passives:marksman/falcon_wing/2/11,Long Patience,False,839.14,633.21
+raven_passives:marksman/falcon_wing/2/12,Long Stride · Foxhill Falcon Wing,False,929.65,713.35
+raven_passives:marksman/falcon_wing/2/2,First Step · Foxhill Falcon Wing,False,768.53,539.37
+raven_passives:marksman/falcon_wing/2/3,Slip Away · Foxhill Falcon Wing,False,834.01,537.97
+raven_passives:marksman/falcon_wing/2/4,Vault · Foxhill Falcon Wing,False,887.03,566.63
+raven_passives:marksman/falcon_wing/2/5,Night Quiver,False,897.42,625.75
+raven_passives:marksman/falcon_wing/2/6,Loose · Foxhill Falcon Wing,False,724.38,602.76
+raven_passives:marksman/falcon_wing/2/7,True Flight · Foxhill Falcon Wing,False,739.53,651.75
+raven_passives:marksman/falcon_wing/2/8,High Step · Foxhill Falcon Wing,False,768.16,697.77
+raven_passives:marksman/falcon_wing/2/9,Read the Wind · Foxhill Falcon Wing,False,847.21,705.86
+raven_passives:marksman/falcon_wing/3/1,Spring · Hartwood Falcon Wing,False,1001.06,768.13
+raven_passives:marksman/falcon_wing/3/10,Clear the Gap · Hartwood Falcon Wing,False,1201.4,918.04
+raven_passives:marksman/falcon_wing/3/11,Hartwood Falcon Wing,False,1119.58,859.08
+raven_passives:marksman/falcon_wing/3/12,Long Stride · Hartwood Falcon Wing,False,1222.4,937.98
+raven_passives:marksman/falcon_wing/3/2,First Step · Hartwood Falcon Wing,False,1055.75,756.24
+raven_passives:marksman/falcon_wing/3/3,Slip Away · Hartwood Falcon Wing,False,1109.86,780.5
+raven_passives:marksman/falcon_wing/3/4,Vault · Hartwood Falcon Wing,False,1168.2,770.32
+raven_passives:marksman/falcon_wing/3/5,Sure Foot · Hartwood Falcon Wing,False,1205.65,830.33
+raven_passives:marksman/falcon_wing/3/6,Loose · Hartwood Falcon Wing,False,986.88,831.45
+raven_passives:marksman/falcon_wing/3/7,True Flight · Hartwood Falcon Wing,False,1000.69,891.1
+raven_passives:marksman/falcon_wing/3/8,High Step · Hartwood Falcon Wing,False,1055.89,919.34
+raven_passives:marksman/falcon_wing/3/9,Read the Wind · Hartwood Falcon Wing,False,1142.45,924.05
+raven_passives:marksman/falcon_wing/4/1,Spring · Hawkgate Falcon Wing,False,1293.79,992.77
+raven_passives:marksman/falcon_wing/4/10,Clear the Gap · Hawkgate Falcon Wing,False,1492.29,1145.08
+raven_passives:marksman/falcon_wing/4/11,Hawkgate Falcon Wing,False,1408.09,1092.19
+raven_passives:marksman/falcon_wing/4/12,Long Stride · Hawkgate Falcon Wing,False,1515.14,1162.62
+raven_passives:marksman/falcon_wing/4/2,First Step · Hawkgate Falcon Wing,False,1357.02,963.92
+raven_passives:marksman/falcon_wing/4/3,Slip Away · Hawkgate Falcon Wing,False,1413.29,979.52
+raven_passives:marksman/falcon_wing/4/4,Vault · Hawkgate Falcon Wing,False,1440.64,1029.34
+raven_passives:marksman/falcon_wing/4/5,Sure Foot · Hawkgate Falcon Wing,False,1479.84,1084.54
+raven_passives:marksman/falcon_wing/4/6,Loose · Hawkgate Falcon Wing,False,1299.11,1051.04
+raven_passives:marksman/falcon_wing/4/7,True Flight · Hawkgate Falcon Wing,False,1307.66,1108.31
+raven_passives:marksman/falcon_wing/4/8,High Step · Hawkgate Falcon Wing,False,1347.1,1160.59
+raven_passives:marksman/falcon_wing/4/9,Read the Wind · Hawkgate Falcon Wing,False,1405.08,1158.49
+raven_passives:marksman/falcon_wing/5/1,Spring · Cloudperch Falcon Wing,False,1586.54,1217.41
+raven_passives:marksman/falcon_wing/5/10,Clear the Gap · Cloudperch Falcon Wing,False,1779.67,1379.68
+raven_passives:marksman/falcon_wing/5/11,Cloudperch Falcon Wing,False,1718.01,1306.28
+raven_passives:marksman/falcon_wing/5/12,Long Stride · Cloudperch Falcon Wing,False,1807.89,1387.24
+raven_passives:marksman/falcon_wing/5/2,First Step · Cloudperch Falcon Wing,False,1650.16,1208.54
+raven_passives:marksman/falcon_wing/5/3,Slip Away · Cloudperch Falcon Wing,False,1718.33,1202.83
+raven_passives:marksman/falcon_wing/5/4,Vault · Cloudperch Falcon Wing,False,1771.48,1231.21
+raven_passives:marksman/falcon_wing/5/5,Sure Foot · Cloudperch Falcon Wing,False,1779.04,1294.9
+raven_passives:marksman/falcon_wing/5/6,Loose · Cloudperch Falcon Wing,False,1599.21,1280.84
+raven_passives:marksman/falcon_wing/5/7,True Flight · Cloudperch Falcon Wing,False,1611.87,1332.56
+raven_passives:marksman/falcon_wing/5/8,High Step · Cloudperch Falcon Wing,False,1639.24,1379.85
+raven_passives:marksman/falcon_wing/5/9,Read the Wind · Cloudperch Falcon Wing,False,1722.2,1383.73
+raven_passives:marksman/glass_quiver/1/1,Draw Power · Briarpost Glass Quiver,False,519.32,68.37
+raven_passives:marksman/glass_quiver/1/10,Reservoir · Briarpost Glass Quiver,False,768.35,107.46
+raven_passives:marksman/glass_quiver/1/11,Briarpost Glass Quiver,False,677.04,83.93
+raven_passives:marksman/glass_quiver/1/12,Held Breath · Briarpost Glass Quiver,False,795.94,104.79
+raven_passives:marksman/glass_quiver/1/2,Loose · Briarpost Glass Quiver,False,567.25,50.91
+raven_passives:marksman/glass_quiver/1/3,True Flight · Briarpost Glass Quiver,False,621.1,32.83
+raven_passives:marksman/glass_quiver/1/4,Store · Briarpost Glass Quiver,False,680.91,34.1
+raven_passives:marksman/glass_quiver/1/5,Read the Wind · Briarpost Glass Quiver,False,721.66,64.09
+raven_passives:marksman/glass_quiver/1/6,Shape a Rune · Briarpost Glass Quiver,False,564.84,96.55
+raven_passives:marksman/glass_quiver/1/7,Trace · Briarpost Glass Quiver,False,603.93,119.89
+raven_passives:marksman/glass_quiver/1/8,Wellhead · Briarpost Glass Quiver,False,652.58,138.52
+raven_passives:marksman/glass_quiver/1/9,Resonance · Briarpost Glass Quiver,False,722.97,122.66
+raven_passives:marksman/glass_quiver/2/1,Draw Power · Foxhill Glass Quiver,False,885.17,116.54
+raven_passives:marksman/glass_quiver/2/10,Reservoir · Foxhill Glass Quiver,False,1133.6,146.35
+raven_passives:marksman/glass_quiver/2/11,Glass Volley,False,1033.29,136.04
+raven_passives:marksman/glass_quiver/2/12,Held Breath · Foxhill Glass Quiver,False,1161.77,152.96
+raven_passives:marksman/glass_quiver/2/2,Loose · Foxhill Glass Quiver,False,926.32,81.76
+raven_passives:marksman/glass_quiver/2/3,True Flight · Foxhill Glass Quiver,False,985.29,76.3
+raven_passives:marksman/glass_quiver/2/4,Store · Foxhill Glass Quiver,False,1030.73,40.61
+raven_passives:marksman/glass_quiver/2/5,Fletching Loop,False,1093.16,72.04
+raven_passives:marksman/glass_quiver/2/6,Shape a Rune · Foxhill Glass Quiver,False,905.28,174.52
+raven_passives:marksman/glass_quiver/2/7,Trace · Foxhill Glass Quiver,False,947.64,217.21
+raven_passives:marksman/glass_quiver/2/8,Wellhead · Foxhill Glass Quiver,False,1009.25,215.2
+raven_passives:marksman/glass_quiver/2/9,Artifice Drill,False,1085.89,178.94
+raven_passives:marksman/glass_quiver/3/1,Draw Power · Hartwood Glass Quiver,False,1251.0,164.69
+raven_passives:marksman/glass_quiver/3/10,Reservoir · Hartwood Glass Quiver,False,1499.06,197.35
+raven_passives:marksman/glass_quiver/3/11,Hartwood Glass Quiver,False,1399.74,193.32
+raven_passives:marksman/glass_quiver/3/12,Held Breath · Hartwood Glass Quiver,False,1527.62,201.11
+raven_passives:marksman/glass_quiver/3/2,Loose · Hartwood Glass Quiver,False,1291.1,110.56
+raven_passives:marksman/glass_quiver/3/3,True Flight · Hartwood Glass Quiver,False,1347.62,96.6
+raven_passives:marksman/glass_quiver/3/4,Store · Hartwood Glass Quiver,False,1396.26,125.08
+raven_passives:marksman/glass_quiver/3/5,Read the Wind · Hartwood Glass Quiver,False,1457.86,152.47
+raven_passives:marksman/glass_quiver/3/6,Shape a Rune · Hartwood Glass Quiver,False,1285.02,210.8
+raven_passives:marksman/glass_quiver/3/7,Trace · Hartwood Glass Quiver,False,1321.36,254.71
+raven_passives:marksman/glass_quiver/3/8,Wellhead · Hartwood Glass Quiver,False,1381.76,279.9
+raven_passives:marksman/glass_quiver/3/9,Resonance · Hartwood Glass Quiver,False,1430.6,250.46
+raven_passives:marksman/glass_quiver/4/1,Draw Power · Hawkgate Glass Quiver,False,1616.85,212.86
+raven_passives:marksman/glass_quiver/4/10,Reservoir · Hawkgate Glass Quiver,False,1865.27,256.59
+raven_passives:marksman/glass_quiver/4/11,Hawkgate Glass Quiver,False,1775.11,224.31
+raven_passives:marksman/glass_quiver/4/12,Held Breath · Hawkgate Glass Quiver,False,1893.45,249.27
+raven_passives:marksman/glass_quiver/4/2,Loose · Hawkgate Glass Quiver,False,1667.38,174.58
+raven_passives:marksman/glass_quiver/4/3,True Flight · Hawkgate Glass Quiver,False,1723.5,136.64
+raven_passives:marksman/glass_quiver/4/4,Store · Hawkgate Glass Quiver,False,1783.71,134.75
+raven_passives:marksman/glass_quiver/4/5,Read the Wind · Hawkgate Glass Quiver,False,1822.17,184.98
+raven_passives:marksman/glass_quiver/4/6,Shape a Rune · Hawkgate Glass Quiver,False,1659.7,260.35
+raven_passives:marksman/glass_quiver/4/7,Trace · Hawkgate Glass Quiver,False,1696.68,298.03
+raven_passives:marksman/glass_quiver/4/8,Wellhead · Hawkgate Glass Quiver,False,1744.12,324.9
+raven_passives:marksman/glass_quiver/4/9,Resonance · Hawkgate Glass Quiver,False,1817.66,287.96
+raven_passives:marksman/glass_quiver/5/1,Draw Power · Cloudperch Glass Quiver,False,1982.7,261.03
+raven_passives:marksman/glass_quiver/5/10,Reservoir · Cloudperch Glass Quiver,False,2231.17,290.52
+raven_passives:marksman/glass_quiver/5/11,Cloudperch Glass Quiver,False,2130.82,280.53
+raven_passives:marksman/glass_quiver/5/12,Held Breath · Cloudperch Glass Quiver,False,2259.3,297.44
+raven_passives:marksman/glass_quiver/5/2,Loose · Cloudperch Glass Quiver,False,2024.43,220.4
+raven_passives:marksman/glass_quiver/5/3,True Flight · Cloudperch Glass Quiver,False,2083.46,213.64
+raven_passives:marksman/glass_quiver/5/4,Store · Cloudperch Glass Quiver,False,2128.98,173.1
+raven_passives:marksman/glass_quiver/5/5,Read the Wind · Cloudperch Glass Quiver,False,2191.36,208.23
+raven_passives:marksman/glass_quiver/5/6,Shape a Rune · Cloudperch Glass Quiver,False,2001.38,327.08
+raven_passives:marksman/glass_quiver/5/7,Trace · Cloudperch Glass Quiver,False,2042.61,374.15
+raven_passives:marksman/glass_quiver/5/8,Wellhead · Cloudperch Glass Quiver,False,2104.8,369.9
+raven_passives:marksman/glass_quiver/5/9,Resonance · Cloudperch Glass Quiver,False,2182.78,327.52
+raven_passives:marksman/hunting_horn/1/1,Draw Breath · Briarpost Hunting Horn,False,318.87,415.55
+raven_passives:marksman/hunting_horn/1/10,Endure · Briarpost Hunting Horn,False,474.47,618.34
+raven_passives:marksman/hunting_horn/1/11,Briarpost Hunting Horn,False,421.32,543.41
+raven_passives:marksman/hunting_horn/1/12,Held Breath · Briarpost Hunting Horn,False,488.71,636.9
+raven_passives:marksman/hunting_horn/1/2,Loose · Briarpost Hunting Horn,False,366.82,431.4
+raven_passives:marksman/hunting_horn/1/3,True Flight · Briarpost Hunting Horn,False,412.08,469.6
+raven_passives:marksman/hunting_horn/1/4,Hardiness · Briarpost Hunting Horn,False,453.73,514.83
+raven_passives:marksman/hunting_horn/1/5,Read the Wind · Briarpost Hunting Horn,False,468.22,571.13
+raven_passives:marksman/hunting_horn/1/6,Apply Balm · Briarpost Hunting Horn,False,322.83,467.42
+raven_passives:marksman/hunting_horn/1/7,Bind · Briarpost Hunting Horn,False,347.36,521.56
+raven_passives:marksman/hunting_horn/1/8,Steady Pulse · Briarpost Hunting Horn,False,384.83,565.18
+raven_passives:marksman/hunting_horn/1/9,Knit Wounds · Briarpost Hunting Horn,False,431.57,601.52
+raven_passives:marksman/hunting_horn/2/1,Draw Breath · Foxhill Hunting Horn,False,543.51,708.31
+raven_passives:marksman/hunting_horn/2/10,Endure · Foxhill Hunting Horn,False,694.63,909.98
+raven_passives:marksman/hunting_horn/2/11,Foxhill Hunting Horn,False,643.22,838.26
+raven_passives:marksman/hunting_horn/2/12,Held Breath · Foxhill Hunting Horn,False,713.35,929.65
+raven_passives:marksman/hunting_horn/2/2,Loose · Foxhill Hunting Horn,False,598.27,703.05
+raven_passives:marksman/hunting_horn/2/3,True Flight · Foxhill Hunting Horn,False,659.66,718.16
+raven_passives:marksman/hunting_horn/2/4,Hardiness · Foxhill Hunting Horn,False,672.87,777.57
+raven_passives:marksman/hunting_horn/2/5,Read the Wind · Foxhill Hunting Horn,False,721.06,813.47
+raven_passives:marksman/hunting_horn/2/6,Apply Balm · Foxhill Hunting Horn,False,532.88,764.48
+raven_passives:marksman/hunting_horn/2/7,Bind · Foxhill Hunting Horn,False,534.78,827.35
+raven_passives:marksman/hunting_horn/2/8,Steady Pulse · Foxhill Hunting Horn,False,584.49,858.95
+raven_passives:marksman/hunting_horn/2/9,Knit Wounds · Foxhill Hunting Horn,False,603.47,910.47
+raven_passives:marksman/hunting_horn/3/1,Draw Breath · Hartwood Hunting Horn,False,768.13,1001.06
+raven_passives:marksman/hunting_horn/3/10,Endure · Hartwood Hunting Horn,False,919.35,1198.13
+raven_passives:marksman/hunting_horn/3/11,Hartwood Hunting Horn,False,861.0,1129.46
+raven_passives:marksman/hunting_horn/3/12,Held Breath · Hartwood Hunting Horn,False,937.98,1222.4
+raven_passives:marksman/hunting_horn/3/2,Loose · Hartwood Hunting Horn,False,827.49,1003.38
+raven_passives:marksman/hunting_horn/3/3,True Flight · Hartwood Hunting Horn,False,882.46,1016.1
+raven_passives:marksman/hunting_horn/3/4,Hardiness · Hartwood Hunting Horn,False,935.86,1050.3
+raven_passives:marksman/hunting_horn/3/5,Scout's Signal,False,931.19,1109.97
+raven_passives:marksman/hunting_horn/3/6,Apply Balm · Hartwood Hunting Horn,False,767.27,1065.41
+raven_passives:marksman/hunting_horn/3/7,Bind · Hartwood Hunting Horn,False,785.57,1126.45
+raven_passives:marksman/hunting_horn/3/8,Steady Pulse · Hartwood Hunting Horn,False,788.93,1185.57
+raven_passives:marksman/hunting_horn/3/9,Knit Wounds · Hartwood Hunting Horn,False,847.23,1185.61
+raven_passives:marksman/hunting_horn/4/1,Draw Breath · Hawkgate Hunting Horn,False,992.77,1293.79
+raven_passives:marksman/hunting_horn/4/10,Endure · Hawkgate Hunting Horn,False,1148.37,1496.57
+raven_passives:marksman/hunting_horn/4/11,Hawkgate Hunting Horn,False,1097.41,1419.97
+raven_passives:marksman/hunting_horn/4/12,Held Breath · Hawkgate Hunting Horn,False,1162.62,1515.14
+raven_passives:marksman/hunting_horn/4/2,Loose · Hawkgate Hunting Horn,False,1060.7,1294.04
+raven_passives:marksman/hunting_horn/4/3,True Flight · Hawkgate Hunting Horn,False,1113.2,1326.52
+raven_passives:marksman/hunting_horn/4/4,Hardiness · Hawkgate Hunting Horn,False,1156.93,1370.15
+raven_passives:marksman/hunting_horn/4/5,Read the Wind · Hawkgate Hunting Horn,False,1156.56,1438.2
+raven_passives:marksman/hunting_horn/4/6,Apply Balm · Hawkgate Hunting Horn,False,976.51,1360.91
+raven_passives:marksman/hunting_horn/4/7,Bind · Hawkgate Hunting Horn,False,993.08,1420.97
+raven_passives:marksman/hunting_horn/4/8,Steady Pulse · Hawkgate Hunting Horn,False,1033.97,1462.11
+raven_passives:marksman/hunting_horn/4/9,Knit Wounds · Hawkgate Hunting Horn,False,1090.95,1490.81
+raven_passives:marksman/hunting_horn/5/1,Draw Breath · Cloudperch Hunting Horn,False,1217.41,1586.54
+raven_passives:marksman/hunting_horn/5/10,Endure · Cloudperch Hunting Horn,False,1368.28,1788.41
+raven_passives:marksman/hunting_horn/5/11,Cloudperch Hunting Horn,False,1317.12,1716.5
+raven_passives:marksman/hunting_horn/5/12,Held Breath · Cloudperch Hunting Horn,False,1387.24,1807.89
+raven_passives:marksman/hunting_horn/5/2,Loose · Cloudperch Hunting Horn,False,1277.52,1576.85
+raven_passives:marksman/hunting_horn/5/3,True Flight · Cloudperch Hunting Horn,False,1342.49,1588.53
+raven_passives:marksman/hunting_horn/5/4,Hardiness · Cloudperch Hunting Horn,False,1352.69,1650.82
+raven_passives:marksman/hunting_horn/5/5,Read the Wind · Cloudperch Hunting Horn,False,1401.86,1685.79
+raven_passives:marksman/hunting_horn/5/6,Apply Balm · Cloudperch Hunting Horn,False,1201.68,1646.36
+raven_passives:marksman/hunting_horn/5/7,Bind · Cloudperch Hunting Horn,False,1199.72,1711.63
+raven_passives:marksman/hunting_horn/5/8,Steady Pulse · Cloudperch Hunting Horn,False,1252.28,1741.47
+raven_passives:marksman/hunting_horn/5/9,Knit Wounds · Cloudperch Hunting Horn,False,1270.06,1793.72
+raven_passives:marksman/schools/barbs/inner/0,,False,1076.24,288.38
+raven_passives:marksman/schools/barbs/inner/1,,False,1119.42,273.55
+raven_passives:marksman/schools/barbs/inner/2,,False,1164.84,262.41
+raven_passives:marksman/schools/barbs/inner/3,,False,1215.65,254.69
+raven_passives:marksman/schools/barbs/inner/4,,False,1213.01,292.39
+raven_passives:marksman/schools/barbs/inner/5,,False,1082.73,329.01
+raven_passives:marksman/schools/barbs/inner/6,,False,1124.39,337.0
+raven_passives:marksman/schools/barbs/inner/7,,False,1161.97,342.66
+raven_passives:marksman/schools/barbs/inner/8,,False,1209.5,352.12
+raven_passives:marksman/schools/barbs/inner/9,,False,1214.4,321.9
+raven_passives:marksman/schools/barbs/outer/0,,False,1789.09,479.38
+raven_passives:marksman/schools/barbs/outer/1,,False,1829.35,457.81
+raven_passives:marksman/schools/barbs/outer/2,,False,1855.73,429.93
+raven_passives:marksman/schools/barbs/outer/3,,False,1908.63,431.36
+raven_passives:marksman/schools/barbs/outer/4,,False,1875.71,460.14
+raven_passives:marksman/schools/barbs/outer/5,,False,1811.17,513.92
+raven_passives:marksman/schools/barbs/outer/6,,False,1814.55,548.49
+raven_passives:marksman/schools/barbs/outer/7,,False,1859.01,575.61
+raven_passives:marksman/schools/barbs/outer/8,,False,1866.24,536.29
+raven_passives:marksman/schools/barbs/outer/9,,False,1929.29,516.95
+raven_passives:marksman/schools/coursing/inner/0,,False,557.1,964.93
+raven_passives:marksman/schools/coursing/inner/1,,False,607.04,969.48
+raven_passives:marksman/schools/coursing/inner/2,,False,644.83,989.83
+raven_passives:marksman/schools/coursing/inner/3,,False,610.45,1012.75
+raven_passives:marksman/schools/coursing/inner/4,,False,649.65,1044.36
+raven_passives:marksman/schools/coursing/inner/5,,False,537.45,1006.13
+raven_passives:marksman/schools/coursing/inner/6,,False,578.59,1031.11
+raven_passives:marksman/schools/coursing/inner/7,,False,540.13,1053.7
+raven_passives:marksman/schools/coursing/inner/8,,False,596.2,1082.09
+raven_passives:marksman/schools/coursing/inner/9,,False,640.4,1100.16
+raven_passives:marksman/schools/coursing/outer/0,,False,926.1,1604.04
+raven_passives:marksman/schools/coursing/outer/1,,False,959.78,1633.5
+raven_passives:marksman/schools/coursing/outer/2,,False,1002.49,1635.13
+raven_passives:marksman/schools/coursing/outer/3,,False,1038.96,1647.38
+raven_passives:marksman/schools/coursing/outer/4,,False,1026.13,1687.79
+raven_passives:marksman/schools/coursing/outer/5,,False,935.02,1665.26
+raven_passives:marksman/schools/coursing/outer/6,,False,916.21,1695.44
+raven_passives:marksman/schools/coursing/outer/7,,False,913.82,1742.35
+raven_passives:marksman/schools/coursing/outer/8,,False,954.3,1732.74
+raven_passives:marksman/schools/coursing/outer/9,,False,1002.29,1731.16
+raven_passives:marksman/schools/sinew/inner/0,,False,964.92,557.1
+raven_passives:marksman/schools/sinew/inner/1,,False,1008.21,548.83
+raven_passives:marksman/schools/sinew/inner/2,,False,1039.78,531.0
+raven_passives:marksman/schools/sinew/inner/3,,False,1090.27,546.61
+raven_passives:marksman/schools/sinew/inner/4,,False,1052.12,563.61
+raven_passives:marksman/schools/sinew/inner/5,,False,978.43,594.31
+raven_passives:marksman/schools/sinew/inner/6,,False,974.12,626.5
+raven_passives:marksman/schools/sinew/inner/7,,False,1010.5,663.55
+raven_passives:marksman/schools/sinew/inner/8,,False,1026.05,629.84
+raven_passives:marksman/schools/sinew/inner/9,,False,1090.62,629.67
+raven_passives:marksman/schools/sinew/outer/0,,False,1604.06,926.1
+raven_passives:marksman/schools/sinew/outer/1,,False,1650.65,921.06
+raven_passives:marksman/schools/sinew/outer/2,,False,1698.17,920.55
+raven_passives:marksman/schools/sinew/outer/3,,False,1749.82,925.03
+raven_passives:marksman/schools/sinew/outer/4,,False,1736.27,963.3
+raven_passives:marksman/schools/sinew/outer/5,,False,1598.11,969.81
+raven_passives:marksman/schools/sinew/outer/6,,False,1636.51,987.95
+raven_passives:marksman/schools/sinew/outer/7,,False,1671.6,1002.74
+raven_passives:marksman/schools/sinew/outer/8,,False,1715.26,1023.87
+raven_passives:marksman/schools/sinew/outer/9,,False,1728.96,994.02
+raven_passives:marksman/schools/stoop/inner/0,,False,787.86,787.86
+raven_passives:marksman/schools/stoop/inner/1,,False,835.47,785.35
+raven_passives:marksman/schools/stoop/inner/2,,False,870.92,778.15
+raven_passives:marksman/schools/stoop/inner/3,,False,905.73,807.51
+raven_passives:marksman/schools/stoop/inner/4,,False,912.6,853.66
+raven_passives:marksman/schools/stoop/inner/5,,False,887.05,898.23
+raven_passives:marksman/schools/stoop/inner/6,,False,836.73,908.26
+raven_passives:marksman/schools/stoop/inner/7,,False,790.71,871.02
+raven_passives:marksman/schools/stoop/inner/8,,False,809.24,832.81
+raven_passives:marksman/schools/stoop/inner/9,,False,858.02,837.48
+raven_passives:marksman/schools/stoop/outer/0,,False,1309.69,1309.7
+raven_passives:marksman/schools/stoop/outer/1,,False,1346.31,1290.29
+raven_passives:marksman/schools/stoop/outer/2,,False,1389.33,1292.34
+raven_passives:marksman/schools/stoop/outer/3,,False,1425.2,1314.28
+raven_passives:marksman/schools/stoop/outer/4,,False,1443.02,1354.06
+raven_passives:marksman/schools/stoop/outer/5,,False,1306.65,1349.15
+raven_passives:marksman/schools/stoop/outer/6,,False,1352.03,1348.63
+raven_passives:marksman/schools/stoop/outer/7,,False,1388.35,1342.3
+raven_passives:marksman/schools/stoop/outer/8,,False,1407.64,1378.57
+raven_passives:marksman/schools/stoop/outer/9,,False,1399.07,1421.34
+raven_passives:marksman/specialization/cap,,False,300.23,13.99
+raven_passives:marksman/specialization/entry,,False,236.01,91.23
+raven_passives:marksman/specialization/left,,False,277.59,85.21
+raven_passives:marksman/specialization/left_end,,False,300.78,57.03
+raven_passives:marksman/specialization/right,,False,234.95,49.05
+raven_passives:marksman/specialization/right_end,,False,258.15,20.87
+raven_passives:marksman/techniques/crossfire,,False,358.03,13.87
+raven_passives:relic_hunter/1,Relic Hunter,True,-65.82,-38.0
+raven_passives:relic_hunter/2,Keen Eye,False,-99.59,-57.5
+raven_passives:relic_hunter/3,Handled With Care,False,-135.1,-78.0
+raven_passives:relic_hunter/4,Arcane Appraisal,False,-171.47,-99.0
+raven_passives:relic_hunter/5,Collector's Instinct,False,-210.44,-121.5
+raven_passives:relic_hunter/6,,False,-254.61,-147.0
+raven_passives:relic_hunter/7,Safekeeping,False,-115.97,-113.14
+raven_passives:relic_hunter/8,Well Traveled,False,-146.07,-149.0
+raven_passives:relic_hunter/9,Careful Keeper,False,-180.58,-171.23
+raven_passives:relic_hunter/cave_guild/1/1,Draw Breath · Mossdoor Cave Guild,False,-519.32,-68.37
+raven_passives:relic_hunter/cave_guild/1/10,Endure · Mossdoor Cave Guild,False,-765.59,-100.8
+raven_passives:relic_hunter/cave_guild/1/11,Mossdoor Cave Guild,False,-676.03,-91.61
+raven_passives:relic_hunter/cave_guild/1/12,Sift · Mossdoor Cave Guild,False,-795.94,-104.79
+raven_passives:relic_hunter/cave_guild/1/2,Spot a Glint · Mossdoor Cave Guild,False,-560.35,-48.46
+raven_passives:relic_hunter/cave_guild/1/3,Appraise · Mossdoor Cave Guild,False,-606.39,-33.78
+raven_passives:relic_hunter/cave_guild/1/4,Hardiness · Mossdoor Cave Guild,False,-667.33,-28.34
+raven_passives:relic_hunter/cave_guild/1/5,Second Look · Mossdoor Cave Guild,False,-708.28,-56.36
+raven_passives:relic_hunter/cave_guild/1/6,Prospect · Mossdoor Cave Guild,False,-566.62,-96.81
+raven_passives:relic_hunter/cave_guild/1/7,Follow Seam · Mossdoor Cave Guild,False,-624.0,-117.83
+raven_passives:relic_hunter/cave_guild/1/8,Steady Pulse · Mossdoor Cave Guild,False,-670.09,-143.86
+raven_passives:relic_hunter/cave_guild/1/9,Cut Stone · Mossdoor Cave Guild,False,-708.52,-122.37
+raven_passives:relic_hunter/cave_guild/2/1,Draw Breath · Goldvein Cave Guild,False,-885.17,-116.54
+raven_passives:relic_hunter/cave_guild/2/10,Endure · Goldvein Cave Guild,False,-1138.58,-149.9
+raven_passives:relic_hunter/cave_guild/2/11,Pressure Diver,False,-1048.31,-132.31
+raven_passives:relic_hunter/cave_guild/2/12,Sift · Goldvein Cave Guild,False,-1161.77,-152.96
+raven_passives:relic_hunter/cave_guild/2/2,Spot a Glint · Goldvein Cave Guild,False,-932.88,-74.23
+raven_passives:relic_hunter/cave_guild/2/3,Appraise · Goldvein Cave Guild,False,-992.92,-61.74
+raven_passives:relic_hunter/cave_guild/2/4,Hardiness · Goldvein Cave Guild,False,-1054.71,-61.82
+raven_passives:relic_hunter/cave_guild/2/5,Hushed Excavation,False,-1102.74,-106.28
+raven_passives:relic_hunter/cave_guild/2/6,Prospect · Goldvein Cave Guild,False,-922.08,-170.01
+raven_passives:relic_hunter/cave_guild/2/7,Follow Seam · Goldvein Cave Guild,False,-976.69,-199.02
+raven_passives:relic_hunter/cave_guild/2/8,Steady Pulse · Goldvein Cave Guild,False,-1034.43,-200.35
+raven_passives:relic_hunter/cave_guild/2/9,Cut Stone · Goldvein Cave Guild,False,-1094.45,-183.01
+raven_passives:relic_hunter/cave_guild/3/1,Draw Breath · Dusthall Cave Guild,False,-1251.0,-164.69
+raven_passives:relic_hunter/cave_guild/3/10,Endure · Dusthall Cave Guild,False,-1500.45,-200.58
+raven_passives:relic_hunter/cave_guild/3/11,Dusthall Cave Guild,False,-1413.4,-186.07
+raven_passives:relic_hunter/cave_guild/3/12,Sift · Dusthall Cave Guild,False,-1527.62,-201.11
+raven_passives:relic_hunter/cave_guild/3/2,Spot a Glint · Dusthall Cave Guild,False,-1286.3,-118.87
+raven_passives:relic_hunter/cave_guild/3/3,Appraise · Dusthall Cave Guild,False,-1340.4,-83.78
+raven_passives:relic_hunter/cave_guild/3/4,Hardiness · Dusthall Cave Guild,False,-1391.74,-118.5
+raven_passives:relic_hunter/cave_guild/3/5,Second Look · Dusthall Cave Guild,False,-1451.2,-109.21
+raven_passives:relic_hunter/cave_guild/3/6,Prospect · Dusthall Cave Guild,False,-1282.69,-214.94
+raven_passives:relic_hunter/cave_guild/3/7,Follow Seam · Dusthall Cave Guild,False,-1327.96,-260.15
+raven_passives:relic_hunter/cave_guild/3/8,Steady Pulse · Dusthall Cave Guild,False,-1385.86,-245.75
+raven_passives:relic_hunter/cave_guild/3/9,Cut Stone · Dusthall Cave Guild,False,-1435.54,-269.36
+raven_passives:relic_hunter/cave_guild/4/1,Draw Breath · Nightglass Cave Guild,False,-1616.85,-212.86
+raven_passives:relic_hunter/cave_guild/4/10,Endure · Nightglass Cave Guild,False,-1863.12,-245.28
+raven_passives:relic_hunter/cave_guild/4/11,Nightglass Cave Guild,False,-1773.29,-238.15
+raven_passives:relic_hunter/cave_guild/4/12,Sift · Nightglass Cave Guild,False,-1893.45,-249.27
+raven_passives:relic_hunter/cave_guild/4/2,Spot a Glint · Nightglass Cave Guild,False,-1660.65,-170.63
+raven_passives:relic_hunter/cave_guild/4/3,Appraise · Nightglass Cave Guild,False,-1708.57,-139.44
+raven_passives:relic_hunter/cave_guild/4/4,Hardiness · Nightglass Cave Guild,False,-1770.51,-125.31
+raven_passives:relic_hunter/cave_guild/4/5,Field Curator,False,-1809.36,-172.38
+raven_passives:relic_hunter/cave_guild/4/6,Prospect · Nightglass Cave Guild,False,-1661.49,-260.59
+raven_passives:relic_hunter/cave_guild/4/7,Follow Seam · Nightglass Cave Guild,False,-1717.44,-291.54
+raven_passives:relic_hunter/cave_guild/4/8,Steady Pulse · Nightglass Cave Guild,False,-1761.38,-332.0
+raven_passives:relic_hunter/cave_guild/4/9,Cut Stone · Nightglass Cave Guild,False,-1803.0,-289.12
+raven_passives:relic_hunter/cave_guild/5/1,Draw Breath · Deepvault Cave Guild,False,-1982.7,-261.03
+raven_passives:relic_hunter/cave_guild/5/10,Endure · Deepvault Cave Guild,False,-2236.11,-294.39
+raven_passives:relic_hunter/cave_guild/5/11,Deepvault Cave Guild,False,-2145.93,-276.11
+raven_passives:relic_hunter/cave_guild/5/12,Sift · Deepvault Cave Guild,False,-2259.3,-297.44
+raven_passives:relic_hunter/cave_guild/5/2,Spot a Glint · Deepvault Cave Guild,False,-2031.05,-211.71
+raven_passives:relic_hunter/cave_guild/5/3,Appraise · Deepvault Cave Guild,False,-2091.17,-197.07
+raven_passives:relic_hunter/cave_guild/5/4,Hardiness · Deepvault Cave Guild,False,-2152.95,-196.93
+raven_passives:relic_hunter/cave_guild/5/5,Second Look · Deepvault Cave Guild,False,-2200.73,-246.36
+raven_passives:relic_hunter/cave_guild/5/6,Prospect · Deepvault Cave Guild,False,-2018.42,-321.43
+raven_passives:relic_hunter/cave_guild/5/7,Follow Seam · Deepvault Cave Guild,False,-2072.51,-352.69
+raven_passives:relic_hunter/cave_guild/5/8,Steady Pulse · Deepvault Cave Guild,False,-2130.57,-352.58
+raven_passives:relic_hunter/cave_guild/5/9,Cut Stone · Deepvault Cave Guild,False,-2191.29,-331.87
+raven_passives:relic_hunter/grave_steel/1/1,Set Guard · Mossdoor Grave Steel,False,-318.87,-415.55
+raven_passives:relic_hunter/grave_steel/1/10,Brace · Mossdoor Grave Steel,False,-471.18,-614.05
+raven_passives:relic_hunter/grave_steel/1/11,Mossdoor Grave Steel,False,-406.83,-538.65
+raven_passives:relic_hunter/grave_steel/1/12,Backswing · Mossdoor Grave Steel,False,-488.71,-636.9
+raven_passives:relic_hunter/grave_steel/1/2,Measured Cut · Mossdoor Grave Steel,False,-364.5,-421.99
+raven_passives:relic_hunter/grave_steel/1/3,Hone · Mossdoor Grave Steel,False,-407.61,-457.35
+raven_passives:relic_hunter/grave_steel/1/4,Rivet · Mossdoor Grave Steel,False,-429.87,-505.54
+raven_passives:relic_hunter/grave_steel/1/5,Deep Edge · Mossdoor Grave Steel,False,-460.86,-563.15
+raven_passives:relic_hunter/grave_steel/1/6,Spot a Glint · Mossdoor Grave Steel,False,-325.12,-460.97
+raven_passives:relic_hunter/grave_steel/1/7,Appraise · Mossdoor Grave Steel,False,-333.09,-507.73
+raven_passives:relic_hunter/grave_steel/1/8,Overlapping Plate · Mossdoor Grave Steel,False,-362.97,-564.47
+raven_passives:relic_hunter/grave_steel/1/9,Second Look · Mossdoor Grave Steel,False,-405.77,-587.55
+raven_passives:relic_hunter/grave_steel/2/1,Set Guard · Goldvein Grave Steel,False,-543.51,-708.31
+raven_passives:relic_hunter/grave_steel/2/10,Brace · Goldvein Grave Steel,False,-688.93,-914.37
+raven_passives:relic_hunter/grave_steel/2/11,Goldvein Grave Steel,False,-646.67,-828.82
+raven_passives:relic_hunter/grave_steel/2/12,Backswing · Goldvein Grave Steel,False,-713.35,-929.65
+raven_passives:relic_hunter/grave_steel/2/2,Measured Cut · Goldvein Grave Steel,False,-602.75,-719.9
+raven_passives:relic_hunter/grave_steel/2/3,Hone · Goldvein Grave Steel,False,-666.36,-735.49
+raven_passives:relic_hunter/grave_steel/2/4,Rivet · Goldvein Grave Steel,False,-710.15,-776.9
+raven_passives:relic_hunter/grave_steel/2/5,Deep Edge · Goldvein Grave Steel,False,-704.88,-836.7
+raven_passives:relic_hunter/grave_steel/2/6,Spot a Glint · Goldvein Grave Steel,False,-543.7,-769.7
+raven_passives:relic_hunter/grave_steel/2/7,Appraise · Goldvein Grave Steel,False,-545.65,-820.94
+raven_passives:relic_hunter/grave_steel/2/8,Overlapping Plate · Goldvein Grave Steel,False,-561.39,-872.8
+raven_passives:relic_hunter/grave_steel/2/9,Second Look · Goldvein Grave Steel,False,-635.66,-901.08
+raven_passives:relic_hunter/grave_steel/3/1,Set Guard · Dusthall Grave Steel,False,-768.13,-1001.06
+raven_passives:relic_hunter/grave_steel/3/10,Brace · Dusthall Grave Steel,False,-922.84,-1197.71
+raven_passives:relic_hunter/grave_steel/3/11,Cost of Distillation,False,-859.08,-1119.58
+raven_passives:relic_hunter/grave_steel/3/12,Backswing · Dusthall Grave Steel,False,-937.98,-1222.4
+raven_passives:relic_hunter/grave_steel/3/2,Measured Cut · Dusthall Grave Steel,False,-824.04,-1003.73
+raven_passives:relic_hunter/grave_steel/3/3,Hone · Dusthall Grave Steel,False,-870.03,-1041.16
+raven_passives:relic_hunter/grave_steel/3/4,Rivet · Dusthall Grave Steel,False,-929.01,-1046.43
+raven_passives:relic_hunter/grave_steel/3/5,Venom Runner,False,-949.66,-1114.09
+raven_passives:relic_hunter/grave_steel/3/6,Spot a Glint · Dusthall Grave Steel,False,-738.05,-1058.55
+raven_passives:relic_hunter/grave_steel/3/7,Appraise · Dusthall Grave Steel,False,-735.95,-1119.74
+raven_passives:relic_hunter/grave_steel/3/8,Overlapping Plate · Dusthall Grave Steel,False,-781.95,-1161.31
+raven_passives:relic_hunter/grave_steel/3/9,Second Look · Dusthall Grave Steel,False,-864.35,-1188.26
+raven_passives:relic_hunter/grave_steel/4/1,Set Guard · Nightglass Grave Steel,False,-992.77,-1293.79
+raven_passives:relic_hunter/grave_steel/4/10,Brace · Nightglass Grave Steel,False,-1145.08,-1492.29
+raven_passives:relic_hunter/grave_steel/4/11,Glass Adder,False,-1077.44,-1419.41
+raven_passives:relic_hunter/grave_steel/4/12,Backswing · Nightglass Grave Steel,False,-1162.62,-1515.14
+raven_passives:relic_hunter/grave_steel/4/2,Measured Cut · Nightglass Grave Steel,False,-1061.31,-1282.29
+raven_passives:relic_hunter/grave_steel/4/3,Hone · Nightglass Grave Steel,False,-1111.62,-1311.92
+raven_passives:relic_hunter/grave_steel/4/4,Rivet · Nightglass Grave Steel,False,-1125.15,-1367.13
+raven_passives:relic_hunter/grave_steel/4/5,Deep Edge · Nightglass Grave Steel,False,-1148.72,-1430.59
+raven_passives:relic_hunter/grave_steel/4/6,Spot a Glint · Nightglass Grave Steel,False,-982.83,-1351.46
+raven_passives:relic_hunter/grave_steel/4/7,Appraise · Nightglass Grave Steel,False,-976.26,-1408.98
+raven_passives:relic_hunter/grave_steel/4/8,Overlapping Plate · Nightglass Grave Steel,False,-1000.83,-1469.7
+raven_passives:relic_hunter/grave_steel/4/9,Second Look · Nightglass Grave Steel,False,-1057.38,-1482.67
+raven_passives:relic_hunter/grave_steel/5/1,Set Guard · Deepvault Grave Steel,False,-1217.41,-1586.54
+raven_passives:relic_hunter/grave_steel/5/10,Brace · Deepvault Grave Steel,False,-1361.96,-1793.27
+raven_passives:relic_hunter/grave_steel/5/11,Rot Crucible,False,-1321.4,-1706.41
+raven_passives:relic_hunter/grave_steel/5/12,Backswing · Deepvault Grave Steel,False,-1387.24,-1807.89
+raven_passives:relic_hunter/grave_steel/5/2,Measured Cut · Deepvault Grave Steel,False,-1281.15,-1594.45
+raven_passives:relic_hunter/grave_steel/5/3,Hone · Deepvault Grave Steel,False,-1348.48,-1606.57
+raven_passives:relic_hunter/grave_steel/5/4,Rivet · Deepvault Grave Steel,False,-1392.47,-1647.74
+raven_passives:relic_hunter/grave_steel/5/5,Grave Ledger,False,-1383.29,-1711.22
+raven_passives:relic_hunter/grave_steel/5/6,Spot a Glint · Deepvault Grave Steel,False,-1213.23,-1651.09
+raven_passives:relic_hunter/grave_steel/5/7,Appraise · Deepvault Grave Steel,False,-1212.06,-1704.33
+raven_passives:relic_hunter/grave_steel/5/8,Overlapping Plate · Deepvault Grave Steel,False,-1226.27,-1757.09
+raven_passives:relic_hunter/grave_steel/5/9,Second Look · Deepvault Grave Steel,False,-1305.4,-1782.31
+raven_passives:relic_hunter/grave_steel/death_tithe,Death Tithe,False,-1460.62,-1693.66
+raven_passives:relic_hunter/key_keeper/1/1,Patch Up · Mossdoor Key Keeper,False,-483.93,-200.45
+raven_passives:relic_hunter/key_keeper/1/10,Reforge · Mossdoor Key Keeper,False,-720.07,-298.26
+raven_passives:relic_hunter/key_keeper/1/11,Mossdoor Key Keeper,False,-636.58,-259.95
+raven_passives:relic_hunter/key_keeper/1/12,Reservoir · Mossdoor Key Keeper,False,-741.69,-307.22
+raven_passives:relic_hunter/key_keeper/1/2,Draw Power · Mossdoor Key Keeper,False,-533.38,-190.2
+raven_passives:relic_hunter/key_keeper/1/3,Store · Mossdoor Key Keeper,False,-591.68,-200.65
+raven_passives:relic_hunter/key_keeper/1/4,Refit · Mossdoor Key Keeper,False,-650.36,-219.0
+raven_passives:relic_hunter/key_keeper/1/5,Wellhead · Mossdoor Key Keeper,False,-691.06,-260.51
+raven_passives:relic_hunter/key_keeper/1/6,Spot a Glint · Mossdoor Key Keeper,False,-513.29,-243.38
+raven_passives:relic_hunter/key_keeper/1/7,Appraise · Mossdoor Key Keeper,False,-561.61,-278.01
+raven_passives:relic_hunter/key_keeper/1/8,Temper · Mossdoor Key Keeper,False,-615.87,-297.05
+raven_passives:relic_hunter/key_keeper/1/9,Second Look · Mossdoor Key Keeper,False,-674.52,-305.15
+raven_passives:relic_hunter/key_keeper/2/1,Patch Up · Goldvein Key Keeper,False,-824.83,-341.66
+raven_passives:relic_hunter/key_keeper/2/10,Reforge · Goldvein Key Keeper,False,-1056.55,-440.75
+raven_passives:relic_hunter/key_keeper/2/11,Relic Appraiser,False,-976.16,-404.34
+raven_passives:relic_hunter/key_keeper/2/12,Reservoir · Goldvein Key Keeper,False,-1082.61,-448.43
+raven_passives:relic_hunter/key_keeper/2/2,Draw Power · Goldvein Key Keeper,False,-869.63,-309.72
+raven_passives:relic_hunter/key_keeper/2/3,Store · Goldvein Key Keeper,False,-930.35,-292.11
+raven_passives:relic_hunter/key_keeper/2/4,Refit · Goldvein Key Keeper,False,-971.49,-336.96
+raven_passives:relic_hunter/key_keeper/2/5,Caveside Survey,False,-1031.18,-343.96
+raven_passives:relic_hunter/key_keeper/2/6,Spot a Glint · Goldvein Key Keeper,False,-843.72,-395.62
+raven_passives:relic_hunter/key_keeper/2/7,Appraise · Goldvein Key Keeper,False,-876.8,-449.12
+raven_passives:relic_hunter/key_keeper/2/8,Temper · Goldvein Key Keeper,False,-935.65,-451.63
+raven_passives:relic_hunter/key_keeper/2/9,Second Look · Goldvein Key Keeper,False,-977.84,-486.75
+raven_passives:relic_hunter/key_keeper/3/1,Patch Up · Dusthall Key Keeper,False,-1165.75,-482.87
+raven_passives:relic_hunter/key_keeper/3/10,Reforge · Dusthall Key Keeper,False,-1395.24,-577.93
+raven_passives:relic_hunter/key_keeper/3/11,Dusthall Key Keeper,False,-1310.38,-547.63
+raven_passives:relic_hunter/key_keeper/3/12,Reservoir · Dusthall Key Keeper,False,-1423.51,-589.64
+raven_passives:relic_hunter/key_keeper/3/2,Draw Power · Dusthall Key Keeper,False,-1218.32,-455.2
+raven_passives:relic_hunter/key_keeper/3/3,Store · Dusthall Key Keeper,False,-1272.28,-438.73
+raven_passives:relic_hunter/key_keeper/3/4,Refit · Dusthall Key Keeper,False,-1335.63,-441.65
+raven_passives:relic_hunter/key_keeper/3/5,Wellhead · Dusthall Key Keeper,False,-1361.42,-495.66
+raven_passives:relic_hunter/key_keeper/3/6,Spot a Glint · Dusthall Key Keeper,False,-1197.18,-539.03
+raven_passives:relic_hunter/key_keeper/3/7,Appraise · Dusthall Key Keeper,False,-1243.55,-582.74
+raven_passives:relic_hunter/key_keeper/3/8,Temper · Dusthall Key Keeper,False,-1276.03,-632.26
+raven_passives:relic_hunter/key_keeper/3/9,Second Look · Dusthall Key Keeper,False,-1326.53,-603.15
+raven_passives:relic_hunter/key_keeper/4/1,Patch Up · Nightglass Key Keeper,False,-1506.67,-624.08
+raven_passives:relic_hunter/key_keeper/4/10,Reforge · Nightglass Key Keeper,False,-1742.81,-721.89
+raven_passives:relic_hunter/key_keeper/4/11,Nightglass Key Keeper,False,-1660.38,-681.03
+raven_passives:relic_hunter/key_keeper/4/12,Reservoir · Nightglass Key Keeper,False,-1764.43,-730.85
+raven_passives:relic_hunter/key_keeper/4/2,Draw Power · Nightglass Key Keeper,False,-1565.63,-590.32
+raven_passives:relic_hunter/key_keeper/4/3,Store · Nightglass Key Keeper,False,-1627.33,-592.2
+raven_passives:relic_hunter/key_keeper/4/4,Refit · Nightglass Key Keeper,False,-1687.02,-608.13
+raven_passives:relic_hunter/key_keeper/4/5,Wellhead · Nightglass Key Keeper,False,-1720.72,-667.24
+raven_passives:relic_hunter/key_keeper/4/6,Spot a Glint · Nightglass Key Keeper,False,-1526.15,-690.33
+raven_passives:relic_hunter/key_keeper/4/7,Appraise · Nightglass Key Keeper,False,-1570.53,-734.07
+raven_passives:relic_hunter/key_keeper/4/8,Temper · Nightglass Key Keeper,False,-1626.51,-749.25
+raven_passives:relic_hunter/key_keeper/4/9,Second Look · Nightglass Key Keeper,False,-1690.21,-745.61
+raven_passives:relic_hunter/key_keeper/5/1,Patch Up · Deepvault Key Keeper,False,-1847.57,-765.29
+raven_passives:relic_hunter/key_keeper/5/10,Reforge · Deepvault Key Keeper,False,-2079.17,-864.67
+raven_passives:relic_hunter/key_keeper/5/11,Deepvault Key Keeper,False,-1998.9,-827.97
+raven_passives:relic_hunter/key_keeper/5/12,Reservoir · Deepvault Key Keeper,False,-2105.33,-872.06
+raven_passives:relic_hunter/key_keeper/5/2,Draw Power · Deepvault Key Keeper,False,-1894.78,-726.83
+raven_passives:relic_hunter/key_keeper/5/3,Store · Deepvault Key Keeper,False,-1956.89,-704.47
+raven_passives:relic_hunter/key_keeper/5/4,Refit · Deepvault Key Keeper,False,-1996.87,-753.31
+raven_passives:relic_hunter/key_keeper/5/5,Wellhead · Deepvault Key Keeper,False,-2056.93,-759.02
+raven_passives:relic_hunter/key_keeper/5/6,Spot a Glint · Deepvault Key Keeper,False,-1863.86,-824.96
+raven_passives:relic_hunter/key_keeper/5/7,Appraise · Deepvault Key Keeper,False,-1894.8,-882.46
+raven_passives:relic_hunter/key_keeper/5/8,Temper · Deepvault Key Keeper,False,-1955.23,-882.03
+raven_passives:relic_hunter/key_keeper/5/9,Second Look · Deepvault Key Keeper,False,-1996.76,-918.38
+raven_passives:relic_hunter/salt_shrine/1/1,Spot a Glint · Mossdoor Salt Shrine,False,-415.55,-318.87
+raven_passives:relic_hunter/salt_shrine/1/10,Sift · Mossdoor Salt Shrine,False,-611.68,-477.24
+raven_passives:relic_hunter/salt_shrine/1/11,Mossdoor Salt Shrine,False,-544.37,-411.2
+raven_passives:relic_hunter/salt_shrine/1/12,Convalesce · Mossdoor Salt Shrine,False,-636.9,-488.71
+raven_passives:relic_hunter/salt_shrine/1/2,Apply Balm · Mossdoor Salt Shrine,False,-465.8,-327.71
+raven_passives:relic_hunter/salt_shrine/1/3,Bind · Mossdoor Salt Shrine,False,-521.48,-338.98
+raven_passives:relic_hunter/salt_shrine/1/4,Appraise · Mossdoor Salt Shrine,False,-572.64,-369.98
+raven_passives:relic_hunter/salt_shrine/1/5,Knit Wounds · Mossdoor Salt Shrine,False,-592.93,-416.33
+raven_passives:relic_hunter/salt_shrine/1/6,Find Stillness · Mossdoor Salt Shrine,False,-440.89,-366.03
+raven_passives:relic_hunter/salt_shrine/1/7,Attune · Mossdoor Salt Shrine,False,-463.07,-405.78
+raven_passives:relic_hunter/salt_shrine/1/8,Second Look · Mossdoor Salt Shrine,False,-495.89,-446.25
+raven_passives:relic_hunter/salt_shrine/1/9,Deep Focus · Mossdoor Salt Shrine,False,-564.78,-467.71
+raven_passives:relic_hunter/salt_shrine/2/1,Spot a Glint · Goldvein Salt Shrine,False,-708.31,-543.51
+raven_passives:relic_hunter/salt_shrine/2/10,Sift · Goldvein Salt Shrine,False,-908.55,-693.54
+raven_passives:relic_hunter/salt_shrine/2/11,,False,-826.83,-634.46
+raven_passives:relic_hunter/salt_shrine/2/12,Convalesce · Goldvein Salt Shrine,False,-929.65,-713.35
+raven_passives:relic_hunter/salt_shrine/2/2,Apply Balm · Goldvein Salt Shrine,False,-761.34,-533.96
+raven_passives:relic_hunter/salt_shrine/2/3,Bind · Goldvein Salt Shrine,False,-815.14,-558.72
+raven_passives:relic_hunter/salt_shrine/2/4,Appraise · Goldvein Salt Shrine,False,-872.33,-550.53
+raven_passives:relic_hunter/salt_shrine/2/5,Delver's Rhythm,False,-910.69,-608.97
+raven_passives:relic_hunter/salt_shrine/2/6,Find Stillness · Goldvein Salt Shrine,False,-696.73,-603.78
+raven_passives:relic_hunter/salt_shrine/2/7,Attune · Goldvein Salt Shrine,False,-712.08,-661.92
+raven_passives:relic_hunter/salt_shrine/2/8,Second Look · Goldvein Salt Shrine,False,-766.44,-690.99
+raven_passives:relic_hunter/salt_shrine/2/9,Relic Survey,False,-850.94,-697.91
+raven_passives:relic_hunter/salt_shrine/3/1,Spot a Glint · Dusthall Salt Shrine,False,-1001.06,-768.13
+raven_passives:relic_hunter/salt_shrine/3/10,Sift · Dusthall Salt Shrine,False,-1199.56,-920.44
+raven_passives:relic_hunter/salt_shrine/3/11,Dusthall Salt Shrine,False,-1115.56,-867.3
+raven_passives:relic_hunter/salt_shrine/3/12,Convalesce · Dusthall Salt Shrine,False,-1222.4,-937.98
+raven_passives:relic_hunter/salt_shrine/3/2,Apply Balm · Dusthall Salt Shrine,False,-1062.86,-741.3
+raven_passives:relic_hunter/salt_shrine/3/3,Bind · Dusthall Salt Shrine,False,-1118.78,-757.47
+raven_passives:relic_hunter/salt_shrine/3/4,Appraise · Dusthall Salt Shrine,False,-1146.67,-806.45
+raven_passives:relic_hunter/salt_shrine/3/5,Knit Wounds · Dusthall Salt Shrine,False,-1186.32,-860.98
+raven_passives:relic_hunter/salt_shrine/3/6,Find Stillness · Dusthall Salt Shrine,False,-1007.46,-825.07
+raven_passives:relic_hunter/salt_shrine/3/7,Attune · Dusthall Salt Shrine,False,-1016.98,-881.27
+raven_passives:relic_hunter/salt_shrine/3/8,Second Look · Dusthall Salt Shrine,False,-1056.7,-933.29
+raven_passives:relic_hunter/salt_shrine/3/9,Deep Focus · Dusthall Salt Shrine,False,-1113.72,-932.2
+raven_passives:relic_hunter/salt_shrine/4/1,Spot a Glint · Nightglass Salt Shrine,False,-1293.79,-992.77
+raven_passives:relic_hunter/salt_shrine/4/10,Sift · Nightglass Salt Shrine,False,-1487.07,-1154.85
+raven_passives:relic_hunter/salt_shrine/4/11,Saltglass Covenant,False,-1425.13,-1081.82
+raven_passives:relic_hunter/salt_shrine/4/12,Convalesce · Nightglass Salt Shrine,False,-1515.14,-1162.62
+raven_passives:relic_hunter/salt_shrine/4/2,Apply Balm · Nightglass Salt Shrine,False,-1356.69,-984.88
+raven_passives:relic_hunter/salt_shrine/4/3,Bind · Nightglass Salt Shrine,False,-1424.26,-980.08
+raven_passives:relic_hunter/salt_shrine/4/4,Appraise · Nightglass Salt Shrine,False,-1477.36,-1008.55
+raven_passives:relic_hunter/salt_shrine/4/5,Curse-Bearer's Ledger,False,-1485.55,-1071.29
+raven_passives:relic_hunter/salt_shrine/4/6,Find Stillness · Nightglass Salt Shrine,False,-1307.16,-1055.32
+raven_passives:relic_hunter/salt_shrine/4/7,Attune · Nightglass Salt Shrine,False,-1320.34,-1106.45
+raven_passives:relic_hunter/salt_shrine/4/8,Second Look · Nightglass Salt Shrine,False,-1348.0,-1153.43
+raven_passives:relic_hunter/salt_shrine/4/9,Deep Focus · Nightglass Salt Shrine,False,-1430.15,-1158.22
+raven_passives:relic_hunter/salt_shrine/5/1,Spot a Glint · Deepvault Salt Shrine,False,-1586.54,-1217.41
+raven_passives:relic_hunter/salt_shrine/5/10,Sift · Deepvault Salt Shrine,False,-1786.98,-1367.19
+raven_passives:relic_hunter/salt_shrine/5/11,Deepvault Salt Shrine,False,-1705.07,-1308.36
+raven_passives:relic_hunter/salt_shrine/5/12,Convalesce · Deepvault Salt Shrine,False,-1807.89,-1387.24
+raven_passives:relic_hunter/salt_shrine/5/2,Apply Balm · Deepvault Salt Shrine,False,-1643.0,-1203.09
+raven_passives:relic_hunter/salt_shrine/5/3,Bind · Deepvault Salt Shrine,False,-1697.5,-1226.76
+raven_passives:relic_hunter/salt_shrine/5/4,Appraise · Deepvault Salt Shrine,False,-1757.2,-1214.4
+raven_passives:relic_hunter/salt_shrine/5/5,Knit Wounds · Deepvault Salt Shrine,False,-1793.66,-1276.01
+raven_passives:relic_hunter/salt_shrine/5/6,Find Stillness · Deepvault Salt Shrine,False,-1569.7,-1283.95
+raven_passives:relic_hunter/salt_shrine/5/7,Attune · Deepvault Salt Shrine,False,-1581.87,-1345.33
+raven_passives:relic_hunter/salt_shrine/5/8,Second Look · Deepvault Salt Shrine,False,-1637.85,-1372.74
+raven_passives:relic_hunter/salt_shrine/5/9,Deep Focus · Deepvault Salt Shrine,False,-1726.57,-1375.03
+raven_passives:relic_hunter/schools/brine/inner/0,,False,-787.86,-787.86
+raven_passives:relic_hunter/schools/brine/inner/1,,False,-832.67,-796.61
+raven_passives:relic_hunter/schools/brine/inner/2,,False,-877.57,-809.67
+raven_passives:relic_hunter/schools/brine/inner/3,,False,-925.44,-828.38
+raven_passives:relic_hunter/schools/brine/inner/4,,False,-904.3,-859.72
+raven_passives:relic_hunter/schools/brine/inner/5,,False,-773.17,-826.3
+raven_passives:relic_hunter/schools/brine/inner/6,,False,-805.25,-854.04
+raven_passives:relic_hunter/schools/brine/inner/7,,False,-834.97,-877.73
+raven_passives:relic_hunter/schools/brine/inner/8,,False,-871.4,-909.69
+raven_passives:relic_hunter/schools/brine/inner/9,,False,-890.75,-885.97
+raven_passives:relic_hunter/schools/brine/outer/0,,False,-1309.69,-1309.7
+raven_passives:relic_hunter/schools/brine/outer/1,,False,-1355.35,-1311.15
+raven_passives:relic_hunter/schools/brine/outer/2,,False,-1392.14,-1300.2
+raven_passives:relic_hunter/schools/brine/outer/3,,False,-1437.23,-1327.89
+raven_passives:relic_hunter/schools/brine/outer/4,,False,-1394.33,-1336.35
+raven_passives:relic_hunter/schools/brine/outer/5,,False,-1311.55,-1350.66
+raven_passives:relic_hunter/schools/brine/outer/6,,False,-1297.19,-1382.28
+raven_passives:relic_hunter/schools/brine/outer/7,,False,-1322.13,-1428.0
+raven_passives:relic_hunter/schools/brine/outer/8,,False,-1348.06,-1397.57
+raven_passives:relic_hunter/schools/brine/outer/9,,False,-1412.33,-1412.34
+raven_passives:relic_hunter/schools/lode/inner/0,,False,-1076.24,-288.38
+raven_passives:relic_hunter/schools/lode/inner/1,,False,-1115.91,-269.19
+raven_passives:relic_hunter/schools/lode/inner/2,,False,-1141.8,-243.8
+raven_passives:relic_hunter/schools/lode/inner/3,,False,-1194.6,-245.81
+raven_passives:relic_hunter/schools/lode/inner/4,,False,-1162.15,-272.1
+raven_passives:relic_hunter/schools/lode/inner/5,,False,-1098.92,-320.83
+raven_passives:relic_hunter/schools/lode/inner/6,,False,-1103.09,-353.04
+raven_passives:relic_hunter/schools/lode/inner/7,,False,-1147.82,-379.41
+raven_passives:relic_hunter/schools/lode/inner/8,,False,-1154.11,-342.83
+raven_passives:relic_hunter/schools/lode/inner/9,,False,-1216.44,-325.95
+raven_passives:relic_hunter/schools/lode/outer/0,,False,-1789.09,-479.38
+raven_passives:relic_hunter/schools/lode/outer/1,,False,-1832.79,-462.45
+raven_passives:relic_hunter/schools/lode/outer/2,,False,-1878.56,-449.66
+raven_passives:relic_hunter/schools/lode/outer/3,,False,-1929.6,-440.62
+raven_passives:relic_hunter/schools/lode/outer/4,,False,-1926.42,-481.09
+raven_passives:relic_hunter/schools/lode/outer/5,,False,-1794.65,-523.15
+raven_passives:relic_hunter/schools/lode/outer/6,,False,-1836.44,-530.73
+raven_passives:relic_hunter/schools/lode/outer/7,,False,-1874.16,-535.93
+raven_passives:relic_hunter/schools/lode/outer/8,,False,-1921.8,-545.04
+raven_passives:relic_hunter/schools/lode/outer/9,,False,-1927.31,-512.66
+raven_passives:relic_hunter/schools/ossuary/inner/0,,False,-557.1,-964.93
+raven_passives:relic_hunter/schools/ossuary/inner/1,,False,-603.75,-974.82
+raven_passives:relic_hunter/schools/ossuary/inner/2,,False,-639.85,-977.04
+raven_passives:relic_hunter/schools/ossuary/inner/3,,False,-665.87,-1014.41
+raven_passives:relic_hunter/schools/ossuary/inner/4,,False,-660.56,-1060.77
+raven_passives:relic_hunter/schools/ossuary/inner/5,,False,-624.35,-1097.21
+raven_passives:relic_hunter/schools/ossuary/inner/6,,False,-573.15,-1093.87
+raven_passives:relic_hunter/schools/ossuary/inner/7,,False,-538.34,-1045.99
+raven_passives:relic_hunter/schools/ossuary/inner/8,,False,-566.13,-1013.87
+raven_passives:relic_hunter/schools/ossuary/inner/9,,False,-612.03,-1031.01
+raven_passives:relic_hunter/schools/ossuary/outer/0,,False,-926.1,-1604.04
+raven_passives:relic_hunter/schools/ossuary/outer/1,,False,-966.49,-1594.77
+raven_passives:relic_hunter/schools/ossuary/outer/2,,False,-1007.52,-1607.88
+raven_passives:relic_hunter/schools/ossuary/outer/3,,False,-1036.48,-1638.36
+raven_passives:relic_hunter/schools/ossuary/outer/4,,False,-1043.41,-1681.39
+raven_passives:relic_hunter/schools/ossuary/outer/5,,False,-912.95,-1641.36
+raven_passives:relic_hunter/schools/ossuary/outer/6,,False,-956.92,-1652.6
+raven_passives:relic_hunter/schools/ossuary/outer/7,,False,-993.64,-1655.89
+raven_passives:relic_hunter/schools/ossuary/outer/8,,False,-1002.88,-1695.91
+raven_passives:relic_hunter/schools/ossuary/outer/9,,False,-983.54,-1735.01
+raven_passives:relic_hunter/schools/prospector/inner/0,,False,-964.92,-557.1
+raven_passives:relic_hunter/schools/prospector/inner/1,,False,-1010.44,-536.08
+raven_passives:relic_hunter/schools/prospector/inner/2,,False,-1053.34,-534.81
+raven_passives:relic_hunter/schools/prospector/inner/3,,False,-1035.03,-571.84
+raven_passives:relic_hunter/schools/prospector/inner/4,,False,-1084.78,-579.62
+raven_passives:relic_hunter/schools/prospector/inner/5,,False,-968.5,-602.61
+raven_passives:relic_hunter/schools/prospector/inner/6,,False,-1016.62,-603.68
+raven_passives:relic_hunter/schools/prospector/inner/7,,False,-994.61,-642.47
+raven_passives:relic_hunter/schools/prospector/inner/8,,False,-1057.36,-639.02
+raven_passives:relic_hunter/schools/prospector/inner/9,,False,-1104.67,-632.56
+raven_passives:relic_hunter/schools/prospector/outer/0,,False,-1604.06,-926.1
+raven_passives:relic_hunter/schools/prospector/outer/1,,False,-1647.95,-934.77
+raven_passives:relic_hunter/schools/prospector/outer/2,,False,-1685.76,-914.83
+raven_passives:relic_hunter/schools/prospector/outer/3,,False,-1723.47,-907.2
+raven_passives:relic_hunter/schools/prospector/outer/4,,False,-1732.57,-948.61
+raven_passives:relic_hunter/schools/prospector/outer/5,,False,-1642.39,-974.66
+raven_passives:relic_hunter/schools/prospector/outer/6,,False,-1641.19,-1010.19
+raven_passives:relic_hunter/schools/prospector/outer/7,,False,-1662.58,-1052.02
+raven_passives:relic_hunter/schools/prospector/outer/8,,False,-1692.83,-1023.45
+raven_passives:relic_hunter/schools/prospector/outer/9,,False,-1733.6,-998.09
+raven_passives:relic_hunter/specialization/cap,,False,-300.23,-13.99
+raven_passives:relic_hunter/specialization/entry,,False,-236.01,-91.23
+raven_passives:relic_hunter/specialization/left,,False,-277.59,-85.21
+raven_passives:relic_hunter/specialization/left_end,,False,-300.78,-57.03
+raven_passives:relic_hunter/specialization/right,,False,-234.95,-49.05
+raven_passives:relic_hunter/specialization/right_end,,False,-258.15,-20.87
+raven_passives:relic_hunter/techniques/seam_echo,,False,-358.03,-13.87
+raven_passives:spellcraft/1,Spellcraft,True,65.82,-38.0
+raven_passives:spellcraft/2,Focused Study,False,99.59,-57.5
+raven_passives:spellcraft/3,Quiet Mind,False,135.1,-78.0
+raven_passives:spellcraft/4,Deep Reserve,False,171.47,-99.0
+raven_passives:spellcraft/5,Spell Shaping,False,210.44,-121.5
+raven_passives:spellcraft/6,Borrowed Power,False,254.61,-147.0
+raven_passives:spellcraft/7,Clear Thought,False,155.97,-43.86
+raven_passives:spellcraft/8,Recover Focus,False,202.07,-52.0
+raven_passives:spellcraft/9,Patient Casting,False,238.58,-70.77
+raven_passives:spellcraft/blood_price,,False,378,-204
+raven_passives:spellcraft/lantern_choir/1/1,Draw Breath · Rushlight Lantern Choir,False,415.55,-318.87
+raven_passives:spellcraft/lantern_choir/1/10,Endure · Rushlight Lantern Choir,False,616.57,-470.86
+raven_passives:spellcraft/lantern_choir/1/11,Rushlight Lantern Choir,False,545.51,-418.58
+raven_passives:spellcraft/lantern_choir/1/12,Recall · Rushlight Lantern Choir,False,636.9,-488.71
+raven_passives:spellcraft/lantern_choir/1/2,Find Stillness · Rushlight Lantern Choir,False,422.02,-358.33
+raven_passives:spellcraft/lantern_choir/1/3,Attune · Rushlight Lantern Choir,False,446.5,-407.4
+raven_passives:spellcraft/lantern_choir/1/4,Hardiness · Rushlight Lantern Choir,False,499.29,-429.27
+raven_passives:spellcraft/lantern_choir/1/5,Deep Focus · Rushlight Lantern Choir,False,538.72,-472.81
+raven_passives:spellcraft/lantern_choir/1/6,Apply Balm · Rushlight Lantern Choir,False,461.05,-322.14
+raven_passives:spellcraft/lantern_choir/1/7,Bind · Rushlight Lantern Choir,False,515.13,-335.39
+raven_passives:spellcraft/lantern_choir/1/8,Steady Pulse · Rushlight Lantern Choir,False,552.01,-378.27
+raven_passives:spellcraft/lantern_choir/1/9,Knit Wounds · Rushlight Lantern Choir,False,599.91,-401.88
+raven_passives:spellcraft/lantern_choir/2/1,Draw Breath · Inkfell Lantern Choir,False,708.31,-543.51
+raven_passives:spellcraft/lantern_choir/2/10,Endure · Inkfell Lantern Choir,False,905.38,-694.72
+raven_passives:spellcraft/lantern_choir/2/11,Still Hour,False,836.56,-636.57
+raven_passives:spellcraft/lantern_choir/2/12,Recall · Inkfell Lantern Choir,False,929.65,-713.35
+raven_passives:spellcraft/lantern_choir/2/2,Find Stillness · Inkfell Lantern Choir,False,712.59,-600.52
+raven_passives:spellcraft/lantern_choir/2/3,Attune · Inkfell Lantern Choir,False,726.71,-654.02
+raven_passives:spellcraft/lantern_choir/2/4,Hardiness · Inkfell Lantern Choir,False,761.5,-706.9
+raven_passives:spellcraft/lantern_choir/2/5,Lantern Focus,False,819.41,-703.99
+raven_passives:spellcraft/lantern_choir/2/6,Apply Balm · Inkfell Lantern Choir,False,771.14,-544.78
+raven_passives:spellcraft/lantern_choir/2/7,Bind · Inkfell Lantern Choir,False,831.58,-564.03
+raven_passives:spellcraft/lantern_choir/2/8,Steady Pulse · Inkfell Lantern Choir,False,889.92,-568.77
+raven_passives:spellcraft/lantern_choir/2/9,Knit Wounds · Inkfell Lantern Choir,False,891.34,-624.75
+raven_passives:spellcraft/lantern_choir/3/1,Draw Breath · Moonwell Lantern Choir,False,1001.06,-768.13
+raven_passives:spellcraft/lantern_choir/3/10,Endure · Moonwell Lantern Choir,False,1203.84,-923.73
+raven_passives:spellcraft/lantern_choir/3/11,Moonwell Lantern Choir,False,1127.36,-872.6
+raven_passives:spellcraft/lantern_choir/3/12,Recall · Moonwell Lantern Choir,False,1222.4,-937.98
+raven_passives:spellcraft/lantern_choir/3/2,Find Stillness · Moonwell Lantern Choir,False,1002.67,-834.41
+raven_passives:spellcraft/lantern_choir/3/3,Attune · Moonwell Lantern Choir,False,1035.6,-886.42
+raven_passives:spellcraft/lantern_choir/3/4,Hardiness · Moonwell Lantern Choir,False,1079.3,-930.08
+raven_passives:spellcraft/lantern_choir/3/5,Deep Focus · Moonwell Lantern Choir,False,1146.32,-930.86
+raven_passives:spellcraft/lantern_choir/3/6,Apply Balm · Moonwell Lantern Choir,False,1066.93,-753.61
+raven_passives:spellcraft/lantern_choir/3/7,Bind · Moonwell Lantern Choir,False,1126.61,-770.79
+raven_passives:spellcraft/lantern_choir/3/8,Steady Pulse · Moonwell Lantern Choir,False,1167.99,-811.31
+raven_passives:spellcraft/lantern_choir/3/9,Knit Wounds · Moonwell Lantern Choir,False,1197.27,-867.42
+raven_passives:spellcraft/lantern_choir/4/1,Draw Breath · Glassmere Lantern Choir,False,1293.79,-992.77
+raven_passives:spellcraft/lantern_choir/4/10,Endure · Glassmere Lantern Choir,False,1495.62,-1143.7
+raven_passives:spellcraft/lantern_choir/4/11,Glassmere Lantern Choir,False,1423.74,-1092.48
+raven_passives:spellcraft/lantern_choir/4/12,Recall · Glassmere Lantern Choir,False,1515.14,-1162.62
+raven_passives:spellcraft/lantern_choir/4/2,Find Stillness · Glassmere Lantern Choir,False,1285.0,-1051.76
+raven_passives:spellcraft/lantern_choir/4/3,Attune · Glassmere Lantern Choir,False,1297.4,-1115.94
+raven_passives:spellcraft/lantern_choir/4/4,Hardiness · Glassmere Lantern Choir,False,1359.12,-1126.77
+raven_passives:spellcraft/lantern_choir/4/5,Almanac Reader,False,1394.3,-1175.7
+raven_passives:spellcraft/lantern_choir/4/6,Apply Balm · Glassmere Lantern Choir,False,1352.85,-978.1
+raven_passives:spellcraft/lantern_choir/4/7,Bind · Glassmere Lantern Choir,False,1417.57,-976.96
+raven_passives:spellcraft/lantern_choir/4/8,Steady Pulse · Glassmere Lantern Choir,False,1447.79,-1028.94
+raven_passives:spellcraft/lantern_choir/4/9,Knit Wounds · Glassmere Lantern Choir,False,1499.86,-1047.0
+raven_passives:spellcraft/lantern_choir/5/1,Draw Breath · Starvault Lantern Choir,False,1586.54,-1217.41
+raven_passives:spellcraft/lantern_choir/5/10,Endure · Starvault Lantern Choir,False,1783.61,-1368.62
+raven_passives:spellcraft/lantern_choir/5/11,Severed Standard,False,1715.11,-1310.06
+raven_passives:spellcraft/lantern_choir/5/12,Recall · Starvault Lantern Choir,False,1807.89,-1387.24
+raven_passives:spellcraft/lantern_choir/5/2,Find Stillness · Starvault Lantern Choir,False,1586.84,-1279.26
+raven_passives:spellcraft/lantern_choir/5/3,Attune · Starvault Lantern Choir,False,1598.06,-1335.87
+raven_passives:spellcraft/lantern_choir/5/4,Hardiness · Starvault Lantern Choir,False,1631.58,-1389.97
+raven_passives:spellcraft/lantern_choir/5/5,Deep Focus · Starvault Lantern Choir,False,1693.07,-1383.35
+raven_passives:spellcraft/lantern_choir/5/6,Apply Balm · Starvault Lantern Choir,False,1652.52,-1214.32
+raven_passives:spellcraft/lantern_choir/5/7,Bind · Starvault Lantern Choir,False,1714.27,-1231.56
+raven_passives:spellcraft/lantern_choir/5/8,Steady Pulse · Starvault Lantern Choir,False,1774.35,-1233.38
+raven_passives:spellcraft/lantern_choir/5/9,Knit Wounds · Starvault Lantern Choir,False,1772.8,-1294.14
+raven_passives:spellcraft/ley_archive/1/1,Spot a Glint · Rushlight Ley Archive,False,483.93,-200.45
+raven_passives:spellcraft/ley_archive/1/10,Sift · Rushlight Ley Archive,False,719.15,-291.12
+raven_passives:spellcraft/ley_archive/1/11,Rushlight Ley Archive,False,628.3,-265.84
+raven_passives:spellcraft/ley_archive/1/12,Reservoir · Rushlight Ley Archive,False,741.69,-307.22
+raven_passives:spellcraft/ley_archive/1/2,Draw Power · Rushlight Ley Archive,False,516.71,-239.54
+raven_passives:spellcraft/ley_archive/1/3,Store · Rushlight Ley Archive,False,554.31,-282.12
+raven_passives:spellcraft/ley_archive/1/4,Appraise · Rushlight Ley Archive,False,606.74,-310.93
+raven_passives:spellcraft/ley_archive/1/5,Wellhead · Rushlight Ley Archive,False,657.03,-305.33
+raven_passives:spellcraft/ley_archive/1/6,Find Stillness · Rushlight Ley Archive,False,537.44,-198.81
+raven_passives:spellcraft/ley_archive/1/7,Attune · Rushlight Ley Archive,False,582.96,-198.14
+raven_passives:spellcraft/ley_archive/1/8,Second Look · Rushlight Ley Archive,False,634.41,-206.33
+raven_passives:spellcraft/ley_archive/1/9,Deep Focus · Rushlight Ley Archive,False,687.44,-255.26
+raven_passives:spellcraft/ley_archive/2/1,Spot a Glint · Inkfell Ley Archive,False,824.83,-341.66
+raven_passives:spellcraft/ley_archive/2/10,Sift · Inkfell Ley Archive,False,1054.89,-440.06
+raven_passives:spellcraft/ley_archive/2/11,Spellweaver's Measure,False,962.86,-398.83
+raven_passives:spellcraft/ley_archive/2/12,Reservoir · Inkfell Ley Archive,False,1082.61,-448.43
+raven_passives:spellcraft/ley_archive/2/2,Draw Power · Inkfell Ley Archive,False,843.08,-392.36
+raven_passives:spellcraft/ley_archive/2/3,Store · Inkfell Ley Archive,False,891.42,-426.57
+raven_passives:spellcraft/ley_archive/2/4,Appraise · Inkfell Ley Archive,False,912.93,-480.19
+raven_passives:spellcraft/ley_archive/2/5,Sealed Index,False,982.71,-484.19
+raven_passives:spellcraft/ley_archive/2/6,Find Stillness · Inkfell Ley Archive,False,871.24,-301.5
+raven_passives:spellcraft/ley_archive/2/7,Attune · Inkfell Ley Archive,False,929.27,-285.72
+raven_passives:spellcraft/ley_archive/2/8,Second Look · Inkfell Ley Archive,False,981.62,-318.26
+raven_passives:spellcraft/ley_archive/2/9,Deep Focus · Inkfell Ley Archive,False,1029.86,-387.98
+raven_passives:spellcraft/ley_archive/3/1,Spot a Glint · Moonwell Ley Archive,False,1165.75,-482.87
+raven_passives:spellcraft/ley_archive/3/10,Sift · Moonwell Ley Archive,False,1396.91,-578.62
+raven_passives:spellcraft/ley_archive/3/11,Moonwell Ley Archive,False,1308.88,-532.44
+raven_passives:spellcraft/ley_archive/3/12,Reservoir · Moonwell Ley Archive,False,1423.51,-589.64
+raven_passives:spellcraft/ley_archive/3/2,Draw Power · Moonwell Ley Archive,False,1173.42,-549.81
+raven_passives:spellcraft/ley_archive/3/3,Store · Moonwell Ley Archive,False,1215.38,-590.15
+raven_passives:spellcraft/ley_archive/3/4,Appraise · Moonwell Ley Archive,False,1271.74,-589.81
+raven_passives:spellcraft/ley_archive/3/5,Wellhead · Moonwell Ley Archive,False,1338.79,-596.88
+raven_passives:spellcraft/ley_archive/3/6,Find Stillness · Moonwell Ley Archive,False,1218.26,-459.95
+raven_passives:spellcraft/ley_archive/3/7,Attune · Moonwell Ley Archive,False,1271.7,-440.09
+raven_passives:spellcraft/ley_archive/3/8,Second Look · Moonwell Ley Archive,False,1336.6,-448.48
+raven_passives:spellcraft/ley_archive/3/9,Deep Focus · Moonwell Ley Archive,False,1364.17,-498.4
+raven_passives:spellcraft/ley_archive/4/1,Spot a Glint · Glassmere Ley Archive,False,1506.67,-624.08
+raven_passives:spellcraft/ley_archive/4/10,Sift · Glassmere Ley Archive,False,1743.67,-710.42
+raven_passives:spellcraft/ley_archive/4/11,Glassmere Ley Archive,False,1649.46,-693.29
+raven_passives:spellcraft/ley_archive/4/12,Reservoir · Glassmere Ley Archive,False,1764.43,-730.85
+raven_passives:spellcraft/ley_archive/4/2,Draw Power · Glassmere Ley Archive,False,1531.29,-682.5
+raven_passives:spellcraft/ley_archive/4/3,Store · Glassmere Ley Archive,False,1560.92,-743.42
+raven_passives:spellcraft/ley_archive/4/4,Appraise · Glassmere Ley Archive,False,1612.13,-775.16
+raven_passives:spellcraft/ley_archive/4/5,Wellhead · Glassmere Ley Archive,False,1670.55,-750.88
+raven_passives:spellcraft/ley_archive/4/6,Find Stillness · Glassmere Ley Archive,False,1567.53,-604.38
+raven_passives:spellcraft/ley_archive/4/7,Attune · Glassmere Ley Archive,False,1618.39,-590.23
+raven_passives:spellcraft/ley_archive/4/8,Second Look · Glassmere Ley Archive,False,1672.91,-590.69
+raven_passives:spellcraft/ley_archive/4/9,Deep Focus · Glassmere Ley Archive,False,1718.13,-659.44
+raven_passives:spellcraft/ley_archive/5/1,Spot a Glint · Starvault Ley Archive,False,1847.57,-765.29
+raven_passives:spellcraft/ley_archive/5/10,Sift · Starvault Ley Archive,False,2077.51,-863.99
+raven_passives:spellcraft/ley_archive/5/11,Final Convergence,False,1985.6,-822.46
+raven_passives:spellcraft/ley_archive/5/12,Reservoir · Starvault Ley Archive,False,2105.33,-872.06
+raven_passives:spellcraft/ley_archive/5/2,Draw Power · Starvault Ley Archive,False,1863.4,-821.34
+raven_passives:spellcraft/ley_archive/5/3,Store · Starvault Ley Archive,False,1911.15,-856.71
+raven_passives:spellcraft/ley_archive/5/4,Appraise · Starvault Ley Archive,False,1930.29,-914.58
+raven_passives:spellcraft/ley_archive/5/5,Wellhead · Starvault Ley Archive,False,2001.88,-915.35
+raven_passives:spellcraft/ley_archive/5/6,Find Stillness · Starvault Ley Archive,False,1896.77,-717.43
+raven_passives:spellcraft/ley_archive/5/7,Attune · Starvault Ley Archive,False,1956.02,-697.28
+raven_passives:spellcraft/ley_archive/5/8,Second Look · Starvault Ley Archive,False,2007.75,-732.06
+raven_passives:spellcraft/ley_archive/5/9,Deep Focus · Starvault Ley Archive,False,2054.09,-807.75
+raven_passives:spellcraft/red_margin,,False,347,-167
+raven_passives:spellcraft/rune_forge/1/1,Draw Power · Rushlight Rune Forge,False,318.87,-415.55
+raven_passives:spellcraft/rune_forge/1/10,Reservoir · Rushlight Rune Forge,False,474.47,-618.34
+raven_passives:spellcraft/rune_forge/1/11,Rushlight Rune Forge,False,415.85,-547.61
+raven_passives:spellcraft/rune_forge/1/12,Seal · Rushlight Rune Forge,False,488.71,-636.9
+raven_passives:spellcraft/rune_forge/1/2,Shape a Rune · Rushlight Rune Forge,False,321.76,-465.97
+raven_passives:spellcraft/rune_forge/1/3,Trace · Rushlight Rune Forge,False,346.94,-519.58
+raven_passives:spellcraft/rune_forge/1/4,Store · Rushlight Rune Forge,False,379.86,-571.52
+raven_passives:spellcraft/rune_forge/1/5,Resonance · Rushlight Rune Forge,False,430.49,-600.08
+raven_passives:spellcraft/rune_forge/1/6,Measured Cut · Rushlight Rune Forge,False,367.94,-432.81
+raven_passives:spellcraft/rune_forge/1/7,Hone · Rushlight Rune Forge,False,413.89,-470.51
+raven_passives:spellcraft/rune_forge/1/8,Wellhead · Rushlight Rune Forge,False,446.32,-518.0
+raven_passives:spellcraft/rune_forge/1/9,Deep Edge · Rushlight Rune Forge,False,469.33,-572.55
+raven_passives:spellcraft/rune_forge/2/1,Draw Power · Inkfell Rune Forge,False,543.51,-708.31
+raven_passives:spellcraft/rune_forge/2/10,Reservoir · Inkfell Rune Forge,False,699.2,-906.48
+raven_passives:spellcraft/rune_forge/2/11,Cinder Conduit,False,643.22,-838.26
+raven_passives:spellcraft/rune_forge/2/12,Seal · Inkfell Rune Forge,False,713.35,-929.65
+raven_passives:spellcraft/rune_forge/2/2,Shape a Rune · Inkfell Rune Forge,False,524.25,-759.84
+raven_passives:spellcraft/rune_forge/2/3,Trace · Inkfell Rune Forge,False,522.96,-823.05
+raven_passives:spellcraft/rune_forge/2/4,Store · Inkfell Rune Forge,False,576.93,-851.19
+raven_passives:spellcraft/rune_forge/2/5,Banked Embers,False,599.13,-907.03
+raven_passives:spellcraft/rune_forge/2/6,Measured Cut · Inkfell Rune Forge,False,600.52,-712.59
+raven_passives:spellcraft/rune_forge/2/7,Hone · Inkfell Rune Forge,False,660.75,-730.69
+raven_passives:spellcraft/rune_forge/2/8,Wellhead · Inkfell Rune Forge,False,678.41,-786.89
+raven_passives:spellcraft/rune_forge/2/9,Grimoire Grip,False,723.26,-818.55
+raven_passives:spellcraft/rune_forge/3/1,Draw Power · Moonwell Rune Forge,False,768.13,-1001.06
+raven_passives:spellcraft/rune_forge/3/10,Reservoir · Moonwell Rune Forge,False,919.35,-1198.13
+raven_passives:spellcraft/rune_forge/3/11,Moonwell Rune Forge,False,868.12,-1123.99
+raven_passives:spellcraft/rune_forge/3/12,Seal · Moonwell Rune Forge,False,937.98,-1222.4
+raven_passives:spellcraft/rune_forge/3/2,Shape a Rune · Moonwell Rune Forge,False,755.01,-1059.0
+raven_passives:spellcraft/rune_forge/3/3,Trace · Moonwell Rune Forge,False,753.06,-1115.38
+raven_passives:spellcraft/rune_forge/3/4,Store · Moonwell Rune Forge,False,772.28,-1175.82
+raven_passives:spellcraft/rune_forge/3/5,Resonance · Moonwell Rune Forge,False,831.13,-1186.75
+raven_passives:spellcraft/rune_forge/3/6,Measured Cut · Moonwell Rune Forge,False,830.51,-1016.88
+raven_passives:spellcraft/rune_forge/3/7,Hone · Moonwell Rune Forge,False,884.73,-1050.36
+raven_passives:spellcraft/rune_forge/3/8,Wellhead · Moonwell Rune Forge,False,940.97,-1068.91
+raven_passives:spellcraft/rune_forge/3/9,Deep Edge · Moonwell Rune Forge,False,925.92,-1125.23
+raven_passives:spellcraft/rune_forge/4/1,Draw Power · Glassmere Rune Forge,False,992.77,-1293.79
+raven_passives:spellcraft/rune_forge/4/10,Reservoir · Glassmere Rune Forge,False,1148.37,-1496.57
+raven_passives:spellcraft/rune_forge/4/11,Glass Quench,False,1087.56,-1427.52
+raven_passives:spellcraft/rune_forge/4/12,Seal · Glassmere Rune Forge,False,1162.62,-1515.14
+raven_passives:spellcraft/rune_forge/4/2,Shape a Rune · Glassmere Rune Forge,False,975.42,-1359.48
+raven_passives:spellcraft/rune_forge/4/3,Trace · Glassmere Rune Forge,False,993.21,-1418.59
+raven_passives:spellcraft/rune_forge/4/4,Store · Glassmere Rune Forge,False,1024.04,-1472.12
+raven_passives:spellcraft/rune_forge/4/5,Cinder Taster,False,1089.86,-1489.38
+raven_passives:spellcraft/rune_forge/4/6,Measured Cut · Glassmere Rune Forge,False,1061.81,-1295.46
+raven_passives:spellcraft/rune_forge/4/7,Hone · Glassmere Rune Forge,False,1115.53,-1327.01
+raven_passives:spellcraft/rune_forge/4/8,Wellhead · Glassmere Rune Forge,False,1144.69,-1377.15
+raven_passives:spellcraft/rune_forge/4/9,Deep Edge · Glassmere Rune Forge,False,1157.66,-1439.62
+raven_passives:spellcraft/rune_forge/5/1,Draw Power · Starvault Rune Forge,False,1217.41,-1586.54
+raven_passives:spellcraft/rune_forge/5/10,Reservoir · Starvault Rune Forge,False,1373.35,-1784.53
+raven_passives:spellcraft/rune_forge/5/11,Hollow Kiln,False,1317.12,-1716.5
+raven_passives:spellcraft/rune_forge/5/12,Seal · Starvault Rune Forge,False,1387.24,-1807.89
+raven_passives:spellcraft/rune_forge/5/2,Shape a Rune · Starvault Rune Forge,False,1192.48,-1642.1
+raven_passives:spellcraft/rune_forge/5/3,Trace · Starvault Rune Forge,False,1186.95,-1707.88
+raven_passives:spellcraft/rune_forge/5/4,Store · Starvault Rune Forge,False,1244.48,-1733.85
+raven_passives:spellcraft/rune_forge/5/5,Resonance · Starvault Rune Forge,False,1265.53,-1790.39
+raven_passives:spellcraft/rune_forge/5/6,Measured Cut · Starvault Rune Forge,False,1279.26,-1586.84
+raven_passives:spellcraft/rune_forge/5/7,Hone · Starvault Rune Forge,False,1342.8,-1601.84
+raven_passives:spellcraft/rune_forge/5/8,Wellhead · Starvault Rune Forge,False,1358.03,-1660.32
+raven_passives:spellcraft/rune_forge/5/9,Deep Edge · Starvault Rune Forge,False,1403.89,-1691.02
+raven_passives:spellcraft/scarlet_ink,,False,303,-147
+raven_passives:spellcraft/schools/kiln/inner/0,,False,787.86,-787.86
+raven_passives:spellcraft/schools/kiln/inner/1,,False,779.34,-837.27
+raven_passives:spellcraft/schools/kiln/inner/2,,False,789.22,-879.04
+raven_passives:spellcraft/schools/kiln/inner/3,,False,820.25,-851.77
+raven_passives:spellcraft/schools/kiln/inner/4,,False,840.64,-897.81
+raven_passives:spellcraft/schools/kiln/inner/5,,False,832.75,-779.54
+raven_passives:spellcraft/schools/kiln/inner/6,,False,846.23,-825.74
+raven_passives:spellcraft/schools/kiln/inner/7,,False,878.01,-794.44
+raven_passives:spellcraft/schools/kiln/inner/8,,False,890.92,-855.95
+raven_passives:spellcraft/schools/kiln/inner/9,,False,896.93,-903.32
+raven_passives:spellcraft/schools/kiln/outer/0,,False,1309.7,-1309.69
+raven_passives:spellcraft/schools/kiln/outer/1,,False,1329.44,-1349.85
+raven_passives:spellcraft/schools/kiln/outer/2,,False,1319.96,-1391.53
+raven_passives:spellcraft/schools/kiln/outer/3,,False,1322.36,-1429.93
+raven_passives:spellcraft/schools/kiln/outer/4,,False,1364.71,-1428.0
+raven_passives:spellcraft/schools/kiln/outer/5,,False,1366.53,-1334.16
+raven_passives:spellcraft/schools/kiln/outer/6,,False,1400.54,-1323.8
+raven_passives:spellcraft/schools/kiln/outer/7,,False,1446.48,-1333.62
+raven_passives:spellcraft/schools/kiln/outer/8,,False,1426.71,-1370.24
+raven_passives:spellcraft/schools/kiln/outer/9,,False,1412.77,-1416.18
+raven_passives:spellcraft/schools/orrery/inner/0,,False,1114.21,-0.01
+raven_passives:spellcraft/schools/orrery/inner/1,,False,1156.56,-13.32
+raven_passives:spellcraft/schools/orrery/inner/2,,False,1179.45,-46.8
+raven_passives:spellcraft/schools/orrery/inner/3,,False,1208.44,-70.54
+raven_passives:spellcraft/schools/orrery/inner/4,,False,1236.84,-41.61
+raven_passives:spellcraft/schools/orrery/inner/5,,False,1171.71,21.13
+raven_passives:spellcraft/schools/orrery/inner/6,,False,1188.55,50.21
+raven_passives:spellcraft/schools/orrery/inner/7,,False,1228.13,74.12
+raven_passives:spellcraft/schools/orrery/inner/8,,False,1239.83,37.11
+raven_passives:spellcraft/schools/orrery/inner/9,,False,1262.38,-2.27
+raven_passives:spellcraft/schools/orrery/outer/0,,False,1852.2,0.0
+raven_passives:spellcraft/schools/orrery/outer/1,,False,1881.01,-44.47
+raven_passives:spellcraft/schools/orrery/outer/2,,False,1917.4,-68.69
+raven_passives:spellcraft/schools/orrery/outer/3,,False,1920.26,-24.1
+raven_passives:spellcraft/schools/orrery/outer/4,,False,1967.18,-43.52
+raven_passives:spellcraft/schools/orrery/outer/5,,False,1877.97,40.86
+raven_passives:spellcraft/schools/orrery/outer/6,,False,1920.25,15.67
+raven_passives:spellcraft/schools/orrery/outer/7,,False,1920.4,63.88
+raven_passives:spellcraft/schools/orrery/outer/8,,False,1973.19,26.61
+raven_passives:spellcraft/schools/orrery/outer/9,,False,2010.96,-4.85
+raven_passives:spellcraft/schools/palimpsest/inner/0,,False,1076.23,-288.38
+raven_passives:spellcraft/schools/palimpsest/inner/1,,False,1106.2,-322.81
+raven_passives:spellcraft/schools/palimpsest/inner/2,,False,1139.97,-355.17
+raven_passives:spellcraft/schools/palimpsest/inner/3,,False,1180.11,-387.26
+raven_passives:spellcraft/schools/palimpsest/inner/4,,False,1196.68,-353.29
+raven_passives:spellcraft/schools/palimpsest/inner/5,,False,1102.17,-256.44
+raven_passives:spellcraft/schools/palimpsest/inner/6,,False,1142.23,-270.35
+raven_passives:spellcraft/schools/palimpsest/inner/7,,False,1177.61,-284.24
+raven_passives:spellcraft/schools/palimpsest/inner/8,,False,1223.5,-299.81
+raven_passives:spellcraft/schools/palimpsest/inner/9,,False,1212.64,-328.43
+raven_passives:spellcraft/schools/palimpsest/outer/0,,False,1789.1,-479.38
+raven_passives:spellcraft/schools/palimpsest/outer/1,,False,1813.17,-518.2
+raven_passives:spellcraft/schools/palimpsest/outer/2,,False,1822.09,-555.53
+raven_passives:spellcraft/schools/palimpsest/outer/3,,False,1868.61,-580.74
+raven_passives:spellcraft/schools/palimpsest/outer/4,,False,1854.49,-539.36
+raven_passives:spellcraft/schools/palimpsest/outer/5,,False,1825.49,-460.51
+raven_passives:spellcraft/schools/palimpsest/outer/6,,False,1845.7,-432.27
+raven_passives:spellcraft/schools/palimpsest/outer/7,,False,1897.76,-431.01
+raven_passives:spellcraft/schools/palimpsest/outer/8,,False,1884.37,-468.67
+raven_passives:spellcraft/schools/palimpsest/outer/9,,False,1929.3,-516.95
+raven_passives:spellcraft/schools/vespers/inner/0,,False,964.93,-557.1
+raven_passives:spellcraft/schools/vespers/inner/1,,False,957.32,-594.78
+raven_passives:spellcraft/schools/vespers/inner/2,,False,971.63,-634.05
+raven_passives:spellcraft/schools/vespers/inner/3,,False,1002.37,-662.64
+raven_passives:spellcraft/schools/vespers/inner/4,,False,1044.64,-670.68
+raven_passives:spellcraft/schools/vespers/inner/5,,False,1001.09,-546.04
+raven_passives:spellcraft/schools/vespers/inner/6,,False,1013.57,-587.76
+raven_passives:spellcraft/schools/vespers/inner/7,,False,1018.02,-622.57
+raven_passives:spellcraft/schools/vespers/inner/8,,False,1057.54,-632.63
+raven_passives:spellcraft/schools/vespers/inner/9,,False,1095.36,-615.48
+raven_passives:spellcraft/schools/vespers/outer/0,,False,1604.04,-926.1
+raven_passives:spellcraft/schools/vespers/outer/1,,False,1612.36,-975.33
+raven_passives:spellcraft/schools/vespers/outer/2,,False,1613.22,-1013.42
+raven_passives:spellcraft/schools/vespers/outer/3,,False,1650.59,-1039.44
+raven_passives:spellcraft/schools/vespers/outer/4,,False,1698.25,-1032.21
+raven_passives:spellcraft/schools/vespers/outer/5,,False,1736.61,-992.85
+raven_passives:spellcraft/schools/vespers/outer/6,,False,1734.8,-938.75
+raven_passives:spellcraft/schools/vespers/outer/7,,False,1687.27,-903.21
+raven_passives:spellcraft/schools/vespers/outer/8,,False,1653.67,-933.91
+raven_passives:spellcraft/schools/vespers/outer/9,,False,1669.54,-982.03
+raven_passives:spellcraft/specialization/cap,,False,162.23,-253.01
+raven_passives:spellcraft/specialization/entry,,False,197.01,-158.77
+raven_passives:spellcraft/specialization/left,,False,212.59,-197.79
+raven_passives:spellcraft/specialization/left_end,,False,199.78,-231.97
+raven_passives:spellcraft/specialization/right,,False,159.95,-178.95
+raven_passives:spellcraft/specialization/right_end,,False,147.15,-213.13
+raven_passives:spellcraft/star_sling/1/1,Find Stillness · Rushlight Star Sling,False,519.32,-68.37
+raven_passives:spellcraft/star_sling/1/10,Recall · Rushlight Star Sling,False,767.14,-102.8
+raven_passives:spellcraft/star_sling/1/11,Rushlight Star Sling,False,667.44,-87.87
+raven_passives:spellcraft/star_sling/1/12,Held Breath · Rushlight Star Sling,False,795.94,-104.79
+raven_passives:spellcraft/star_sling/1/2,Loose · Rushlight Star Sling,False,552.2,-96.35
+raven_passives:spellcraft/star_sling/1/3,True Flight · Rushlight Star Sling,False,608.35,-112.1
+raven_passives:spellcraft/star_sling/1/4,Attune · Rushlight Star Sling,False,644.99,-142.52
+raven_passives:spellcraft/star_sling/1/5,Read the Wind · Rushlight Star Sling,False,712.21,-137.96
+raven_passives:spellcraft/star_sling/1/6,Shape a Rune · Rushlight Star Sling,False,550.77,-40.06
+raven_passives:spellcraft/star_sling/1/7,Trace · Rushlight Star Sling,False,600.8,-24.01
+raven_passives:spellcraft/star_sling/1/8,Deep Focus · Rushlight Star Sling,False,660.42,-37.07
+raven_passives:spellcraft/star_sling/1/9,Resonance · Rushlight Star Sling,False,727.54,-73.64
+raven_passives:spellcraft/star_sling/2/1,Find Stillness · Inkfell Star Sling,False,885.17,-116.54
+raven_passives:spellcraft/star_sling/2/10,Recall · Inkfell Star Sling,False,1133.23,-149.2
+raven_passives:spellcraft/star_sling/2/11,Inkfell Star Sling,False,1036.19,-127.89
+raven_passives:spellcraft/star_sling/2/12,Held Breath · Inkfell Star Sling,False,1161.77,-152.96
+raven_passives:spellcraft/star_sling/2/2,Loose · Inkfell Star Sling,False,910.62,-175.3
+raven_passives:spellcraft/star_sling/2/3,True Flight · Inkfell Star Sling,False,961.85,-202.46
+raven_passives:spellcraft/star_sling/2/4,Attune · Inkfell Star Sling,False,1015.82,-189.11
+raven_passives:spellcraft/star_sling/2/5,Read the Wind · Inkfell Star Sling,False,1082.15,-179.86
+raven_passives:spellcraft/star_sling/2/6,Shape a Rune · Inkfell Star Sling,False,929.7,-83.55
+raven_passives:spellcraft/star_sling/2/7,Trace · Inkfell Star Sling,False,976.12,-52.79
+raven_passives:spellcraft/star_sling/2/8,Deep Focus · Inkfell Star Sling,False,1041.01,-44.6
+raven_passives:spellcraft/star_sling/2/9,Resonance · Inkfell Star Sling,False,1080.57,-83.46
+raven_passives:spellcraft/star_sling/3/1,Find Stillness · Moonwell Star Sling,False,1251.0,-164.69
+raven_passives:spellcraft/star_sling/3/10,Recall · Moonwell Star Sling,False,1502.23,-187.09
+raven_passives:spellcraft/star_sling/3/11,Tempered Circuit,False,1406.88,-194.27
+raven_passives:spellcraft/star_sling/3/12,Held Breath · Moonwell Star Sling,False,1527.62,-201.11
+raven_passives:spellcraft/star_sling/3/2,Loose · Moonwell Star Sling,False,1290.18,-213.0
+raven_passives:spellcraft/star_sling/3/3,True Flight · Moonwell Star Sling,False,1334.91,-262.64
+raven_passives:spellcraft/star_sling/3/4,Attune · Moonwell Star Sling,False,1392.62,-279.95
+raven_passives:spellcraft/star_sling/3/5,Read the Wind · Moonwell Star Sling,False,1442.4,-242.98
+raven_passives:spellcraft/star_sling/3/6,Shape a Rune · Moonwell Star Sling,False,1304.51,-131.55
+raven_passives:spellcraft/star_sling/3/7,Trace · Moonwell Star Sling,False,1349.92,-105.86
+raven_passives:spellcraft/star_sling/3/8,Deep Focus · Moonwell Star Sling,False,1402.69,-92.75
+raven_passives:spellcraft/star_sling/3/9,Resonance · Moonwell Star Sling,False,1464.25,-145.7
+raven_passives:spellcraft/star_sling/4/1,Find Stillness · Glassmere Star Sling,False,1616.85,-212.86
+raven_passives:spellcraft/star_sling/4/10,Recall · Glassmere Star Sling,False,1864.5,-248.61
+raven_passives:spellcraft/star_sling/4/11,Glassmere Star Sling,False,1764.97,-232.36
+raven_passives:spellcraft/star_sling/4/12,Held Breath · Glassmere Star Sling,False,1893.45,-249.27
+raven_passives:spellcraft/star_sling/4/2,Loose · Glassmere Star Sling,False,1646.83,-261.7
+raven_passives:spellcraft/star_sling/4/3,True Flight · Glassmere Star Sling,False,1702.16,-283.21
+raven_passives:spellcraft/star_sling/4/4,Attune · Glassmere Star Sling,False,1735.86,-333.13
+raven_passives:spellcraft/star_sling/4/5,Read the Wind · Glassmere Star Sling,False,1805.04,-316.08
+raven_passives:spellcraft/star_sling/4/6,Shape a Rune · Glassmere Star Sling,False,1651.82,-155.58
+raven_passives:spellcraft/star_sling/4/7,Trace · Glassmere Star Sling,False,1703.79,-121.77
+raven_passives:spellcraft/star_sling/4/8,Deep Focus · Glassmere Star Sling,False,1762.78,-141.52
+raven_passives:spellcraft/star_sling/4/9,Resonance · Glassmere Star Sling,False,1827.22,-201.32
+raven_passives:spellcraft/star_sling/5/1,Find Stillness · Starvault Star Sling,False,1982.7,-261.03
+raven_passives:spellcraft/star_sling/5/10,Recall · Starvault Star Sling,False,2230.76,-293.69
+raven_passives:spellcraft/star_sling/5/11,Relay Spire,False,2133.85,-271.32
+raven_passives:spellcraft/star_sling/5/12,Held Breath · Starvault Star Sling,False,2259.3,-297.44
+raven_passives:spellcraft/star_sling/5/2,Loose · Starvault Star Sling,False,2006.73,-327.8
+raven_passives:spellcraft/star_sling/5/3,True Flight · Starvault Star Sling,False,2057.45,-357.03
+raven_passives:spellcraft/star_sling/5/4,Attune · Starvault Star Sling,False,2112.16,-340.48
+raven_passives:spellcraft/star_sling/5/5,Coil Reader,False,2179.01,-328.62
+raven_passives:spellcraft/star_sling/5/6,Shape a Rune · Starvault Star Sling,False,2027.79,-222.42
+raven_passives:spellcraft/star_sling/5/7,Trace · Starvault Star Sling,False,2074.39,-186.97
+raven_passives:spellcraft/star_sling/5/8,Deep Focus · Starvault Star Sling,False,2139.26,-177.59
+raven_passives:spellcraft/star_sling/5/9,Resonance · Starvault Star Sling,False,2178.72,-221.05
+raven_passives:spellcraft/star_sling/thunder_debt,Thunder Debt,False,2220.76,-408.07
+raven_passives:spellcraft/techniques/steam_veil,,False,191.03,-303.13
+raven_passives:vanguard/1,Vanguard,True,0.0,-76.0
+raven_passives:vanguard/2,Steady Grip,False,0.0,-115.0
+raven_passives:vanguard/3,Edge Practice,False,0.0,-156.0
+raven_passives:vanguard/4,Close Quarters,False,0.0,-198.0
+raven_passives:vanguard/5,Steel Tempo,False,0.0,-243.0
+raven_passives:vanguard/6,Heavy Commitment,False,0.0,-294.0
+raven_passives:vanguard/7,Deflection,False,40.0,-157.0
+raven_passives:vanguard/8,Brace,False,56.0,-201.0
+raven_passives:vanguard/9,Hold the Line,False,58.0,-242.0
+raven_passives:vanguard/anvil_guard/1/1,Patch Up · Ashgate Anvil Guard,False,-200.45,-483.93
+raven_passives:vanguard/anvil_guard/1/10,Reforge · Ashgate Anvil Guard,False,-295.24,-717.43
+raven_passives:vanguard/anvil_guard/1/11,Ashgate Anvil Guard,False,-263.13,-635.26
+raven_passives:vanguard/anvil_guard/1/12,Brace · Ashgate Anvil Guard,False,-307.22,-741.69
+raven_passives:vanguard/anvil_guard/1/2,Set Guard · Ashgate Anvil Guard,False,-236.9,-500.39
+raven_passives:vanguard/anvil_guard/1/3,Rivet · Ashgate Anvil Guard,False,-277.95,-536.73
+raven_passives:vanguard/anvil_guard/1/4,Refit · Ashgate Anvil Guard,False,-285.42,-593.39
+raven_passives:vanguard/anvil_guard/1/5,Overlapping Plate · Ashgate Anvil Guard,False,-317.27,-642.74
+raven_passives:vanguard/anvil_guard/1/6,Measured Cut · Ashgate Anvil Guard,False,-191.84,-528.72
+raven_passives:vanguard/anvil_guard/1/7,Hone · Ashgate Anvil Guard,False,-190.64,-584.39
+raven_passives:vanguard/anvil_guard/1/8,Temper · Ashgate Anvil Guard,False,-222.51,-631.11
+raven_passives:vanguard/anvil_guard/1/9,Deep Edge · Ashgate Anvil Guard,False,-232.91,-683.49
+raven_passives:vanguard/anvil_guard/2/1,Patch Up · Redwall Anvil Guard,False,-341.66,-824.83
+raven_passives:vanguard/anvil_guard/2/10,Reforge · Redwall Anvil Guard,False,-436.72,-1054.32
+raven_passives:vanguard/anvil_guard/2/11,Iron Oath,False,-398.36,-972.8
+raven_passives:vanguard/anvil_guard/2/12,Brace · Redwall Anvil Guard,False,-448.43,-1082.61
+raven_passives:vanguard/anvil_guard/2/2,Set Guard · Redwall Anvil Guard,False,-395.62,-843.72
+raven_passives:vanguard/anvil_guard/2/3,Rivet · Redwall Anvil Guard,False,-443.65,-871.22
+raven_passives:vanguard/anvil_guard/2/4,Refit · Redwall Anvil Guard,False,-485.71,-918.5
+raven_passives:vanguard/anvil_guard/2/5,Guarded Riposte,False,-467.92,-973.68
+raven_passives:vanguard/anvil_guard/2/6,Measured Cut · Redwall Anvil Guard,False,-326.63,-885.85
+raven_passives:vanguard/anvil_guard/2/7,Hone · Redwall Anvil Guard,False,-329.58,-949.21
+raven_passives:vanguard/anvil_guard/2/8,Temper · Redwall Anvil Guard,False,-319.05,-1006.79
+raven_passives:vanguard/anvil_guard/2/9,Runesmith's Grip,False,-372.76,-1022.66
+raven_passives:vanguard/anvil_guard/3/1,Patch Up · Flintwatch Anvil Guard,False,-482.87,-1165.75
+raven_passives:vanguard/anvil_guard/3/10,Reforge · Flintwatch Anvil Guard,False,-580.68,-1401.89
+raven_passives:vanguard/anvil_guard/3/11,Arc Furnace,False,-551.09,-1314.79
+raven_passives:vanguard/anvil_guard/3/12,Brace · Flintwatch Anvil Guard,False,-589.64,-1423.51
+raven_passives:vanguard/anvil_guard/3/2,Set Guard · Flintwatch Anvil Guard,False,-546.48,-1184.46
+raven_passives:vanguard/anvil_guard/3/3,Rivet · Flintwatch Anvil Guard,False,-588.19,-1229.73
+raven_passives:vanguard/anvil_guard/3/4,Refit · Flintwatch Anvil Guard,False,-619.05,-1283.24
+raven_passives:vanguard/anvil_guard/3/5,Overlapping Plate · Flintwatch Anvil Guard,False,-602.45,-1348.18
+raven_passives:vanguard/anvil_guard/3/6,Measured Cut · Flintwatch Anvil Guard,False,-451.8,-1225.62
+raven_passives:vanguard/anvil_guard/3/7,Hone · Flintwatch Anvil Guard,False,-452.94,-1287.71
+raven_passives:vanguard/anvil_guard/3/8,Temper · Flintwatch Anvil Guard,False,-481.38,-1338.17
+raven_passives:vanguard/anvil_guard/3/9,Deep Edge · Flintwatch Anvil Guard,False,-527.99,-1380.98
+raven_passives:vanguard/anvil_guard/4/1,Patch Up · Ironmere Anvil Guard,False,-624.08,-1506.67
+raven_passives:vanguard/anvil_guard/4/10,Reforge · Ironmere Anvil Guard,False,-717.63,-1740.68
+raven_passives:vanguard/anvil_guard/4/11,Ironmere Anvil Guard,False,-686.76,-1658.0
+raven_passives:vanguard/anvil_guard/4/12,Brace · Ironmere Anvil Guard,False,-730.85,-1764.43
+raven_passives:vanguard/anvil_guard/4/2,Set Guard · Ironmere Anvil Guard,False,-683.34,-1513.45
+raven_passives:vanguard/anvil_guard/4/3,Rivet · Ironmere Anvil Guard,False,-742.12,-1542.04
+raven_passives:vanguard/anvil_guard/4/4,Refit · Ironmere Anvil Guard,False,-736.61,-1604.46
+raven_passives:vanguard/anvil_guard/4/5,Overlapping Plate · Ironmere Anvil Guard,False,-774.77,-1651.1
+raven_passives:vanguard/anvil_guard/4/6,Measured Cut · Ironmere Anvil Guard,False,-594.62,-1559.91
+raven_passives:vanguard/anvil_guard/4/7,Hone · Ironmere Anvil Guard,False,-576.77,-1622.14
+raven_passives:vanguard/anvil_guard/4/8,Temper · Ironmere Anvil Guard,False,-619.16,-1664.78
+raven_passives:vanguard/anvil_guard/4/9,Deep Edge · Ironmere Anvil Guard,False,-623.13,-1719.75
+raven_passives:vanguard/anvil_guard/5/1,Patch Up · Crownhold Anvil Guard,False,-765.29,-1847.57
+raven_passives:vanguard/anvil_guard/5/10,Reforge · Crownhold Anvil Guard,False,-860.35,-2077.06
+raven_passives:vanguard/anvil_guard/5/11,Crownhold Anvil Guard,False,-821.5,-1995.74
+raven_passives:vanguard/anvil_guard/5/12,Brace · Crownhold Anvil Guard,False,-872.06,-2105.33
+raven_passives:vanguard/anvil_guard/5/2,Set Guard · Crownhold Anvil Guard,False,-824.96,-1863.86
+raven_passives:vanguard/anvil_guard/5/3,Rivet · Crownhold Anvil Guard,False,-876.74,-1889.36
+raven_passives:vanguard/anvil_guard/5/4,Refit · Crownhold Anvil Guard,False,-920.32,-1935.73
+raven_passives:vanguard/anvil_guard/5/5,Overlapping Plate · Crownhold Anvil Guard,False,-898.01,-1993.42
+raven_passives:vanguard/anvil_guard/5/6,Measured Cut · Crownhold Anvil Guard,False,-745.23,-1910.5
+raven_passives:vanguard/anvil_guard/5/7,Hone · Crownhold Anvil Guard,False,-745.9,-1974.6
+raven_passives:vanguard/anvil_guard/5/8,Temper · Crownhold Anvil Guard,False,-732.11,-2033.11
+raven_passives:vanguard/anvil_guard/5/9,Deep Edge · Crownhold Anvil Guard,False,-791.2,-2047.35
+raven_passives:vanguard/pike_lodge/1/1,Draw Breath · Ashgate Pike Lodge,False,-68.37,-519.32
+raven_passives:vanguard/pike_lodge/1/10,Endure · Ashgate Pike Lodge,False,-102.8,-767.14
+raven_passives:vanguard/pike_lodge/1/11,Ashgate Pike Lodge,False,-87.87,-667.44
+raven_passives:vanguard/pike_lodge/1/12,Backswing · Ashgate Pike Lodge,False,-104.79,-795.94
+raven_passives:vanguard/pike_lodge/1/2,Measured Cut · Ashgate Pike Lodge,False,-96.35,-552.2
+raven_passives:vanguard/pike_lodge/1/3,Hone · Ashgate Pike Lodge,False,-112.1,-608.35
+raven_passives:vanguard/pike_lodge/1/4,Hardiness · Ashgate Pike Lodge,False,-142.52,-644.99
+raven_passives:vanguard/pike_lodge/1/5,Deep Edge · Ashgate Pike Lodge,False,-137.96,-712.21
+raven_passives:vanguard/pike_lodge/1/6,First Step · Ashgate Pike Lodge,False,-40.06,-550.77
+raven_passives:vanguard/pike_lodge/1/7,Slip Away · Ashgate Pike Lodge,False,-24.01,-600.8
+raven_passives:vanguard/pike_lodge/1/8,Steady Pulse · Ashgate Pike Lodge,False,-37.07,-660.42
+raven_passives:vanguard/pike_lodge/1/9,Sure Foot · Ashgate Pike Lodge,False,-73.64,-727.54
+raven_passives:vanguard/pike_lodge/2/1,Draw Breath · Redwall Pike Lodge,False,-116.54,-885.17
+raven_passives:vanguard/pike_lodge/2/10,Endure · Redwall Pike Lodge,False,-149.2,-1133.23
+raven_passives:vanguard/pike_lodge/2/11,Redwall Pike Lodge,False,-127.89,-1036.19
+raven_passives:vanguard/pike_lodge/2/12,Backswing · Redwall Pike Lodge,False,-152.96,-1161.77
+raven_passives:vanguard/pike_lodge/2/2,Measured Cut · Redwall Pike Lodge,False,-175.3,-910.62
+raven_passives:vanguard/pike_lodge/2/3,Hone · Redwall Pike Lodge,False,-202.46,-961.85
+raven_passives:vanguard/pike_lodge/2/4,Hardiness · Redwall Pike Lodge,False,-189.11,-1015.82
+raven_passives:vanguard/pike_lodge/2/5,Deep Edge · Redwall Pike Lodge,False,-179.86,-1082.15
+raven_passives:vanguard/pike_lodge/2/6,First Step · Redwall Pike Lodge,False,-83.55,-929.7
+raven_passives:vanguard/pike_lodge/2/7,Slip Away · Redwall Pike Lodge,False,-52.79,-976.12
+raven_passives:vanguard/pike_lodge/2/8,Steady Pulse · Redwall Pike Lodge,False,-44.6,-1041.01
+raven_passives:vanguard/pike_lodge/2/9,Sure Foot · Redwall Pike Lodge,False,-83.46,-1080.57
+raven_passives:vanguard/pike_lodge/3/1,Draw Breath · Flintwatch Pike Lodge,False,-164.69,-1251.0
+raven_passives:vanguard/pike_lodge/3/10,Endure · Flintwatch Pike Lodge,False,-187.09,-1502.23
+raven_passives:vanguard/pike_lodge/3/11,Grounded Conductor,False,-194.27,-1406.88
+raven_passives:vanguard/pike_lodge/3/12,Backswing · Flintwatch Pike Lodge,False,-201.11,-1527.62
+raven_passives:vanguard/pike_lodge/3/2,Measured Cut · Flintwatch Pike Lodge,False,-213.0,-1290.18
+raven_passives:vanguard/pike_lodge/3/3,Hone · Flintwatch Pike Lodge,False,-262.64,-1334.91
+raven_passives:vanguard/pike_lodge/3/4,Hardiness · Flintwatch Pike Lodge,False,-279.95,-1392.62
+raven_passives:vanguard/pike_lodge/3/5,Charged Pursuit,False,-242.98,-1442.4
+raven_passives:vanguard/pike_lodge/3/6,First Step · Flintwatch Pike Lodge,False,-131.55,-1304.51
+raven_passives:vanguard/pike_lodge/3/7,Slip Away · Flintwatch Pike Lodge,False,-105.86,-1349.92
+raven_passives:vanguard/pike_lodge/3/8,Steady Pulse · Flintwatch Pike Lodge,False,-92.75,-1402.69
+raven_passives:vanguard/pike_lodge/3/9,Sure Foot · Flintwatch Pike Lodge,False,-145.7,-1464.25
+raven_passives:vanguard/pike_lodge/4/1,Draw Breath · Ironmere Pike Lodge,False,-212.86,-1616.85
+raven_passives:vanguard/pike_lodge/4/10,Endure · Ironmere Pike Lodge,False,-248.61,-1864.5
+raven_passives:vanguard/pike_lodge/4/11,Ironmere Pike Lodge,False,-232.36,-1764.97
+raven_passives:vanguard/pike_lodge/4/12,Backswing · Ironmere Pike Lodge,False,-249.27,-1893.45
+raven_passives:vanguard/pike_lodge/4/2,Measured Cut · Ironmere Pike Lodge,False,-261.7,-1646.83
+raven_passives:vanguard/pike_lodge/4/3,Hone · Ironmere Pike Lodge,False,-283.21,-1702.16
+raven_passives:vanguard/pike_lodge/4/4,Hardiness · Ironmere Pike Lodge,False,-333.13,-1735.86
+raven_passives:vanguard/pike_lodge/4/5,Deep Edge · Ironmere Pike Lodge,False,-316.08,-1805.04
+raven_passives:vanguard/pike_lodge/4/6,First Step · Ironmere Pike Lodge,False,-155.58,-1651.82
+raven_passives:vanguard/pike_lodge/4/7,Slip Away · Ironmere Pike Lodge,False,-121.77,-1703.79
+raven_passives:vanguard/pike_lodge/4/8,Steady Pulse · Ironmere Pike Lodge,False,-141.52,-1762.78
+raven_passives:vanguard/pike_lodge/4/9,Sure Foot · Ironmere Pike Lodge,False,-201.32,-1827.22
+raven_passives:vanguard/pike_lodge/5/1,Draw Breath · Crownhold Pike Lodge,False,-261.03,-1982.7
+raven_passives:vanguard/pike_lodge/5/10,Endure · Crownhold Pike Lodge,False,-293.69,-2230.76
+raven_passives:vanguard/pike_lodge/5/11,Crownhold Pike Lodge,False,-271.32,-2133.85
+raven_passives:vanguard/pike_lodge/5/12,Backswing · Crownhold Pike Lodge,False,-297.44,-2259.3
+raven_passives:vanguard/pike_lodge/5/2,Measured Cut · Crownhold Pike Lodge,False,-327.8,-2006.73
+raven_passives:vanguard/pike_lodge/5/3,Hone · Crownhold Pike Lodge,False,-357.03,-2057.45
+raven_passives:vanguard/pike_lodge/5/4,Hardiness · Crownhold Pike Lodge,False,-340.48,-2112.16
+raven_passives:vanguard/pike_lodge/5/5,Deep Edge · Crownhold Pike Lodge,False,-328.62,-2179.01
+raven_passives:vanguard/pike_lodge/5/6,First Step · Crownhold Pike Lodge,False,-222.42,-2027.79
+raven_passives:vanguard/pike_lodge/5/7,Slip Away · Crownhold Pike Lodge,False,-186.97,-2074.39
+raven_passives:vanguard/pike_lodge/5/8,Steady Pulse · Crownhold Pike Lodge,False,-177.59,-2139.26
+raven_passives:vanguard/pike_lodge/5/9,Sure Foot · Crownhold Pike Lodge,False,-221.05,-2178.72
+raven_passives:vanguard/rune_blade/1/1,Draw Power · Ashgate Rune Blade,False,200.45,-483.93
+raven_passives:vanguard/rune_blade/1/10,Reservoir · Ashgate Rune Blade,False,296.2,-715.08
+raven_passives:vanguard/rune_blade/1/11,Ashgate Rune Blade,False,263.07,-621.66
+raven_passives:vanguard/rune_blade/1/12,Backswing · Ashgate Rune Blade,False,307.22,-741.69
+raven_passives:vanguard/rune_blade/1/2,Measured Cut · Ashgate Rune Blade,False,183.21,-526.66
+raven_passives:vanguard/rune_blade/1/3,Hone · Ashgate Rune Blade,False,192.27,-581.67
+raven_passives:vanguard/rune_blade/1/4,Store · Ashgate Rune Blade,False,222.87,-625.05
+raven_passives:vanguard/rune_blade/1/5,Deep Edge · Ashgate Rune Blade,False,257.28,-680.7
+raven_passives:vanguard/rune_blade/1/6,Shape a Rune · Ashgate Rune Blade,False,236.65,-512.05
+raven_passives:vanguard/rune_blade/1/7,Trace · Ashgate Rune Blade,False,273.17,-542.33
+raven_passives:vanguard/rune_blade/1/8,Wellhead · Ashgate Rune Blade,False,307.37,-596.58
+raven_passives:vanguard/rune_blade/1/9,Resonance · Ashgate Rune Blade,False,305.95,-645.19
+raven_passives:vanguard/rune_blade/2/1,Draw Power · Redwall Rune Blade,False,341.66,-824.83
+raven_passives:vanguard/rune_blade/2/10,Reservoir · Redwall Rune Blade,False,447.4,-1053.81
+raven_passives:vanguard/rune_blade/2/11,Rime Follow-through,False,394.45,-974.43
+raven_passives:vanguard/rune_blade/2/12,Backswing · Redwall Rune Blade,False,448.43,-1082.61
+raven_passives:vanguard/rune_blade/2/2,Measured Cut · Redwall Rune Blade,False,322.07,-881.93
+raven_passives:vanguard/rune_blade/2/3,Hone · Redwall Rune Blade,False,303.77,-944.82
+raven_passives:vanguard/rune_blade/2/4,Store · Redwall Rune Blade,False,317.74,-1003.45
+raven_passives:vanguard/rune_blade/2/5,Ember Pursuit,False,372.16,-1028.78
+raven_passives:vanguard/rune_blade/2/6,Shape a Rune · Redwall Rune Blade,False,394.73,-855.69
+raven_passives:vanguard/rune_blade/2/7,Trace · Redwall Rune Blade,False,438.13,-883.0
+raven_passives:vanguard/rune_blade/2/8,Wellhead · Redwall Rune Blade,False,475.17,-922.57
+raven_passives:vanguard/rune_blade/2/9,Resonance · Redwall Rune Blade,False,462.53,-1001.02
+raven_passives:vanguard/rune_blade/3/1,Draw Power · Flintwatch Rune Blade,False,482.87,-1165.75
+raven_passives:vanguard/rune_blade/3/10,Reservoir · Flintwatch Rune Blade,False,575.82,-1398.06
+raven_passives:vanguard/rune_blade/3/11,Flintwatch Rune Blade,False,540.04,-1303.78
+raven_passives:vanguard/rune_blade/3/12,Backswing · Flintwatch Rune Blade,False,589.64,-1423.51
+raven_passives:vanguard/rune_blade/3/2,Measured Cut · Flintwatch Rune Blade,False,457.23,-1215.5
+raven_passives:vanguard/rune_blade/3/3,Hone · Flintwatch Rune Blade,False,466.66,-1274.05
+raven_passives:vanguard/rune_blade/3/4,Store · Flintwatch Rune Blade,False,441.72,-1327.77
+raven_passives:vanguard/rune_blade/3/5,Deep Edge · Flintwatch Rune Blade,False,489.99,-1379.47
+raven_passives:vanguard/rune_blade/3/6,Shape a Rune · Flintwatch Rune Blade,False,547.7,-1168.45
+raven_passives:vanguard/rune_blade/3/7,Trace · Flintwatch Rune Blade,False,601.74,-1197.22
+raven_passives:vanguard/rune_blade/3/8,Wellhead · Flintwatch Rune Blade,False,614.74,-1257.85
+raven_passives:vanguard/rune_blade/3/9,Resonance · Flintwatch Rune Blade,False,596.88,-1342.68
+raven_passives:vanguard/rune_blade/4/1,Draw Power · Ironmere Rune Blade,False,624.08,-1506.67
+raven_passives:vanguard/rune_blade/4/10,Reservoir · Ironmere Rune Blade,False,719.83,-1737.83
+raven_passives:vanguard/rune_blade/4/11,Frost Stitch,False,690.53,-1642.81
+raven_passives:vanguard/rune_blade/4/12,Backswing · Ironmere Rune Blade,False,730.85,-1764.43
+raven_passives:vanguard/rune_blade/4/2,Measured Cut · Ironmere Rune Blade,False,579.85,-1560.27
+raven_passives:vanguard/rune_blade/4/3,Hone · Ironmere Rune Blade,False,580.35,-1618.67
+raven_passives:vanguard/rune_blade/4/4,Store · Ironmere Rune Blade,False,621.4,-1657.98
+raven_passives:vanguard/rune_blade/4/5,Rime Forging,False,664.57,-1710.13
+raven_passives:vanguard/rune_blade/4/6,Shape a Rune · Ironmere Rune Blade,False,678.99,-1526.89
+raven_passives:vanguard/rune_blade/4/7,Trace · Ironmere Rune Blade,False,732.09,-1549.97
+raven_passives:vanguard/rune_blade/4/8,Wellhead · Ironmere Rune Blade,False,772.39,-1601.6
+raven_passives:vanguard/rune_blade/4/9,Resonance · Ironmere Rune Blade,False,755.35,-1657.06
+raven_passives:vanguard/rune_blade/5/1,Draw Power · Crownhold Rune Blade,False,765.29,-1847.57
+raven_passives:vanguard/rune_blade/5/10,Reservoir · Crownhold Rune Blade,False,872.05,-2076.12
+raven_passives:vanguard/rune_blade/5/11,Snowline Sheath,False,817.1,-1997.56
+raven_passives:vanguard/rune_blade/5/12,Backswing · Crownhold Rune Blade,False,872.06,-2105.33
+raven_passives:vanguard/rune_blade/5/2,Measured Cut · Crownhold Rune Blade,False,740.26,-1906.72
+raven_passives:vanguard/rune_blade/5/3,Hone · Crownhold Rune Blade,False,717.09,-1971.09
+raven_passives:vanguard/rune_blade/5/4,Store · Crownhold Rune Blade,False,730.76,-2029.78
+raven_passives:vanguard/rune_blade/5/5,Tempered Scabbard,False,790.32,-2053.57
+raven_passives:vanguard/rune_blade/5/6,Shape a Rune · Crownhold Rune Blade,False,823.28,-1876.22
+raven_passives:vanguard/rune_blade/5/7,Trace · Crownhold Rune Blade,False,869.96,-1901.84
+raven_passives:vanguard/rune_blade/5/8,Wellhead · Crownhold Rune Blade,False,908.55,-1940.52
+raven_passives:vanguard/rune_blade/5/9,Resonance · Crownhold Rune Blade,False,890.83,-2021.65
+raven_passives:vanguard/rune_blade/last_kata,Last Kata,False,762.59,-2130.21
+raven_passives:vanguard/schools/blood_meter/inner/0,,False,288.38,-1076.24
+raven_passives:vanguard/schools/blood_meter/inner/1,,False,269.19,-1115.91
+raven_passives:vanguard/schools/blood_meter/inner/2,,False,243.8,-1141.8
+raven_passives:vanguard/schools/blood_meter/inner/3,,False,245.81,-1194.6
+raven_passives:vanguard/schools/blood_meter/inner/4,,False,272.1,-1162.15
+raven_passives:vanguard/schools/blood_meter/inner/5,,False,320.83,-1098.92
+raven_passives:vanguard/schools/blood_meter/inner/6,,False,353.04,-1103.09
+raven_passives:vanguard/schools/blood_meter/inner/7,,False,379.41,-1147.82
+raven_passives:vanguard/schools/blood_meter/inner/8,,False,342.83,-1154.11
+raven_passives:vanguard/schools/blood_meter/inner/9,,False,325.95,-1216.44
+raven_passives:vanguard/schools/blood_meter/outer/0,,False,479.38,-1789.09
+raven_passives:vanguard/schools/blood_meter/outer/1,,False,462.45,-1832.79
+raven_passives:vanguard/schools/blood_meter/outer/2,,False,449.66,-1878.56
+raven_passives:vanguard/schools/blood_meter/outer/3,,False,440.62,-1929.6
+raven_passives:vanguard/schools/blood_meter/outer/4,,False,481.09,-1926.42
+raven_passives:vanguard/schools/blood_meter/outer/5,,False,523.15,-1794.65
+raven_passives:vanguard/schools/blood_meter/outer/6,,False,530.73,-1836.44
+raven_passives:vanguard/schools/blood_meter/outer/7,,False,535.93,-1874.16
+raven_passives:vanguard/schools/blood_meter/outer/8,,False,545.04,-1921.8
+raven_passives:vanguard/schools/blood_meter/outer/9,,False,512.66,-1927.31
+raven_passives:vanguard/schools/boar_spear/inner/0,,False,-0.01,-1114.21
+raven_passives:vanguard/schools/boar_spear/inner/1,,False,-13.32,-1156.56
+raven_passives:vanguard/schools/boar_spear/inner/2,,False,-46.8,-1179.45
+raven_passives:vanguard/schools/boar_spear/inner/3,,False,-70.54,-1208.44
+raven_passives:vanguard/schools/boar_spear/inner/4,,False,-41.61,-1236.84
+raven_passives:vanguard/schools/boar_spear/inner/5,,False,21.13,-1171.71
+raven_passives:vanguard/schools/boar_spear/inner/6,,False,50.21,-1188.55
+raven_passives:vanguard/schools/boar_spear/inner/7,,False,74.12,-1228.13
+raven_passives:vanguard/schools/boar_spear/inner/8,,False,37.11,-1239.83
+raven_passives:vanguard/schools/boar_spear/inner/9,,False,-2.27,-1262.38
+raven_passives:vanguard/schools/boar_spear/outer/0,,False,0.0,-1852.2
+raven_passives:vanguard/schools/boar_spear/outer/1,,False,-44.47,-1881.01
+raven_passives:vanguard/schools/boar_spear/outer/2,,False,-68.69,-1917.4
+raven_passives:vanguard/schools/boar_spear/outer/3,,False,-24.1,-1920.26
+raven_passives:vanguard/schools/boar_spear/outer/4,,False,-43.52,-1967.18
+raven_passives:vanguard/schools/boar_spear/outer/5,,False,40.86,-1877.97
+raven_passives:vanguard/schools/boar_spear/outer/6,,False,15.67,-1920.25
+raven_passives:vanguard/schools/boar_spear/outer/7,,False,63.88,-1920.4
+raven_passives:vanguard/schools/boar_spear/outer/8,,False,26.61,-1973.19
+raven_passives:vanguard/schools/boar_spear/outer/9,,False,-4.85,-2010.96
+raven_passives:vanguard/schools/counterweight/inner/0,,False,-288.38,-1076.23
+raven_passives:vanguard/schools/counterweight/inner/1,,False,-326.73,-1078.63
+raven_passives:vanguard/schools/counterweight/inner/2,,False,-360.97,-1102.61
+raven_passives:vanguard/schools/counterweight/inner/3,,False,-380.62,-1139.71
+raven_passives:vanguard/schools/counterweight/inner/4,,False,-377.45,-1182.61
+raven_passives:vanguard/schools/counterweight/inner/5,,False,-268.33,-1108.3
+raven_passives:vanguard/schools/counterweight/inner/6,,False,-305.4,-1131.15
+raven_passives:vanguard/schools/counterweight/inner/7,,False,-337.87,-1144.46
+raven_passives:vanguard/schools/counterweight/inner/8,,False,-337.36,-1185.23
+raven_passives:vanguard/schools/counterweight/inner/9,,False,-311.01,-1217.32
+raven_passives:vanguard/schools/counterweight/outer/0,,False,-479.38,-1789.1
+raven_passives:vanguard/schools/counterweight/outer/1,,False,-524.78,-1809.87
+raven_passives:vanguard/schools/counterweight/outer/2,,False,-561.35,-1820.56
+raven_passives:vanguard/schools/counterweight/outer/3,,False,-576.81,-1863.39
+raven_passives:vanguard/schools/counterweight/outer/4,,False,-557.5,-1907.56
+raven_passives:vanguard/schools/counterweight/outer/5,,False,-509.54,-1934.42
+raven_passives:vanguard/schools/counterweight/outer/6,,False,-457.76,-1918.67
+raven_passives:vanguard/schools/counterweight/outer/7,,False,-435.73,-1863.56
+raven_passives:vanguard/schools/counterweight/outer/8,,False,-474.08,-1839.06
+raven_passives:vanguard/schools/counterweight/outer/9,,False,-516.45,-1866.83
+raven_passives:vanguard/schools/glass_temper/inner/0,,False,557.1,-964.92
+raven_passives:vanguard/schools/glass_temper/inner/1,,False,542.34,-1010.26
+raven_passives:vanguard/schools/glass_temper/inner/2,,False,526.22,-1042.63
+raven_passives:vanguard/schools/glass_temper/inner/3,,False,545.57,-1083.85
+raven_passives:vanguard/schools/glass_temper/inner/4,,False,588.37,-1102.43
+raven_passives:vanguard/schools/glass_temper/inner/5,,False,638.03,-1089.3
+raven_passives:vanguard/schools/glass_temper/inner/6,,False,660.74,-1043.28
+raven_passives:vanguard/schools/glass_temper/inner/7,,False,636.68,-989.19
+raven_passives:vanguard/schools/glass_temper/inner/8,,False,594.98,-997.21
+raven_passives:vanguard/schools/glass_temper/inner/9,,False,586.86,-1045.53
+raven_passives:vanguard/schools/glass_temper/outer/0,,False,926.1,-1604.06
+raven_passives:vanguard/schools/glass_temper/outer/1,,False,897.87,-1634.4
+raven_passives:vanguard/schools/glass_temper/outer/2,,False,888.72,-1676.49
+raven_passives:vanguard/schools/glass_temper/outer/3,,False,900.62,-1716.81
+raven_passives:vanguard/schools/glass_temper/outer/4,,False,934.43,-1744.33
+raven_passives:vanguard/schools/glass_temper/outer/5,,False,964.99,-1611.33
+raven_passives:vanguard/schools/glass_temper/outer/6,,False,952.74,-1655.02
+raven_passives:vanguard/schools/glass_temper/outer/7,,False,937.23,-1688.47
+raven_passives:vanguard/schools/glass_temper/outer/8,,False,967.27,-1716.49
+raven_passives:vanguard/schools/glass_temper/outer/9,,False,1010.8,-1719.28
+raven_passives:vanguard/specialization/cap,,False,-138.0,-267.0
+raven_passives:vanguard/specialization/entry,,False,-39.0,-250.0
+raven_passives:vanguard/specialization/left,,False,-65.0,-283.0
+raven_passives:vanguard/specialization/left_end,,False,-101.0,-289.0
+raven_passives:vanguard/specialization/right,,False,-75.0,-228.0
+raven_passives:vanguard/specialization/right_end,,False,-111.0,-234.0
+raven_passives:vanguard/techniques/riposte,,False,-167.0,-317.0
+raven_passives:vanguard/war_drum/1/1,Draw Breath · Ashgate War Drum,False,68.37,-519.32
+raven_passives:vanguard/war_drum/1/10,Endure · Ashgate War Drum,False,100.8,-765.59
+raven_passives:vanguard/war_drum/1/11,Ashgate War Drum,False,91.61,-676.03
+raven_passives:vanguard/war_drum/1/12,Light Wrist · Ashgate War Drum,False,104.79,-795.94
+raven_passives:vanguard/war_drum/1/2,Quick Grip · Ashgate War Drum,False,48.46,-560.35
+raven_passives:vanguard/war_drum/1/3,Cadence · Ashgate War Drum,False,33.78,-606.39
+raven_passives:vanguard/war_drum/1/4,Hardiness · Ashgate War Drum,False,28.34,-667.33
+raven_passives:vanguard/war_drum/1/5,Counterbeat · Ashgate War Drum,False,56.36,-708.28
+raven_passives:vanguard/war_drum/1/6,Measured Cut · Ashgate War Drum,False,96.81,-566.62
+raven_passives:vanguard/war_drum/1/7,Hone · Ashgate War Drum,False,117.83,-624.0
+raven_passives:vanguard/war_drum/1/8,Steady Pulse · Ashgate War Drum,False,143.86,-670.09
+raven_passives:vanguard/war_drum/1/9,Deep Edge · Ashgate War Drum,False,122.37,-708.52
+raven_passives:vanguard/war_drum/2/1,Draw Breath · Redwall War Drum,False,116.54,-885.17
+raven_passives:vanguard/war_drum/2/10,Endure · Redwall War Drum,False,149.9,-1138.58
+raven_passives:vanguard/war_drum/2/11,Last Word,False,132.31,-1048.31
+raven_passives:vanguard/war_drum/2/12,Light Wrist · Redwall War Drum,False,152.96,-1161.77
+raven_passives:vanguard/war_drum/2/2,Quick Grip · Redwall War Drum,False,74.23,-932.88
+raven_passives:vanguard/war_drum/2/3,Cadence · Redwall War Drum,False,61.74,-992.92
+raven_passives:vanguard/war_drum/2/4,Hardiness · Redwall War Drum,False,61.82,-1054.71
+raven_passives:vanguard/war_drum/2/5,Shield Tempo,False,106.28,-1102.74
+raven_passives:vanguard/war_drum/2/6,Measured Cut · Redwall War Drum,False,170.01,-922.08
+raven_passives:vanguard/war_drum/2/7,Hone · Redwall War Drum,False,199.02,-976.69
+raven_passives:vanguard/war_drum/2/8,Steady Pulse · Redwall War Drum,False,200.35,-1034.43
+raven_passives:vanguard/war_drum/2/9,Deep Edge · Redwall War Drum,False,183.01,-1094.45
+raven_passives:vanguard/war_drum/3/1,Draw Breath · Flintwatch War Drum,False,164.69,-1251.0
+raven_passives:vanguard/war_drum/3/10,Endure · Flintwatch War Drum,False,200.58,-1500.45
+raven_passives:vanguard/war_drum/3/11,Flintwatch War Drum,False,186.07,-1413.4
+raven_passives:vanguard/war_drum/3/12,Light Wrist · Flintwatch War Drum,False,201.11,-1527.62
+raven_passives:vanguard/war_drum/3/2,Quick Grip · Flintwatch War Drum,False,118.87,-1286.3
+raven_passives:vanguard/war_drum/3/3,Cadence · Flintwatch War Drum,False,83.78,-1340.4
+raven_passives:vanguard/war_drum/3/4,Hardiness · Flintwatch War Drum,False,118.5,-1391.74
+raven_passives:vanguard/war_drum/3/5,Counterbeat · Flintwatch War Drum,False,109.21,-1451.2
+raven_passives:vanguard/war_drum/3/6,Measured Cut · Flintwatch War Drum,False,214.94,-1282.69
+raven_passives:vanguard/war_drum/3/7,Hone · Flintwatch War Drum,False,260.15,-1327.96
+raven_passives:vanguard/war_drum/3/8,Steady Pulse · Flintwatch War Drum,False,245.75,-1385.86
+raven_passives:vanguard/war_drum/3/9,Deep Edge · Flintwatch War Drum,False,269.36,-1435.54
+raven_passives:vanguard/war_drum/4/1,Draw Breath · Ironmere War Drum,False,212.86,-1616.85
+raven_passives:vanguard/war_drum/4/10,Endure · Ironmere War Drum,False,245.28,-1863.12
+raven_passives:vanguard/war_drum/4/11,Ironmere War Drum,False,238.15,-1773.29
+raven_passives:vanguard/war_drum/4/12,Light Wrist · Ironmere War Drum,False,249.27,-1893.45
+raven_passives:vanguard/war_drum/4/2,Quick Grip · Ironmere War Drum,False,170.63,-1660.65
+raven_passives:vanguard/war_drum/4/3,Cadence · Ironmere War Drum,False,139.44,-1708.57
+raven_passives:vanguard/war_drum/4/4,Hardiness · Ironmere War Drum,False,125.31,-1770.51
+raven_passives:vanguard/war_drum/4/5,Counterbeat · Ironmere War Drum,False,172.38,-1809.36
+raven_passives:vanguard/war_drum/4/6,Measured Cut · Ironmere War Drum,False,260.59,-1661.49
+raven_passives:vanguard/war_drum/4/7,Hone · Ironmere War Drum,False,291.54,-1717.44
+raven_passives:vanguard/war_drum/4/8,Steady Pulse · Ironmere War Drum,False,332.0,-1761.38
+raven_passives:vanguard/war_drum/4/9,Deep Edge · Ironmere War Drum,False,289.12,-1803.0
+raven_passives:vanguard/war_drum/5/1,Draw Breath · Crownhold War Drum,False,261.03,-1982.7
+raven_passives:vanguard/war_drum/5/10,Endure · Crownhold War Drum,False,294.39,-2236.11
+raven_passives:vanguard/war_drum/5/11,Crownhold War Drum,False,276.11,-2145.93
+raven_passives:vanguard/war_drum/5/12,Light Wrist · Crownhold War Drum,False,297.44,-2259.3
+raven_passives:vanguard/war_drum/5/2,Quick Grip · Crownhold War Drum,False,211.71,-2031.05
+raven_passives:vanguard/war_drum/5/3,Cadence · Crownhold War Drum,False,197.07,-2091.17
+raven_passives:vanguard/war_drum/5/4,Hardiness · Crownhold War Drum,False,196.93,-2152.95
+raven_passives:vanguard/war_drum/5/5,Counterbeat · Crownhold War Drum,False,246.36,-2200.73
+raven_passives:vanguard/war_drum/5/6,Measured Cut · Crownhold War Drum,False,321.43,-2018.42
+raven_passives:vanguard/war_drum/5/7,Hone · Crownhold War Drum,False,352.69,-2072.51
+raven_passives:vanguard/war_drum/5/8,Steady Pulse · Crownhold War Drum,False,352.58,-2130.57
+raven_passives:vanguard/war_drum/5/9,Deep Edge · Crownhold War Drum,False,331.87,-2191.29
+raven_passives:warden/1,Warden,True,-65.82,38.0
+raven_passives:warden/2,Durable,False,-99.59,57.5
+raven_passives:warden/3,Plated Guard,False,-135.1,78.0
+raven_passives:warden/4,Steady Footing,False,-171.47,99.0
+raven_passives:warden/5,Weather the Hit,False,-210.44,121.5
+raven_passives:warden/6,Unmoving Guard,False,-254.61,147.0
+raven_passives:warden/7,Field Dressing,False,-155.97,43.86
+raven_passives:warden/8,Recovery,False,-202.07,52.0
+raven_passives:warden/9,Second Wind,False,-238.58,70.77
+raven_passives:warden/deep_lantern/1/1,Spot a Glint · Greyfold Deep Lantern,False,-519.32,68.37
+raven_passives:warden/deep_lantern/1/10,Sift · Greyfold Deep Lantern,False,-769.98,95.07
+raven_passives:warden/deep_lantern/1/11,Greyfold Deep Lantern,False,-675.69,94.17
+raven_passives:warden/deep_lantern/1/12,Brace · Greyfold Deep Lantern,False,-795.94,104.79
+raven_passives:warden/deep_lantern/1/2,Set Guard · Greyfold Deep Lantern,False,-561.1,97.65
+raven_passives:warden/deep_lantern/1/3,Rivet · Greyfold Deep Lantern,False,-608.44,129.05
+raven_passives:warden/deep_lantern/1/4,Appraise · Greyfold Deep Lantern,False,-666.54,143.3
+raven_passives:warden/deep_lantern/1/5,Overlapping Plate · Greyfold Deep Lantern,False,-713.66,124.88
+raven_passives:warden/deep_lantern/1/6,Prospect · Greyfold Deep Lantern,False,-570.58,52.94
+raven_passives:warden/deep_lantern/1/7,Follow Seam · Greyfold Deep Lantern,False,-614.38,40.51
+raven_passives:warden/deep_lantern/1/8,Second Look · Greyfold Deep Lantern,False,-666.2,35.11
+raven_passives:warden/deep_lantern/1/9,Cut Stone · Greyfold Deep Lantern,False,-730.08,68.64
+raven_passives:warden/deep_lantern/2/1,Spot a Glint · Rowanbank Deep Lantern,False,-885.17,116.54
+raven_passives:warden/deep_lantern/2/10,Sift · Rowanbank Deep Lantern,False,-1132.85,152.05
+raven_passives:warden/deep_lantern/2/11,Rowanbank Deep Lantern,False,-1033.29,136.04
+raven_passives:warden/deep_lantern/2/12,Brace · Rowanbank Deep Lantern,False,-1161.77,152.96
+raven_passives:warden/deep_lantern/2/2,Set Guard · Rowanbank Deep Lantern,False,-915.92,160.79
+raven_passives:warden/deep_lantern/2/3,Rivet · Rowanbank Deep Lantern,False,-971.46,181.32
+raven_passives:warden/deep_lantern/2/4,Appraise · Rowanbank Deep Lantern,False,-1006.12,227.56
+raven_passives:warden/deep_lantern/2/5,Overlapping Plate · Rowanbank Deep Lantern,False,-1074.56,213.36
+raven_passives:warden/deep_lantern/2/6,Prospect · Rowanbank Deep Lantern,False,-919.6,65.74
+raven_passives:warden/deep_lantern/2/7,Follow Seam · Rowanbank Deep Lantern,False,-971.57,35.48
+raven_passives:warden/deep_lantern/2/8,Second Look · Rowanbank Deep Lantern,False,-1030.56,53.36
+raven_passives:warden/deep_lantern/2/9,Cut Stone · Rowanbank Deep Lantern,False,-1095.2,108.22
+raven_passives:warden/deep_lantern/3/1,Spot a Glint · Wolfkeep Deep Lantern,False,-1251.0,164.69
+raven_passives:warden/deep_lantern/3/10,Sift · Wolfkeep Deep Lantern,False,-1499.06,197.35
+raven_passives:warden/deep_lantern/3/11,Wolfkeep Deep Lantern,False,-1402.08,175.53
+raven_passives:warden/deep_lantern/3/12,Brace · Wolfkeep Deep Lantern,False,-1527.62,201.11
+raven_passives:warden/deep_lantern/3/2,Set Guard · Wolfkeep Deep Lantern,False,-1275.73,227.36
+raven_passives:warden/deep_lantern/3/3,Rivet · Wolfkeep Deep Lantern,False,-1326.7,255.47
+raven_passives:warden/deep_lantern/3/4,Appraise · Wolfkeep Deep Lantern,False,-1381.06,240.55
+raven_passives:warden/deep_lantern/3/5,Overlapping Plate · Wolfkeep Deep Lantern,False,-1447.65,230.04
+raven_passives:warden/deep_lantern/3/6,Prospect · Wolfkeep Deep Lantern,False,-1295.79,128.96
+raven_passives:warden/deep_lantern/3/7,Follow Seam · Wolfkeep Deep Lantern,False,-1342.26,95.95
+raven_passives:warden/deep_lantern/3/8,Second Look · Wolfkeep Deep Lantern,False,-1407.13,87.26
+raven_passives:warden/deep_lantern/3/9,Cut Stone · Wolfkeep Deep Lantern,False,-1446.68,128.34
+raven_passives:warden/deep_lantern/4/1,Spot a Glint · Cairnwall Deep Lantern,False,-1616.85,212.86
+raven_passives:warden/deep_lantern/4/10,Sift · Cairnwall Deep Lantern,False,-1868.12,234.92
+raven_passives:warden/deep_lantern/4/11,Cairnwall Deep Lantern,False,-1772.68,242.76
+raven_passives:warden/deep_lantern/4/12,Brace · Cairnwall Deep Lantern,False,-1893.45,249.27
+raven_passives:warden/deep_lantern/4/2,Set Guard · Cairnwall Deep Lantern,False,-1655.75,262.91
+raven_passives:warden/deep_lantern/4/3,Rivet · Cairnwall Deep Lantern,False,-1700.13,314.09
+raven_passives:warden/deep_lantern/4/4,Appraise · Cairnwall Deep Lantern,False,-1757.81,331.5
+raven_passives:warden/deep_lantern/4/5,Overlapping Plate · Cairnwall Deep Lantern,False,-1807.96,292.93
+raven_passives:warden/deep_lantern/4/6,Prospect · Cairnwall Deep Lantern,False,-1670.53,178.08
+raven_passives:warden/deep_lantern/4/7,Follow Seam · Cairnwall Deep Lantern,False,-1716.0,151.25
+raven_passives:warden/deep_lantern/4/8,Second Look · Cairnwall Deep Lantern,False,-1768.78,137.58
+raven_passives:warden/deep_lantern/4/9,Cut Stone · Cairnwall Deep Lantern,False,-1830.26,192.29
+raven_passives:warden/deep_lantern/5/1,Spot a Glint · Old Aegis Deep Lantern,False,-1982.7,261.03
+raven_passives:warden/deep_lantern/5/10,Sift · Old Aegis Deep Lantern,False,-2230.34,296.85
+raven_passives:warden/deep_lantern/5/11,Broken Seal,False,-2130.82,280.53
+raven_passives:warden/deep_lantern/5/12,Brace · Old Aegis Deep Lantern,False,-2259.3,297.44
+raven_passives:warden/deep_lantern/5/2,Set Guard · Old Aegis Deep Lantern,False,-2012.49,311.08
+raven_passives:warden/deep_lantern/5/3,Rivet · Old Aegis Deep Lantern,False,-2067.77,332.88
+raven_passives:warden/deep_lantern/5/4,Appraise · Old Aegis Deep Lantern,False,-2101.24,383.82
+raven_passives:warden/deep_lantern/5/5,Overlapping Plate · Old Aegis Deep Lantern,False,-2170.59,366.04
+raven_passives:warden/deep_lantern/5/6,Prospect · Old Aegis Deep Lantern,False,-2017.83,202.06
+raven_passives:warden/deep_lantern/5/7,Follow Seam · Old Aegis Deep Lantern,False,-2069.85,167.27
+raven_passives:warden/deep_lantern/5/8,Second Look · Old Aegis Deep Lantern,False,-2128.82,187.47
+raven_passives:warden/deep_lantern/5/9,Cut Stone · Old Aegis Deep Lantern,False,-2193.17,248.59
+raven_passives:warden/oath_bell/1/1,Draw Power · Greyfold Oath Bell,False,-483.93,200.45
+raven_passives:warden/oath_bell/1/10,Reservoir · Greyfold Oath Bell,False,-720.07,298.26
+raven_passives:warden/oath_bell/1/11,Greyfold Oath Bell,False,-633.94,266.32
+raven_passives:warden/oath_bell/1/12,Recall · Greyfold Oath Bell,False,-741.69,307.22
+raven_passives:warden/oath_bell/1/2,Find Stillness · Greyfold Oath Bell,False,-511.64,242.67
+raven_passives:warden/oath_bell/1/3,Attune · Greyfold Oath Bell,False,-560.26,276.5
+raven_passives:warden/oath_bell/1/4,Store · Greyfold Oath Bell,False,-614.73,305.02
+raven_passives:warden/oath_bell/1/5,Deep Focus · Greyfold Oath Bell,False,-672.86,304.44
+raven_passives:warden/oath_bell/1/6,Set Guard · Greyfold Oath Bell,False,-535.05,190.86
+raven_passives:warden/oath_bell/1/7,Rivet · Greyfold Oath Bell,False,-593.7,200.53
+raven_passives:warden/oath_bell/1/8,Wellhead · Greyfold Oath Bell,False,-645.53,225.44
+raven_passives:warden/oath_bell/1/9,Overlapping Plate · Greyfold Oath Bell,False,-692.73,261.18
+raven_passives:warden/oath_bell/2/1,Draw Power · Rowanbank Oath Bell,False,-824.83,341.66
+raven_passives:warden/oath_bell/2/10,Reservoir · Rowanbank Oath Bell,False,-1058.75,435.44
+raven_passives:warden/oath_bell/2/11,Shield Chorus,False,-976.16,404.34
+raven_passives:warden/oath_bell/2/12,Recall · Rowanbank Oath Bell,False,-1082.61,448.43
+raven_passives:warden/oath_bell/2/2,Find Stillness · Rowanbank Oath Bell,False,-833.93,395.92
+raven_passives:warden/oath_bell/2/3,Attune · Rowanbank Oath Bell,False,-864.41,451.31
+raven_passives:warden/oath_bell/2/4,Store · Rowanbank Oath Bell,False,-925.21,448.69
+raven_passives:warden/oath_bell/2/5,Quen Reinforcement,False,-972.37,485.94
+raven_passives:warden/oath_bell/2/6,Set Guard · Rowanbank Oath Bell,False,-876.34,316.86
+raven_passives:warden/oath_bell/2/7,Rivet · Rowanbank Oath Bell,False,-937.56,302.42
+raven_passives:warden/oath_bell/2/8,Wellhead · Rowanbank Oath Bell,False,-980.95,342.26
+raven_passives:warden/oath_bell/2/9,Overlapping Plate · Rowanbank Oath Bell,False,-1035.62,347.26
+raven_passives:warden/oath_bell/3/1,Draw Power · Wolfkeep Oath Bell,False,-1165.75,482.87
+raven_passives:warden/oath_bell/3/10,Reservoir · Wolfkeep Oath Bell,False,-1395.24,577.93
+raven_passives:warden/oath_bell/3/11,Wolfkeep Oath Bell,False,-1313.81,539.34
+raven_passives:warden/oath_bell/3/12,Recall · Wolfkeep Oath Bell,False,-1423.51,589.64
+raven_passives:warden/oath_bell/3/2,Find Stillness · Wolfkeep Oath Bell,False,-1183.36,539.61
+raven_passives:warden/oath_bell/3/3,Attune · Wolfkeep Oath Bell,False,-1209.87,589.41
+raven_passives:warden/oath_bell/3/4,Store · Wolfkeep Oath Bell,False,-1256.73,632.14
+raven_passives:warden/oath_bell/3/5,Deep Focus · Wolfkeep Oath Bell,False,-1313.16,612.19
+raven_passives:warden/oath_bell/3/6,Set Guard · Wolfkeep Oath Bell,False,-1227.69,465.38
+raven_passives:warden/oath_bell/3/7,Rivet · Wolfkeep Oath Bell,False,-1291.38,467.26
+raven_passives:warden/oath_bell/3/8,Wellhead · Wolfkeep Oath Bell,False,-1349.37,455.21
+raven_passives:warden/oath_bell/3/9,Overlapping Plate · Wolfkeep Oath Bell,False,-1364.49,511.5
+raven_passives:warden/oath_bell/4/1,Draw Power · Cairnwall Oath Bell,False,-1506.67,624.08
+raven_passives:warden/oath_bell/4/10,Reservoir · Cairnwall Oath Bell,False,-1742.81,721.89
+raven_passives:warden/oath_bell/4/11,Last Bastion,False,-1655.63,692.5
+raven_passives:warden/oath_bell/4/12,Recall · Cairnwall Oath Bell,False,-1764.43,730.85
+raven_passives:warden/oath_bell/4/2,Find Stillness · Cairnwall Oath Bell,False,-1524.49,689.64
+raven_passives:warden/oath_bell/4/3,Attune · Cairnwall Oath Bell,False,-1569.45,731.94
+raven_passives:warden/oath_bell/4/4,Store · Cairnwall Oath Bell,False,-1622.92,762.88
+raven_passives:warden/oath_bell/4/5,Deep Focus · Cairnwall Oath Bell,False,-1688.55,744.92
+raven_passives:warden/oath_bell/4/6,Set Guard · Cairnwall Oath Bell,False,-1567.29,591.0
+raven_passives:warden/oath_bell/4/7,Rivet · Cairnwall Oath Bell,False,-1629.6,591.46
+raven_passives:warden/oath_bell/4/8,Wellhead · Cairnwall Oath Bell,False,-1679.92,620.31
+raven_passives:warden/oath_bell/4/9,Overlapping Plate · Cairnwall Oath Bell,False,-1722.39,667.92
+raven_passives:warden/oath_bell/5/1,Draw Power · Old Aegis Oath Bell,False,-1847.57,765.29
+raven_passives:warden/oath_bell/5/10,Reservoir · Old Aegis Oath Bell,False,-2081.61,858.78
+raven_passives:warden/oath_bell/5/11,Old Aegis Oath Bell,False,-1998.9,827.97
+raven_passives:warden/oath_bell/5/12,Recall · Old Aegis Oath Bell,False,-2105.33,872.06
+raven_passives:warden/oath_bell/5/2,Find Stillness · Old Aegis Oath Bell,False,-1853.76,825.86
+raven_passives:warden/oath_bell/5/3,Attune · Old Aegis Oath Bell,False,-1881.86,885.6
+raven_passives:warden/oath_bell/5/4,Store · Old Aegis Oath Bell,False,-1944.67,879.32
+raven_passives:warden/oath_bell/5/5,Deep Focus · Old Aegis Oath Bell,False,-1991.18,917.76
+raven_passives:warden/oath_bell/5/6,Set Guard · Old Aegis Oath Bell,False,-1901.28,734.62
+raven_passives:warden/oath_bell/5/7,Rivet · Old Aegis Oath Bell,False,-1963.82,715.83
+raven_passives:warden/oath_bell/5/8,Wellhead · Old Aegis Oath Bell,False,-2006.25,758.87
+raven_passives:warden/oath_bell/5/9,Overlapping Plate · Old Aegis Oath Bell,False,-2061.31,762.53
+raven_passives:warden/schools/bastion/inner/0,,False,-964.93,557.1
+raven_passives:warden/schools/bastion/inner/1,,False,-957.32,594.78
+raven_passives:warden/schools/bastion/inner/2,,False,-971.63,634.05
+raven_passives:warden/schools/bastion/inner/3,,False,-1002.37,662.64
+raven_passives:warden/schools/bastion/inner/4,,False,-1044.64,670.68
+raven_passives:warden/schools/bastion/inner/5,,False,-1001.09,546.04
+raven_passives:warden/schools/bastion/inner/6,,False,-1013.57,587.76
+raven_passives:warden/schools/bastion/inner/7,,False,-1018.02,622.57
+raven_passives:warden/schools/bastion/inner/8,,False,-1057.54,632.63
+raven_passives:warden/schools/bastion/inner/9,,False,-1095.36,615.48
+raven_passives:warden/schools/bastion/outer/0,,False,-1604.04,926.1
+raven_passives:warden/schools/bastion/outer/1,,False,-1612.36,975.33
+raven_passives:warden/schools/bastion/outer/2,,False,-1613.22,1013.42
+raven_passives:warden/schools/bastion/outer/3,,False,-1650.59,1039.44
+raven_passives:warden/schools/bastion/outer/4,,False,-1698.25,1032.21
+raven_passives:warden/schools/bastion/outer/5,,False,-1736.61,992.85
+raven_passives:warden/schools/bastion/outer/6,,False,-1734.8,938.75
+raven_passives:warden/schools/bastion/outer/7,,False,-1687.27,903.21
+raven_passives:warden/schools/bastion/outer/8,,False,-1653.67,933.91
+raven_passives:warden/schools/bastion/outer/9,,False,-1669.54,982.03
+raven_passives:warden/schools/soundings/inner/0,,False,-1114.21,0.01
+raven_passives:warden/schools/soundings/inner/1,,False,-1152.08,25.51
+raven_passives:warden/schools/soundings/inner/2,,False,-1193.06,48.02
+raven_passives:warden/schools/soundings/inner/3,,False,-1240.14,68.64
+raven_passives:warden/schools/soundings/inner/4,,False,-1247.35,31.54
+raven_passives:warden/schools/soundings/inner/5,,False,-1131.0,-37.56
+raven_passives:warden/schools/soundings/inner/6,,False,-1173.3,-34.49
+raven_passives:warden/schools/soundings/inner/7,,False,-1211.06,-30.23
+raven_passives:warden/schools/soundings/inner/8,,False,-1259.42,-27.07
+raven_passives:warden/schools/soundings/inner/9,,False,-1256.33,3.39
+raven_passives:warden/schools/soundings/outer/0,,False,-1852.2,-0.0
+raven_passives:warden/schools/soundings/outer/1,,False,-1885.5,31.26
+raven_passives:warden/schools/soundings/outer/2,,False,-1903.78,65.01
+raven_passives:warden/schools/soundings/outer/3,,False,-1955.24,77.32
+raven_passives:warden/schools/soundings/outer/4,,False,-1930.89,41.01
+raven_passives:warden/schools/soundings/outer/5,,False,-1882.47,-27.65
+raven_passives:warden/schools/soundings/outer/6,,False,-1894.68,-60.16
+raven_passives:warden/schools/soundings/outer/7,,False,-1944.64,-74.86
+raven_passives:warden/schools/soundings/outer/8,,False,-1941.45,-35.0
+raven_passives:warden/schools/soundings/outer/9,,False,-1997.35,-0.0
+raven_passives:warden/schools/sutures/inner/0,,False,-787.86,787.86
+raven_passives:warden/schools/sutures/inner/1,,False,-808.4,827.22
+raven_passives:warden/schools/sutures/inner/2,,False,-800.91,867.08
+raven_passives:warden/schools/sutures/inner/3,,False,-804.62,904.37
+raven_passives:warden/schools/sutures/inner/4,,False,-845.16,903.99
+raven_passives:warden/schools/sutures/inner/5,,False,-843.47,813.57
+raven_passives:warden/schools/sutures/inner/6,,False,-875.94,804.92
+raven_passives:warden/schools/sutures/inner/7,,False,-920.83,816.0
+raven_passives:warden/schools/sutures/inner/8,,False,-902.94,850.44
+raven_passives:warden/schools/sutures/inner/9,,False,-891.04,894.23
+raven_passives:warden/schools/sutures/outer/0,,False,-1309.7,1309.69
+raven_passives:warden/schools/sutures/outer/1,,False,-1298.63,1361.51
+raven_passives:warden/schools/sutures/outer/2,,False,-1307.23,1404.37
+raven_passives:warden/schools/sutures/outer/3,,False,-1340.79,1374.87
+raven_passives:warden/schools/sutures/outer/4,,False,-1360.23,1421.78
+raven_passives:warden/schools/sutures/outer/5,,False,-1356.82,1299.03
+raven_passives:warden/schools/sutures/outer/6,,False,-1368.9,1346.73
+raven_passives:warden/schools/sutures/outer/7,,False,-1403.1,1312.75
+raven_passives:warden/schools/sutures/outer/8,,False,-1414.07,1376.43
+raven_passives:warden/schools/sutures/outer/9,,False,-1418.53,1425.38
+raven_passives:warden/schools/vestry/inner/0,,False,-1076.23,288.38
+raven_passives:warden/schools/vestry/inner/1,,False,-1093.55,335.43
+raven_passives:warden/schools/vestry/inner/2,,False,-1122.99,366.66
+raven_passives:warden/schools/vestry/inner/3,,False,-1136.23,327.53
+raven_passives:warden/schools/vestry/inner/4,,False,-1176.91,357.21
+raven_passives:warden/schools/vestry/inner/5,,False,-1110.94,258.73
+raven_passives:warden/schools/vestry/inner/6,,False,-1145.72,292.0
+raven_passives:warden/schools/vestry/inner/7,,False,-1157.59,249.01
+raven_passives:warden/schools/vestry/inner/8,,False,-1199.52,295.81
+raven_passives:warden/schools/vestry/inner/9,,False,-1228.41,333.83
+raven_passives:warden/schools/vestry/outer/0,,False,-1789.1,479.38
+raven_passives:warden/schools/vestry/outer/1,,False,-1826.26,504.29
+raven_passives:warden/schools/vestry/outer/2,,False,-1838.89,545.12
+raven_passives:warden/schools/vestry/outer/3,,False,-1860.17,577.18
+raven_passives:warden/schools/vestry/outer/4,,False,-1895.88,554.33
+raven_passives:warden/schools/vestry/outer/5,,False,-1850.54,472.16
+raven_passives:warden/schools/vestry/outer/6,,False,-1874.81,446.18
+raven_passives:warden/schools/vestry/outer/7,,False,-1919.51,431.72
+raven_passives:warden/schools/vestry/outer/8,,False,-1920.71,473.31
+raven_passives:warden/schools/vestry/outer/9,,False,-1931.6,520.07
+raven_passives:warden/specialization/cap,,False,-162.23,253.01
+raven_passives:warden/specialization/entry,,False,-197.01,158.77
+raven_passives:warden/specialization/left,,False,-212.59,197.79
+raven_passives:warden/specialization/left_end,,False,-199.78,231.97
+raven_passives:warden/specialization/right,,False,-159.95,178.95
+raven_passives:warden/specialization/right_end,,False,-147.15,213.13
+raven_passives:warden/stone_mantle/1/1,Draw Breath · Greyfold Stone Mantle,False,-415.55,318.87
+raven_passives:warden/stone_mantle/1/10,Endure · Greyfold Stone Mantle,False,-616.57,470.86
+raven_passives:warden/stone_mantle/1/11,Greyfold Stone Mantle,False,-545.51,418.58
+raven_passives:warden/stone_mantle/1/12,Brace · Greyfold Stone Mantle,False,-636.9,488.71
+raven_passives:warden/stone_mantle/1/2,Set Guard · Greyfold Stone Mantle,False,-422.02,358.33
+raven_passives:warden/stone_mantle/1/3,Rivet · Greyfold Stone Mantle,False,-446.5,407.4
+raven_passives:warden/stone_mantle/1/4,Hardiness · Greyfold Stone Mantle,False,-499.29,429.27
+raven_passives:warden/stone_mantle/1/5,Overlapping Plate · Greyfold Stone Mantle,False,-538.72,472.81
+raven_passives:warden/stone_mantle/1/6,Patch Up · Greyfold Stone Mantle,False,-461.05,322.14
+raven_passives:warden/stone_mantle/1/7,Refit · Greyfold Stone Mantle,False,-515.13,335.39
+raven_passives:warden/stone_mantle/1/8,Steady Pulse · Greyfold Stone Mantle,False,-552.01,378.27
+raven_passives:warden/stone_mantle/1/9,Temper · Greyfold Stone Mantle,False,-599.91,401.88
+raven_passives:warden/stone_mantle/2/1,Draw Breath · Rowanbank Stone Mantle,False,-708.31,543.51
+raven_passives:warden/stone_mantle/2/10,Endure · Rowanbank Stone Mantle,False,-905.38,694.72
+raven_passives:warden/stone_mantle/2/11,Aegis of Plenty,False,-836.56,636.57
+raven_passives:warden/stone_mantle/2/12,Brace · Rowanbank Stone Mantle,False,-929.65,713.35
+raven_passives:warden/stone_mantle/2/2,Set Guard · Rowanbank Stone Mantle,False,-712.59,600.52
+raven_passives:warden/stone_mantle/2/3,Rivet · Rowanbank Stone Mantle,False,-726.71,654.02
+raven_passives:warden/stone_mantle/2/4,Hardiness · Rowanbank Stone Mantle,False,-761.5,706.9
+raven_passives:warden/stone_mantle/2/5,Guarded Heart,False,-819.41,703.99
+raven_passives:warden/stone_mantle/2/6,Patch Up · Rowanbank Stone Mantle,False,-771.14,544.78
+raven_passives:warden/stone_mantle/2/7,Refit · Rowanbank Stone Mantle,False,-831.58,564.03
+raven_passives:warden/stone_mantle/2/8,Steady Pulse · Rowanbank Stone Mantle,False,-889.92,568.77
+raven_passives:warden/stone_mantle/2/9,Temper · Rowanbank Stone Mantle,False,-891.34,624.75
+raven_passives:warden/stone_mantle/3/1,Draw Breath · Wolfkeep Stone Mantle,False,-1001.06,768.13
+raven_passives:warden/stone_mantle/3/10,Endure · Wolfkeep Stone Mantle,False,-1203.84,923.73
+raven_passives:warden/stone_mantle/3/11,Wolfkeep Stone Mantle,False,-1127.36,872.6
+raven_passives:warden/stone_mantle/3/12,Brace · Wolfkeep Stone Mantle,False,-1222.4,937.98
+raven_passives:warden/stone_mantle/3/2,Set Guard · Wolfkeep Stone Mantle,False,-1002.67,834.41
+raven_passives:warden/stone_mantle/3/3,Rivet · Wolfkeep Stone Mantle,False,-1035.6,886.42
+raven_passives:warden/stone_mantle/3/4,Hardiness · Wolfkeep Stone Mantle,False,-1079.3,930.08
+raven_passives:warden/stone_mantle/3/5,Overlapping Plate · Wolfkeep Stone Mantle,False,-1146.32,930.86
+raven_passives:warden/stone_mantle/3/6,Patch Up · Wolfkeep Stone Mantle,False,-1066.93,753.61
+raven_passives:warden/stone_mantle/3/7,Refit · Wolfkeep Stone Mantle,False,-1126.61,770.79
+raven_passives:warden/stone_mantle/3/8,Steady Pulse · Wolfkeep Stone Mantle,False,-1167.99,811.31
+raven_passives:warden/stone_mantle/3/9,Temper · Wolfkeep Stone Mantle,False,-1197.27,867.42
+raven_passives:warden/stone_mantle/4/1,Draw Breath · Cairnwall Stone Mantle,False,-1293.79,992.77
+raven_passives:warden/stone_mantle/4/10,Endure · Cairnwall Stone Mantle,False,-1495.62,1143.7
+raven_passives:warden/stone_mantle/4/11,Cairnwall Stone Mantle,False,-1423.74,1092.48
+raven_passives:warden/stone_mantle/4/12,Brace · Cairnwall Stone Mantle,False,-1515.14,1162.62
+raven_passives:warden/stone_mantle/4/2,Set Guard · Cairnwall Stone Mantle,False,-1285.0,1051.76
+raven_passives:warden/stone_mantle/4/3,Rivet · Cairnwall Stone Mantle,False,-1297.4,1115.94
+raven_passives:warden/stone_mantle/4/4,Hardiness · Cairnwall Stone Mantle,False,-1359.12,1126.77
+raven_passives:warden/stone_mantle/4/5,Overlapping Plate · Cairnwall Stone Mantle,False,-1394.3,1175.7
+raven_passives:warden/stone_mantle/4/6,Patch Up · Cairnwall Stone Mantle,False,-1352.85,978.1
+raven_passives:warden/stone_mantle/4/7,Refit · Cairnwall Stone Mantle,False,-1417.57,976.96
+raven_passives:warden/stone_mantle/4/8,Steady Pulse · Cairnwall Stone Mantle,False,-1447.79,1028.94
+raven_passives:warden/stone_mantle/4/9,Temper · Cairnwall Stone Mantle,False,-1499.86,1047.0
+raven_passives:warden/stone_mantle/5/1,Draw Breath · Old Aegis Stone Mantle,False,-1586.54,1217.41
+raven_passives:warden/stone_mantle/5/10,Endure · Old Aegis Stone Mantle,False,-1783.61,1368.62
+raven_passives:warden/stone_mantle/5/11,Old Aegis Stone Mantle,False,-1715.11,1310.06
+raven_passives:warden/stone_mantle/5/12,Brace · Old Aegis Stone Mantle,False,-1807.89,1387.24
+raven_passives:warden/stone_mantle/5/2,Set Guard · Old Aegis Stone Mantle,False,-1586.84,1279.26
+raven_passives:warden/stone_mantle/5/3,Rivet · Old Aegis Stone Mantle,False,-1598.06,1335.87
+raven_passives:warden/stone_mantle/5/4,Hardiness · Old Aegis Stone Mantle,False,-1631.58,1389.97
+raven_passives:warden/stone_mantle/5/5,Overlapping Plate · Old Aegis Stone Mantle,False,-1693.07,1383.35
+raven_passives:warden/stone_mantle/5/6,Patch Up · Old Aegis Stone Mantle,False,-1652.52,1214.32
+raven_passives:warden/stone_mantle/5/7,Refit · Old Aegis Stone Mantle,False,-1714.27,1231.56
+raven_passives:warden/stone_mantle/5/8,Steady Pulse · Old Aegis Stone Mantle,False,-1774.35,1233.38
+raven_passives:warden/stone_mantle/5/9,Temper · Old Aegis Stone Mantle,False,-1772.8,1294.14
+raven_passives:warden/techniques/field_triage,,False,-191.03,303.13
+raven_passives:warden/wound_ward/1/1,Draw Breath · Greyfold Wound Ward,False,-318.87,415.55
+raven_passives:warden/wound_ward/1/10,Endure · Greyfold Wound Ward,False,-469.76,615.14
+raven_passives:warden/wound_ward/1/11,Greyfold Wound Ward,False,-409.82,534.08
+raven_passives:warden/wound_ward/1/12,Convalesce · Greyfold Wound Ward,False,-488.71,636.9
+raven_passives:warden/wound_ward/1/2,Apply Balm · Greyfold Wound Ward,False,-322.33,458.59
+raven_passives:warden/wound_ward/1/3,Bind · Greyfold Wound Ward,False,-350.9,509.43
+raven_passives:warden/wound_ward/1/4,Hardiness · Greyfold Wound Ward,False,-355.3,556.85
+raven_passives:warden/wound_ward/1/5,Knit Wounds · Greyfold Wound Ward,False,-406.06,601.15
+raven_passives:warden/wound_ward/1/6,Set Guard · Greyfold Wound Ward,False,-361.13,417.77
+raven_passives:warden/wound_ward/1/7,Rivet · Greyfold Wound Ward,False,-407.85,441.8
+raven_passives:warden/wound_ward/1/8,Steady Pulse · Greyfold Wound Ward,False,-440.78,493.19
+raven_passives:warden/wound_ward/1/9,Overlapping Plate · Greyfold Wound Ward,False,-462.38,566.52
+raven_passives:warden/wound_ward/2/1,Draw Breath · Rowanbank Wound Ward,False,-543.51,708.31
+raven_passives:warden/wound_ward/2/10,Endure · Rowanbank Wound Ward,False,-695.82,906.8
+raven_passives:warden/wound_ward/2/11,Last Light,False,-642.27,823.12
+raven_passives:warden/wound_ward/2/12,Convalesce · Rowanbank Wound Ward,False,-713.35,929.65
+raven_passives:warden/wound_ward/2/2,Apply Balm · Rowanbank Wound Ward,False,-519.95,767.86
+raven_passives:warden/wound_ward/2/3,Bind · Rowanbank Wound Ward,False,-536.98,823.28
+raven_passives:warden/wound_ward/2/4,Hardiness · Rowanbank Wound Ward,False,-584.57,852.01
+raven_passives:warden/wound_ward/2/5,Second Breath,False,-638.02,892.37
+raven_passives:warden/wound_ward/2/6,Set Guard · Rowanbank Wound Ward,False,-598.32,716.47
+raven_passives:warden/wound_ward/2/7,Rivet · Rowanbank Wound Ward,False,-652.9,727.54
+raven_passives:warden/wound_ward/2/8,Steady Pulse · Rowanbank Wound Ward,False,-704.57,767.63
+raven_passives:warden/wound_ward/2/9,Tempered Ward,False,-705.07,823.09
+raven_passives:warden/wound_ward/3/1,Draw Breath · Wolfkeep Wound Ward,False,-768.13,1001.06
+raven_passives:warden/wound_ward/3/10,Endure · Wolfkeep Wound Ward,False,-929.94,1194.54
+raven_passives:warden/wound_ward/3/11,Wolfkeep Wound Ward,False,-857.44,1132.2
+raven_passives:warden/wound_ward/3/12,Convalesce · Wolfkeep Wound Ward,False,-937.98,1222.4
+raven_passives:warden/wound_ward/3/2,Apply Balm · Wolfkeep Wound Ward,False,-761.68,1062.92
+raven_passives:warden/wound_ward/3/3,Bind · Wolfkeep Wound Ward,False,-758.2,1129.65
+raven_passives:warden/wound_ward/3/4,Hardiness · Wolfkeep Wound Ward,False,-786.78,1182.7
+raven_passives:warden/wound_ward/3/5,Knit Wounds · Wolfkeep Wound Ward,False,-848.11,1191.76
+raven_passives:warden/wound_ward/3/6,Set Guard · Wolfkeep Wound Ward,False,-829.41,1015.46
+raven_passives:warden/wound_ward/3/7,Rivet · Wolfkeep Wound Ward,False,-879.68,1029.4
+raven_passives:warden/wound_ward/3/8,Steady Pulse · Wolfkeep Wound Ward,False,-926.27,1057.45
+raven_passives:warden/wound_ward/3/9,Overlapping Plate · Wolfkeep Wound Ward,False,-932.35,1138.42
+raven_passives:warden/wound_ward/4/1,Draw Breath · Cairnwall Wound Ward,False,-992.77,1293.79
+raven_passives:warden/wound_ward/4/10,Endure · Cairnwall Wound Ward,False,-1142.6,1494.19
+raven_passives:warden/wound_ward/4/11,Cairnwall Wound Ward,False,-1083.72,1412.32
+raven_passives:warden/wound_ward/4/12,Convalesce · Cairnwall Wound Ward,False,-1162.62,1515.14
+raven_passives:warden/wound_ward/4/2,Apply Balm · Cairnwall Wound Ward,False,-979.43,1349.53
+raven_passives:warden/wound_ward/4/3,Bind · Cairnwall Wound Ward,False,-1003.35,1403.87
+raven_passives:warden/wound_ward/4/4,Hardiness · Cairnwall Wound Ward,False,-991.88,1462.99
+raven_passives:warden/wound_ward/4/5,Camp Surgeon,False,-1052.85,1499.86
+raven_passives:warden/wound_ward/4/6,Set Guard · Cairnwall Wound Ward,False,-1058.0,1278.02
+raven_passives:warden/wound_ward/4/7,Rivet · Cairnwall Wound Ward,False,-1118.66,1290.86
+raven_passives:warden/wound_ward/4/8,Steady Pulse · Cairnwall Wound Ward,False,-1146.4,1346.54
+raven_passives:warden/wound_ward/4/9,Overlapping Plate · Cairnwall Wound Ward,False,-1149.69,1434.38
+raven_passives:warden/wound_ward/5/1,Draw Breath · Old Aegis Wound Ward,False,-1217.41,1586.54
+raven_passives:warden/wound_ward/5/10,Endure · Old Aegis Wound Ward,False,-1369.72,1785.04
+raven_passives:warden/wound_ward/5/11,Deadlight Gate,False,-1317.01,1700.7
+raven_passives:warden/wound_ward/5/12,Convalesce · Old Aegis Wound Ward,False,-1387.24,1807.89
+raven_passives:warden/wound_ward/5/2,Apply Balm · Old Aegis Wound Ward,False,-1187.18,1650.75
+raven_passives:warden/wound_ward/5/3,Bind · Old Aegis Wound Ward,False,-1202.38,1707.28
+raven_passives:warden/wound_ward/5/4,Hardiness · Old Aegis Wound Ward,False,-1252.77,1734.26
+raven_passives:warden/wound_ward/5/5,Knit Wounds · Old Aegis Wound Ward,False,-1308.42,1773.15
+raven_passives:warden/wound_ward/5/6,Set Guard · Old Aegis Wound Ward,False,-1276.59,1591.13
+raven_passives:warden/wound_ward/5/7,Rivet · Old Aegis Wound Ward,False,-1334.61,1599.01
+raven_passives:warden/wound_ward/5/8,Steady Pulse · Old Aegis Wound Ward,False,-1387.11,1638.25
+raven_passives:warden/wound_ward/5/9,Overlapping Plate · Old Aegis Wound Ward,False,-1384.29,1696.88
+raven_passives:wayfarer/1,Wayfarer,True,0.0,76.0
+raven_passives:wayfarer/2,Sure Steps,False,0.0,115.0
+raven_passives:wayfarer/3,Long Stride,False,0.0,156.0
+raven_passives:wayfarer/4,Trail Reading,False,0.0,198.0
+raven_passives:wayfarer/5,Leave No Trace,False,0.0,243.0
+raven_passives:wayfarer/6,Travel Light,False,0.0,294.0
+raven_passives:wayfarer/7,Forager,False,-40.0,157.0
+raven_passives:wayfarer/8,Provisioning,False,-56.0,201.0
+raven_passives:wayfarer/9,Trail Veteran,False,-58.0,242.0
+raven_passives:wayfarer/caravan/1/1,Spot a Glint · Rushford Caravan,False,-200.45,483.93
+raven_passives:wayfarer/caravan/1/10,Sift · Rushford Caravan,False,-298.54,716.06
+raven_passives:wayfarer/caravan/1/11,Rushford Caravan,False,-263.13,635.26
+raven_passives:wayfarer/caravan/1/12,Brace · Rushford Caravan,False,-307.22,741.69
+raven_passives:wayfarer/caravan/1/2,Set Guard · Rushford Caravan,False,-186.31,521.34
+raven_passives:wayfarer/caravan/1/3,Rivet · Rushford Caravan,False,-182.98,576.07
+raven_passives:wayfarer/caravan/1/4,Appraise · Rushford Caravan,False,-217.76,621.41
+raven_passives:wayfarer/caravan/1/5,Overlapping Plate · Rushford Caravan,False,-230.14,678.83
+raven_passives:wayfarer/caravan/1/6,Patch Up · Rushford Caravan,False,-238.21,509.51
+raven_passives:wayfarer/caravan/1/7,Refit · Rushford Caravan,False,-278.42,548.03
+raven_passives:wayfarer/caravan/1/8,Second Look · Rushford Caravan,False,-288.92,603.6
+raven_passives:wayfarer/caravan/1/9,Temper · Rushford Caravan,False,-318.6,648.0
+raven_passives:wayfarer/caravan/2/1,Spot a Glint · Pinewake Caravan,False,-341.66,824.83
+raven_passives:wayfarer/caravan/2/10,Sift · Pinewake Caravan,False,-436.72,1054.32
+raven_passives:wayfarer/caravan/2/11,Pinewake Caravan,False,-406.19,969.55
+raven_passives:wayfarer/caravan/2/12,Brace · Pinewake Caravan,False,-448.43,1082.61
+raven_passives:wayfarer/caravan/2/2,Set Guard · Pinewake Caravan,False,-316.86,876.34
+raven_passives:wayfarer/caravan/2/3,Rivet · Pinewake Caravan,False,-302.34,929.75
+raven_passives:wayfarer/caravan/2/4,Appraise · Pinewake Caravan,False,-306.03,992.93
+raven_passives:wayfarer/caravan/2/5,Overlapping Plate · Pinewake Caravan,False,-357.63,1019.37
+raven_passives:wayfarer/caravan/2/6,Patch Up · Pinewake Caravan,False,-395.44,857.35
+raven_passives:wayfarer/caravan/2/7,Refit · Pinewake Caravan,False,-438.15,904.24
+raven_passives:wayfarer/caravan/2/8,Second Look · Pinewake Caravan,False,-486.31,937.51
+raven_passives:wayfarer/caravan/2/9,Temper · Pinewake Caravan,False,-459.55,986.71
+raven_passives:wayfarer/caravan/3/1,Spot a Glint · High Tarn Caravan,False,-482.87,1165.75
+raven_passives:wayfarer/caravan/3/10,Sift · High Tarn Caravan,False,-580.68,1401.89
+raven_passives:wayfarer/caravan/3/11,High Tarn Caravan,False,-540.02,1319.38
+raven_passives:wayfarer/caravan/3/12,Brace · High Tarn Caravan,False,-589.64,1423.51
+raven_passives:wayfarer/caravan/3/2,Set Guard · High Tarn Caravan,False,-451.12,1223.96
+raven_passives:wayfarer/caravan/3/3,Rivet · High Tarn Caravan,False,-453.64,1285.46
+raven_passives:wayfarer/caravan/3/4,Appraise · High Tarn Caravan,False,-469.65,1345.13
+raven_passives:wayfarer/caravan/3/5,Overlapping Plate · High Tarn Caravan,False,-527.31,1379.31
+raven_passives:wayfarer/caravan/3/6,Patch Up · High Tarn Caravan,False,-547.18,1186.12
+raven_passives:wayfarer/caravan/3/7,Refit · High Tarn Caravan,False,-590.27,1230.83
+raven_passives:wayfarer/caravan/3/8,Second Look · High Tarn Caravan,False,-605.84,1286.61
+raven_passives:wayfarer/caravan/3/9,Temper · High Tarn Caravan,False,-603.15,1349.84
+raven_passives:wayfarer/caravan/4/1,Spot a Glint · Snowreach Caravan,False,-624.08,1506.67
+raven_passives:wayfarer/caravan/4/10,Sift · Snowreach Caravan,False,-723.4,1738.29
+raven_passives:wayfarer/caravan/4/11,Snowreach Caravan,False,-686.76,1658.0
+raven_passives:wayfarer/caravan/4/12,Brace · Snowreach Caravan,False,-730.85,1764.43
+raven_passives:wayfarer/caravan/4/2,Set Guard · Snowreach Caravan,False,-586.97,1553.37
+raven_passives:wayfarer/caravan/4/3,Rivet · Snowreach Caravan,False,-565.62,1615.15
+raven_passives:wayfarer/caravan/4/4,Appraise · Snowreach Caravan,False,-613.65,1655.39
+raven_passives:wayfarer/caravan/4/5,Overlapping Plate · Snowreach Caravan,False,-619.66,1715.35
+raven_passives:wayfarer/caravan/4/6,Patch Up · Snowreach Caravan,False,-682.56,1523.49
+raven_passives:wayfarer/caravan/4/7,Refit · Snowreach Caravan,False,-739.18,1554.87
+raven_passives:wayfarer/caravan/4/8,Second Look · Snowreach Caravan,False,-739.36,1614.99
+raven_passives:wayfarer/caravan/4/9,Temper · Snowreach Caravan,False,-775.42,1656.66
+raven_passives:wayfarer/caravan/5/1,Spot a Glint · Skybridge Caravan,False,-765.29,1847.57
+raven_passives:wayfarer/caravan/5/10,Sift · Skybridge Caravan,False,-860.35,2077.06
+raven_passives:wayfarer/caravan/5/11,Skybridge Caravan,False,-830.31,1992.09
+raven_passives:wayfarer/caravan/5/12,Brace · Skybridge Caravan,False,-872.06,2105.33
+raven_passives:wayfarer/caravan/5/2,Set Guard · Skybridge Caravan,False,-734.62,1901.28
+raven_passives:wayfarer/caravan/5/3,Rivet · Skybridge Caravan,False,-716.03,1955.92
+raven_passives:wayfarer/caravan/5/4,Appraise · Skybridge Caravan,False,-718.01,2019.53
+raven_passives:wayfarer/caravan/5/5,Overlapping Plate · Skybridge Caravan,False,-774.57,2044.55
+raven_passives:wayfarer/caravan/5/6,Patch Up · Skybridge Caravan,False,-823.97,1877.89
+raven_passives:wayfarer/caravan/5/7,Refit · Skybridge Caravan,False,-868.82,1923.69
+raven_passives:wayfarer/caravan/5/8,Second Look · Skybridge Caravan,False,-919.94,1955.31
+raven_passives:wayfarer/caravan/5/9,Temper · Skybridge Caravan,False,-888.23,2007.16
+raven_passives:wayfarer/fell_runner/1/1,Draw Breath · Rushford Fell Runner,False,200.45,483.93
+raven_passives:wayfarer/fell_runner/1/10,Endure · Rushford Fell Runner,False,297.85,714.4
+raven_passives:wayfarer/fell_runner/1/11,Rushford Fell Runner,False,257.62,621.96
+raven_passives:wayfarer/fell_runner/1/12,Long Stride · Rushford Fell Runner,False,307.22,741.69
+raven_passives:wayfarer/fell_runner/1/2,First Step · Rushford Fell Runner,False,235.99,508.45
+raven_passives:wayfarer/fell_runner/1/3,Slip Away · Rushford Fell Runner,False,265.73,558.61
+raven_passives:wayfarer/fell_runner/1/4,Hardiness · Rushford Fell Runner,False,304.6,586.13
+raven_passives:wayfarer/fell_runner/1/5,Sure Foot · Rushford Fell Runner,False,317.58,652.24
+raven_passives:wayfarer/fell_runner/1/6,Spring · Rushford Fell Runner,False,181.24,521.64
+raven_passives:wayfarer/fell_runner/1/7,Vault · Rushford Fell Runner,False,178.68,574.11
+raven_passives:wayfarer/fell_runner/1/8,Steady Pulse · Rushford Fell Runner,False,206.73,628.32
+raven_passives:wayfarer/fell_runner/1/9,High Step · Rushford Fell Runner,False,259.43,683.69
+raven_passives:wayfarer/fell_runner/2/1,Draw Breath · Pinewake Fell Runner,False,341.66,824.83
+raven_passives:wayfarer/fell_runner/2/10,Endure · Pinewake Fell Runner,False,437.41,1055.99
+raven_passives:wayfarer/fell_runner/2/11,Windbound,False,391.7,967.77
+raven_passives:wayfarer/fell_runner/2/12,Long Stride · Pinewake Fell Runner,False,448.43,1082.61
+raven_passives:wayfarer/fell_runner/2/2,First Step · Pinewake Fell Runner,False,405.01,834.21
+raven_passives:wayfarer/fell_runner/2/3,Slip Away · Pinewake Fell Runner,False,444.5,876.67
+raven_passives:wayfarer/fell_runner/2/4,Hardiness · Pinewake Fell Runner,False,445.57,932.25
+raven_passives:wayfarer/fell_runner/2/5,Trail Rations,False,453.81,998.71
+raven_passives:wayfarer/fell_runner/2/6,Spring · Pinewake Fell Runner,False,321.32,876.38
+raven_passives:wayfarer/fell_runner/2/7,Vault · Pinewake Fell Runner,False,303.62,929.18
+raven_passives:wayfarer/fell_runner/2/8,Steady Pulse · Pinewake Fell Runner,False,312.51,993.98
+raven_passives:wayfarer/fell_runner/2/9,Field Kitchen,False,360.28,1022.14
+raven_passives:wayfarer/fell_runner/3/1,Draw Breath · High Tarn Fell Runner,False,482.87,1165.75
+raven_passives:wayfarer/fell_runner/3/10,Endure · High Tarn Fell Runner,False,569.53,1402.63
+raven_passives:wayfarer/fell_runner/3/11,Mire Compass,False,551.78,1308.66
+raven_passives:wayfarer/fell_runner/3/12,Long Stride · High Tarn Fell Runner,False,589.64,1423.51
+raven_passives:wayfarer/fell_runner/3/2,First Step · High Tarn Fell Runner,False,539.67,1191.1
+raven_passives:wayfarer/fell_runner/3/3,Slip Away · High Tarn Fell Runner,False,599.2,1221.45
+raven_passives:wayfarer/fell_runner/3/4,Hardiness · High Tarn Fell Runner,False,630.85,1272.72
+raven_passives:wayfarer/fell_runner/3/5,Sure Foot · High Tarn Fell Runner,False,608.03,1330.37
+raven_passives:wayfarer/fell_runner/3/6,Spring · High Tarn Fell Runner,False,464.7,1226.02
+raven_passives:wayfarer/fell_runner/3/7,Vault · High Tarn Fell Runner,False,451.64,1276.53
+raven_passives:wayfarer/fell_runner/3/8,Steady Pulse · High Tarn Fell Runner,False,452.64,1330.9
+raven_passives:wayfarer/fell_runner/3/9,High Step · High Tarn Fell Runner,False,519.71,1376.65
+raven_passives:wayfarer/fell_runner/4/1,Draw Breath · Snowreach Fell Runner,False,624.08,1506.67
+raven_passives:wayfarer/fell_runner/4/10,Endure · Snowreach Fell Runner,False,722.71,1736.63
+raven_passives:wayfarer/fell_runner/4/11,Snowreach Fell Runner,False,681.25,1644.7
+raven_passives:wayfarer/fell_runner/4/12,Long Stride · Snowreach Fell Runner,False,730.85,1764.43
+raven_passives:wayfarer/fell_runner/4/2,First Step · Snowreach Fell Runner,False,679.02,1522.99
+raven_passives:wayfarer/fell_runner/4/3,Slip Away · Snowreach Fell Runner,False,714.12,1570.87
+raven_passives:wayfarer/fell_runner/4/4,Hardiness · Snowreach Fell Runner,False,771.05,1590.5
+raven_passives:wayfarer/fell_runner/4/5,Sure Foot · Snowreach Fell Runner,False,772.5,1661.74
+raven_passives:wayfarer/fell_runner/4/6,Spring · Snowreach Fell Runner,False,577.81,1555.27
+raven_passives:wayfarer/fell_runner/4/7,Vault · Snowreach Fell Runner,False,558.6,1614.23
+raven_passives:wayfarer/fell_runner/4/8,Steady Pulse · Snowreach Fell Runner,False,592.94,1666.09
+raven_passives:wayfarer/fell_runner/4/9,High Step · Snowreach Fell Runner,False,667.38,1712.86
+raven_passives:wayfarer/fell_runner/5/1,Draw Breath · Skybridge Fell Runner,False,765.29,1847.57
+raven_passives:wayfarer/fell_runner/5/10,Endure · Skybridge Fell Runner,False,861.04,2078.73
+raven_passives:wayfarer/fell_runner/5/11,Skybridge Fell Runner,False,814.35,1990.91
+raven_passives:wayfarer/fell_runner/5/12,Long Stride · Skybridge Fell Runner,False,872.06,2105.33
+raven_passives:wayfarer/fell_runner/5/2,First Step · Skybridge Fell Runner,False,836.01,1853.5
+raven_passives:wayfarer/fell_runner/5/3,Slip Away · Skybridge Fell Runner,False,877.36,1894.93
+raven_passives:wayfarer/fell_runner/5/4,Hardiness · Skybridge Fell Runner,False,875.54,1952.06
+raven_passives:wayfarer/fell_runner/5/5,Sure Foot · Skybridge Fell Runner,False,881.39,2019.7
+raven_passives:wayfarer/fell_runner/5/6,Spring · Skybridge Fell Runner,False,739.67,1901.12
+raven_passives:wayfarer/fell_runner/5/7,Vault · Skybridge Fell Runner,False,717.49,1955.31
+raven_passives:wayfarer/fell_runner/5/8,Steady Pulse · Skybridge Fell Runner,False,725.22,2020.4
+raven_passives:wayfarer/fell_runner/5/9,High Step · Skybridge Fell Runner,False,777.41,2047.26
+raven_passives:wayfarer/reed_boat/1/1,Find Stillness · Rushford Reed Boat,False,68.37,519.32
+raven_passives:wayfarer/reed_boat/1/10,Recall · Rushford Reed Boat,False,100.8,765.59
+raven_passives:wayfarer/reed_boat/1/11,Rushford Reed Boat,False,86.49,676.7
+raven_passives:wayfarer/reed_boat/1/12,Sift · Rushford Reed Boat,False,104.79,795.94
+raven_passives:wayfarer/reed_boat/1/2,Spot a Glint · Rushford Reed Boat,False,98.22,553.8
+raven_passives:wayfarer/reed_boat/1/3,Appraise · Rushford Reed Boat,False,124.33,594.47
+raven_passives:wayfarer/reed_boat/1/4,Attune · Rushford Reed Boat,False,145.35,651.93
+raven_passives:wayfarer/reed_boat/1/5,Second Look · Rushford Reed Boat,False,128.89,698.73
+raven_passives:wayfarer/reed_boat/1/6,Cast Out · Rushford Reed Boat,False,53.15,572.37
+raven_passives:wayfarer/reed_boat/1/7,Set Hook · Rushford Reed Boat,False,47.7,633.24
+raven_passives:wayfarer/reed_boat/1/8,Deep Focus · Rushford Reed Boat,False,34.49,684.49
+raven_passives:wayfarer/reed_boat/1/9,Read Ripples · Rushford Reed Boat,False,65.19,716.05
+raven_passives:wayfarer/reed_boat/2/1,Find Stillness · Pinewake Reed Boat,False,116.54,885.17
+raven_passives:wayfarer/reed_boat/2/10,Recall · Pinewake Reed Boat,False,149.9,1138.58
+raven_passives:wayfarer/reed_boat/2/11,River's Toll,False,143.53,1046.83
+raven_passives:wayfarer/reed_boat/2/12,Sift · Pinewake Reed Boat,False,152.96,1161.77
+raven_passives:wayfarer/reed_boat/2/2,Spot a Glint · Pinewake Reed Boat,False,169.76,920.3
+raven_passives:wayfarer/reed_boat/2/3,Appraise · Pinewake Reed Boat,False,197.37,975.07
+raven_passives:wayfarer/reed_boat/2/4,Attune · Pinewake Reed Boat,False,213.28,1034.77
+raven_passives:wayfarer/reed_boat/2/5,Aether Wind,False,182.77,1092.67
+raven_passives:wayfarer/reed_boat/2/6,Cast Out · Pinewake Reed Boat,False,74.45,934.67
+raven_passives:wayfarer/reed_boat/2/7,Set Hook · Pinewake Reed Boat,False,60.56,994.92
+raven_passives:wayfarer/reed_boat/2/8,Deep Focus · Pinewake Reed Boat,False,74.22,1051.04
+raven_passives:wayfarer/reed_boat/2/9,Read Ripples · Pinewake Reed Boat,False,106.5,1104.53
+raven_passives:wayfarer/reed_boat/3/1,Find Stillness · High Tarn Reed Boat,False,164.69,1251.0
+raven_passives:wayfarer/reed_boat/3/10,Recall · High Tarn Reed Boat,False,194.59,1501.24
+raven_passives:wayfarer/reed_boat/3/11,High Tarn Reed Boat,False,186.07,1413.4
+raven_passives:wayfarer/reed_boat/3/12,Sift · High Tarn Reed Boat,False,201.11,1527.62
+raven_passives:wayfarer/reed_boat/3/2,Spot a Glint · High Tarn Reed Boat,False,218.1,1273.23
+raven_passives:wayfarer/reed_boat/3/3,Appraise · High Tarn Reed Boat,False,265.99,1316.41
+raven_passives:wayfarer/reed_boat/3/4,Attune · High Tarn Reed Boat,False,245.74,1374.98
+raven_passives:wayfarer/reed_boat/3/5,Second Look · High Tarn Reed Boat,False,270.1,1430.02
+raven_passives:wayfarer/reed_boat/3/6,Cast Out · High Tarn Reed Boat,False,124.36,1294.61
+raven_passives:wayfarer/reed_boat/3/7,Set Hook · High Tarn Reed Boat,False,92.41,1350.04
+raven_passives:wayfarer/reed_boat/3/8,Deep Focus · High Tarn Reed Boat,False,121.3,1402.24
+raven_passives:wayfarer/reed_boat/3/9,Read Ripples · High Tarn Reed Boat,False,111.35,1456.35
+raven_passives:wayfarer/reed_boat/4/1,Find Stillness · Snowreach Reed Boat,False,212.86,1616.85
+raven_passives:wayfarer/reed_boat/4/10,Recall · Snowreach Reed Boat,False,245.28,1863.12
+raven_passives:wayfarer/reed_boat/4/11,Snowreach Reed Boat,False,228.92,1774.5
+raven_passives:wayfarer/reed_boat/4/12,Sift · Snowreach Reed Boat,False,249.27,1893.45
+raven_passives:wayfarer/reed_boat/4/2,Spot a Glint · Snowreach Reed Boat,False,264.99,1648.23
+raven_passives:wayfarer/reed_boat/4/3,Appraise · Snowreach Reed Boat,False,307.51,1686.44
+raven_passives:wayfarer/reed_boat/4/4,Attune · Snowreach Reed Boat,False,337.2,1742.62
+raven_passives:wayfarer/reed_boat/4/5,Second Look · Snowreach Reed Boat,False,301.79,1792.33
+raven_passives:wayfarer/reed_boat/4/6,Cast Out · Snowreach Reed Boat,False,178.31,1672.32
+raven_passives:wayfarer/reed_boat/4/7,Set Hook · Snowreach Reed Boat,False,162.9,1734.37
+raven_passives:wayfarer/reed_boat/4/8,Deep Focus · Snowreach Reed Boat,False,135.19,1787.29
+raven_passives:wayfarer/reed_boat/4/9,Read Ripples · Snowreach Reed Boat,False,187.38,1816.39
+raven_passives:wayfarer/reed_boat/5/1,Find Stillness · Skybridge Reed Boat,False,261.03,1982.7
+raven_passives:wayfarer/reed_boat/5/10,Recall · Skybridge Reed Boat,False,294.39,2236.11
+raven_passives:wayfarer/reed_boat/5/11,Skybridge Reed Boat,False,288.71,2144.27
+raven_passives:wayfarer/reed_boat/5/12,Sift · Skybridge Reed Boat,False,297.44,2259.3
+raven_passives:wayfarer/reed_boat/5/2,Spot a Glint · Skybridge Reed Boat,False,321.19,2016.64
+raven_passives:wayfarer/reed_boat/5/3,Appraise · Skybridge Reed Boat,False,350.88,2070.92
+raven_passives:wayfarer/reed_boat/5/4,Attune · Skybridge Reed Boat,False,367.01,2130.56
+raven_passives:wayfarer/reed_boat/5/5,Second Look · Skybridge Reed Boat,False,331.63,2189.51
+raven_passives:wayfarer/reed_boat/5/6,Cast Out · Skybridge Reed Boat,False,211.93,2032.84
+raven_passives:wayfarer/reed_boat/5/7,Set Hook · Skybridge Reed Boat,False,195.73,2093.17
+raven_passives:wayfarer/reed_boat/5/8,Deep Focus · Skybridge Reed Boat,False,210.87,2149.23
+raven_passives:wayfarer/reed_boat/5/9,Read Ripples · Skybridge Reed Boat,False,246.59,2202.52
+raven_passives:wayfarer/schools/herbal/inner/0,,False,-288.38,1076.24
+raven_passives:wayfarer/schools/herbal/inner/1,,False,-262.4,1116.22
+raven_passives:wayfarer/schools/herbal/inner/2,,False,-238.45,1143.31
+raven_passives:wayfarer/schools/herbal/inner/3,,False,-246.47,1188.14
+raven_passives:wayfarer/schools/herbal/inner/4,,False,-283.0,1217.16
+raven_passives:wayfarer/schools/herbal/inner/5,,False,-334.37,1217.32
+raven_passives:wayfarer/schools/herbal/inner/6,,False,-368.22,1178.76
+raven_passives:wayfarer/schools/herbal/inner/7,,False,-358.97,1120.28
+raven_passives:wayfarer/schools/herbal/inner/8,,False,-316.62,1117.23
+raven_passives:wayfarer/schools/herbal/inner/9,,False,-296.27,1161.8
+raven_passives:wayfarer/schools/herbal/outer/0,,False,-479.38,1789.09
+raven_passives:wayfarer/schools/herbal/outer/1,,False,-444.26,1811.09
+raven_passives:wayfarer/schools/herbal/outer/2,,False,-424.53,1849.38
+raven_passives:wayfarer/schools/herbal/outer/3,,False,-425.59,1891.4
+raven_passives:wayfarer/schools/herbal/outer/4,,False,-451.13,1926.73
+raven_passives:wayfarer/schools/herbal/outer/5,,False,-515.06,1806.18
+raven_passives:wayfarer/schools/herbal/outer/6,,False,-491.93,1845.21
+raven_passives:wayfarer/schools/herbal/outer/7,,False,-468.29,1873.5
+raven_passives:wayfarer/schools/herbal/outer/8,,False,-490.05,1908.34
+raven_passives:wayfarer/schools/herbal/outer/9,,False,-531.38,1922.31
+raven_passives:wayfarer/schools/outrider/inner/0,,False,-557.1,964.92
+raven_passives:wayfarer/schools/outrider/inner/1,,False,-531.67,993.74
+raven_passives:wayfarer/schools/outrider/inner/2,,False,-524.43,1034.91
+raven_passives:wayfarer/schools/outrider/inner/3,,False,-536.76,1075.04
+raven_passives:wayfarer/schools/outrider/inner/4,,False,-569.34,1103.13
+raven_passives:wayfarer/schools/outrider/inner/5,,False,-593.95,973.42
+raven_passives:wayfarer/schools/outrider/inner/6,,False,-583.9,1015.79
+raven_passives:wayfarer/schools/outrider/inner/7,,False,-570.35,1048.16
+raven_passives:wayfarer/schools/outrider/inner/8,,False,-599.54,1076.63
+raven_passives:wayfarer/schools/outrider/inner/9,,False,-640.87,1080.69
+raven_passives:wayfarer/schools/outrider/outer/0,,False,-926.1,1604.06
+raven_passives:wayfarer/schools/outrider/outer/1,,False,-908.69,1650.85
+raven_passives:wayfarer/schools/outrider/outer/2,,False,-890.39,1684.27
+raven_passives:wayfarer/schools/outrider/outer/3,,False,-909.74,1725.49
+raven_passives:wayfarer/schools/outrider/outer/4,,False,-954.63,1743.06
+raven_passives:wayfarer/schools/outrider/outer/5,,False,-1007.53,1728.15
+raven_passives:wayfarer/schools/outrider/outer/6,,False,-1033.01,1680.39
+raven_passives:wayfarer/schools/outrider/outer/7,,False,-1009.62,1625.85
+raven_passives:wayfarer/schools/outrider/outer/8,,False,-965.18,1635.64
+raven_passives:wayfarer/schools/outrider/outer/9,,False,-954.86,1685.24
+raven_passives:wayfarer/schools/roofline/inner/0,,False,288.38,1076.23
+raven_passives:wayfarer/schools/roofline/inner/1,,False,312.2,1113.69
+raven_passives:wayfarer/schools/roofline/inner/2,,False,350.46,1127.13
+raven_passives:wayfarer/schools/roofline/inner/3,,False,380.9,1148.99
+raven_passives:wayfarer/schools/roofline/inner/4,,False,360.3,1183.91
+raven_passives:wayfarer/schools/roofline/inner/5,,False,282.84,1137.24
+raven_passives:wayfarer/schools/roofline/inner/6,,False,259.12,1161.03
+raven_passives:wayfarer/schools/roofline/inner/7,,False,246.26,1205.45
+raven_passives:wayfarer/schools/roofline/inner/8,,False,285.04,1207.18
+raven_passives:wayfarer/schools/roofline/inner/9,,False,328.91,1218.77
+raven_passives:wayfarer/schools/roofline/outer/0,,False,479.38,1789.1
+raven_passives:wayfarer/schools/roofline/outer/1,,False,529.8,1805.41
+raven_passives:wayfarer/schools/roofline/outer/2,,False,562.61,1834.3
+raven_passives:wayfarer/schools/roofline/outer/3,,False,520.28,1848.6
+raven_passives:wayfarer/schools/roofline/outer/4,,False,551.18,1888.9
+raven_passives:wayfarer/schools/roofline/outer/5,,False,446.59,1824.56
+raven_passives:wayfarer/schools/roofline/outer/6,,False,481.86,1858.88
+raven_passives:wayfarer/schools/roofline/outer/7,,False,435.33,1871.5
+raven_passives:wayfarer/schools/roofline/outer/8,,False,484.99,1912.85
+raven_passives:wayfarer/schools/roofline/outer/9,,False,525.16,1941.19
+raven_passives:wayfarer/schools/tide_table/inner/0,,False,0.01,1114.21
+raven_passives:wayfarer/schools/tide_table/inner/1,,False,28.82,1147.56
+raven_passives:wayfarer/schools/tide_table/inner/2,,False,60.04,1165.99
+raven_passives:wayfarer/schools/tide_table/inner/3,,False,71.77,1217.52
+raven_passives:wayfarer/schools/tide_table/inner/4,,False,37.97,1192.97
+raven_passives:wayfarer/schools/tide_table/inner/5,,False,-25.46,1144.52
+raven_passives:wayfarer/schools/tide_table/inner/6,,False,-55.49,1156.87
+raven_passives:wayfarer/schools/tide_table/inner/7,,False,-69.39,1206.91
+raven_passives:wayfarer/schools/tide_table/inner/8,,False,-32.43,1203.52
+raven_passives:wayfarer/schools/tide_table/inner/9,,False,0.01,1259.36
+raven_passives:wayfarer/schools/tide_table/outer/0,,False,-0.0,1852.2
+raven_passives:wayfarer/schools/tide_table/outer/1,,False,27.66,1890.03
+raven_passives:wayfarer/schools/tide_table/outer/2,,False,51.86,1930.93
+raven_passives:wayfarer/schools/tide_table/outer/3,,False,73.8,1977.9
+raven_passives:wayfarer/schools/tide_table/outer/4,,False,33.89,1985.3
+raven_passives:wayfarer/schools/tide_table/outer/5,,False,-40.83,1868.9
+raven_passives:wayfarer/schools/tide_table/outer/6,,False,-37.34,1911.22
+raven_passives:wayfarer/schools/tide_table/outer/7,,False,-32.61,1949.01
+raven_passives:wayfarer/schools/tide_table/outer/8,,False,-29.07,1997.38
+raven_passives:wayfarer/schools/tide_table/outer/9,,False,3.63,1994.33
+raven_passives:wayfarer/specialization/cap,,False,138.0,267.0
+raven_passives:wayfarer/specialization/entry,,False,39.0,250.0
+raven_passives:wayfarer/specialization/left,,False,65.0,283.0
+raven_passives:wayfarer/specialization/left_end,,False,101.0,289.0
+raven_passives:wayfarer/specialization/right,,False,75.0,228.0
+raven_passives:wayfarer/specialization/right_end,,False,111.0,234.0
+raven_passives:wayfarer/techniques/blind_corner,,False,167.0,317.0
+raven_passives:wayfarer/wild_pantry/1/1,First Step · Rushford Wild Pantry,False,-68.37,519.32
+raven_passives:wayfarer/wild_pantry/1/10,Long Stride · Rushford Wild Pantry,False,-101.03,767.38
+raven_passives:wayfarer/wild_pantry/1/11,Rushford Wild Pantry,False,-93.21,668.56
+raven_passives:wayfarer/wild_pantry/1/12,Convalesce · Rushford Wild Pantry,False,-104.79,795.94
+raven_passives:wayfarer/wild_pantry/1/2,Apply Balm · Rushford Wild Pantry,False,-40.66,556.13
+raven_passives:wayfarer/wild_pantry/1/3,Bind · Rushford Wild Pantry,False,-35.18,611.62
+raven_passives:wayfarer/wild_pantry/1/4,Slip Away · Rushford Wild Pantry,False,-53.51,661.44
+raven_passives:wayfarer/wild_pantry/1/5,Knit Wounds · Rushford Wild Pantry,False,-72.34,724.09
+raven_passives:wayfarer/wild_pantry/1/6,Draw Breath · Rushford Wild Pantry,False,-96.07,555.85
+raven_passives:wayfarer/wild_pantry/1/7,Hardiness · Rushford Wild Pantry,False,-123.5,594.55
+raven_passives:wayfarer/wild_pantry/1/8,Sure Foot · Rushford Wild Pantry,False,-142.49,655.8
+raven_passives:wayfarer/wild_pantry/1/9,Steady Pulse · Rushford Wild Pantry,False,-128.55,702.39
+raven_passives:wayfarer/wild_pantry/2/1,First Step · Pinewake Wild Pantry,False,-116.54,885.17
+raven_passives:wayfarer/wild_pantry/2/10,Long Stride · Pinewake Wild Pantry,False,-159.42,1133.71
+raven_passives:wayfarer/wild_pantry/2/11,Tidewalker,False,-128.81,1043.33
+raven_passives:wayfarer/wild_pantry/2/12,Convalesce · Pinewake Wild Pantry,False,-152.96,1161.77
+raven_passives:wayfarer/wild_pantry/2/2,Apply Balm · Pinewake Wild Pantry,False,-82.84,935.25
+raven_passives:wayfarer/wild_pantry/2/3,Bind · Pinewake Wild Pantry,False,-48.89,991.26
+raven_passives:wayfarer/wild_pantry/2/4,Slip Away · Pinewake Wild Pantry,False,-47.21,1051.5
+raven_passives:wayfarer/wild_pantry/2/5,Camp Provisions,False,-93.22,1090.06
+raven_passives:wayfarer/wild_pantry/2/6,Draw Breath · Pinewake Wild Pantry,False,-159.82,928.71
+raven_passives:wayfarer/wild_pantry/2/7,Hardiness · Pinewake Wild Pantry,False,-194.67,966.33
+raven_passives:wayfarer/wild_pantry/2/8,Sure Foot · Pinewake Wild Pantry,False,-220.21,1014.13
+raven_passives:wayfarer/wild_pantry/2/9,Steady Pulse · Pinewake Wild Pantry,False,-187.69,1086.63
+raven_passives:wayfarer/wild_pantry/3/1,First Step · High Tarn Wild Pantry,False,-164.69,1251.0
+raven_passives:wayfarer/wild_pantry/3/10,Long Stride · High Tarn Wild Pantry,False,-194.35,1499.45
+raven_passives:wayfarer/wild_pantry/3/11,High Tarn Wild Pantry,False,-184.19,1399.12
+raven_passives:wayfarer/wild_pantry/3/12,Convalesce · High Tarn Wild Pantry,False,-201.11,1527.62
+raven_passives:wayfarer/wild_pantry/3/2,Apply Balm · High Tarn Wild Pantry,False,-127.05,1292.42
+raven_passives:wayfarer/wild_pantry/3/3,Bind · High Tarn Wild Pantry,False,-121.0,1351.41
+raven_passives:wayfarer/wild_pantry/3/4,Slip Away · High Tarn Wild Pantry,False,-83.02,1396.84
+raven_passives:wayfarer/wild_pantry/3/5,Knit Wounds · High Tarn Wild Pantry,False,-116.26,1459.28
+raven_passives:wayfarer/wild_pantry/3/6,Draw Breath · High Tarn Wild Pantry,False,-226.62,1270.38
+raven_passives:wayfarer/wild_pantry/3/7,Hardiness · High Tarn Wild Pantry,False,-271.37,1312.16
+raven_passives:wayfarer/wild_pantry/3/8,Sure Foot · High Tarn Wild Pantry,False,-268.23,1374.09
+raven_passives:wayfarer/wild_pantry/3/9,Steady Pulse · High Tarn Wild Pantry,False,-229.03,1451.41
+raven_passives:wayfarer/wild_pantry/4/1,First Step · Snowreach Wild Pantry,False,-212.86,1616.85
+raven_passives:wayfarer/wild_pantry/4/10,Long Stride · Snowreach Wild Pantry,False,-245.52,1864.91
+raven_passives:wayfarer/wild_pantry/4/11,Snowreach Wild Pantry,False,-241.81,1765.54
+raven_passives:wayfarer/wild_pantry/4/12,Convalesce · Snowreach Wild Pantry,False,-249.27,1893.45
+raven_passives:wayfarer/wild_pantry/4/2,Apply Balm · Snowreach Wild Pantry,False,-156.26,1657.18
+raven_passives:wayfarer/wild_pantry/4/3,Bind · Snowreach Wild Pantry,False,-141.64,1713.71
+raven_passives:wayfarer/wild_pantry/4/4,Slip Away · Snowreach Wild Pantry,False,-171.11,1762.31
+raven_passives:wayfarer/wild_pantry/4/5,Knit Wounds · Snowreach Wild Pantry,False,-199.31,1823.86
+raven_passives:wayfarer/wild_pantry/4/6,Draw Breath · Snowreach Wild Pantry,False,-260.66,1650.59
+raven_passives:wayfarer/wild_pantry/4/7,Hardiness · Snowreach Wild Pantry,False,-305.98,1686.63
+raven_passives:wayfarer/wild_pantry/4/8,Sure Foot · Snowreach Wild Pantry,False,-331.55,1746.93
+raven_passives:wayfarer/wild_pantry/4/9,Steady Pulse · Snowreach Wild Pantry,False,-300.73,1796.09
+raven_passives:wayfarer/wild_pantry/5/1,First Step · Skybridge Wild Pantry,False,-261.03,1982.7
+raven_passives:wayfarer/wild_pantry/5/10,Long Stride · Skybridge Wild Pantry,False,-305.0,2231.09
+raven_passives:wayfarer/wild_pantry/5/11,Skybridge Wild Pantry,False,-272.26,2140.99
+raven_passives:wayfarer/wild_pantry/5/12,Convalesce · Skybridge Wild Pantry,False,-297.44,2259.3
+raven_passives:wayfarer/wild_pantry/5/2,Apply Balm · Skybridge Wild Pantry,False,-221.55,2033.36
+raven_passives:wayfarer/wild_pantry/5/3,Bind · Skybridge Wild Pantry,False,-182.51,2089.54
+raven_passives:wayfarer/wild_pantry/5/4,Slip Away · Skybridge Wild Pantry,False,-180.51,2149.76
+raven_passives:wayfarer/wild_pantry/5/5,Knit Wounds · Skybridge Wild Pantry,False,-231.89,2188.15
+raven_passives:wayfarer/wild_pantry/5/6,Draw Breath · Skybridge Wild Pantry,False,-309.63,2025.38
+raven_passives:wayfarer/wild_pantry/5/7,Hardiness · Skybridge Wild Pantry,False,-348.09,2062.2
+raven_passives:wayfarer/wild_pantry/5/8,Sure Foot · Skybridge Wild Pantry,False,-375.35,2109.55
+raven_passives:wayfarer/wild_pantry/5/9,Steady Pulse · Skybridge Wild Pantry,False,-337.23,2183.34
