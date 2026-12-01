@@ -1,6 +1,7 @@
 (() => {
   const root = document.documentElement.dataset.root;
   const data = window.ravenItems || [];
+  const tooltips = window.ravenTooltips || {};
   const itemView = document.querySelector('[data-item-browser]');
   const element = (tag, text, className) => {
     const node = document.createElement(tag);
@@ -8,7 +9,16 @@
     if (className) node.className = className;
     return node;
   };
+  const tooltipSection = (caption, lines) => {
+    const section = element('div', undefined, 'item-tooltip-section');
+    section.append(element('h4', caption));
+    const list = element('ul', undefined, 'tooltip-lines');
+    for (const line of lines) list.append(element('li', line));
+    section.append(list);
+    return section;
+  };
   const makeCard = (item) => {
+    const tooltip = tooltips[item.id];
     const card = element('article', undefined, 'item-card');
     const heading = element('header', undefined, 'item-card-header');
     const frame = element('div', undefined, 'item-icon-frame');
@@ -25,14 +35,35 @@
     const title = element('h3', item.name);
     const label = element('span', item.kind || item.category, 'item-type');
     labels.append(title, label);
+    if (tooltip?.badges?.length) {
+      const badges = [...new Set(tooltip.badges)].filter(badge => badge.toLowerCase() !== (item.kind || item.category).toLowerCase());
+      for (const badge of badges.slice(0, 3)) labels.append(element('span', badge, 'item-type item-runtime-badge'));
+    }
     heading.append(frame, labels);
     card.append(heading);
+    for (const [caption, key] of [['Stats', 'stats'], ['Requirements', 'requirements'], ['Effects and abilities', 'effects'], ['Item details', 'native']]) {
+      if (tooltip?.[key]?.length) card.append(tooltipSection(caption, tooltip[key]));
+    }
+    if (tooltip?.expanded?.length) {
+      const detail = element('details', undefined, 'live-tooltip-details');
+      const list = element('ul', undefined, 'tooltip-lines');
+      for (const text of tooltip.expanded) list.append(element('li', text));
+      detail.append(element('summary', 'Shift details'), list);
+      card.append(detail);
+    }
     for (const [label, body] of item.sections) {
+      if (label === 'Base recipe' && tooltip?.recipes) continue;
+      if (tooltip?.effects?.length && ['Seraph’s Draw', 'Release timing'].includes(label)) continue;
       const section = element('div', undefined, 'item-tooltip-section');
       section.append(element('h4', label), element('p', body));
       card.append(section);
     }
     const details = element('footer', undefined, 'item-source');
+    if (tooltip?.recipes) {
+      const recipe = element('a', `View recipes (${tooltip.recipes})`, 'item-recipe-link');
+      recipe.href = `${root}reference/recipes.html#${encodeURIComponent(item.id)}`;
+      details.append(recipe);
+    }
     const permalink = element('a', item.id);
     permalink.href = `${root}reference/items.html#${encodeURIComponent(item.id)}`;
     details.append(permalink);
@@ -59,7 +90,7 @@
   function render() {
     const terms = query.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
     const results = data.filter(row => {
-      const text = `${row.name} ${row.ru} ${row.id} ${row.sections.flat().join(' ')}`.toLocaleLowerCase();
+      const text = `${row.name} ${row.ru} ${row.id} ${row.sections.flat().join(' ')} ${(tooltips[row.id]?.effects || []).join(' ')}`.toLocaleLowerCase();
       return (!category.value || row.category === category.value) && terms.every(term => text.includes(term));
     });
     page = Math.min(page, Math.max(0, Math.ceil(results.length / pageSize) - 1));

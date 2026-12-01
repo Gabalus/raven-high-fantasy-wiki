@@ -46,7 +46,7 @@ CATEGORY = {
     'Magic': r'(^|_)(wand|spellbook|staff|scroll|spell_book|tome)(_|$)',
     'Weapons': r'(^|_)(sword|katana|dagger|spear|bow|crossbow|claymore|greatsword|rapier|mace|halberd|glaive|cutlass|scythe|gauntlet|trident)(_|$)',
 }
-RESOURCE = re.compile(r'^assets/([a-z0-9_]+)/(?:(models)/item/(.+)\.json|(textures)/(.+)\.png|lang/(en_us|ru_ru)\.json)$')
+RESOURCE = re.compile(r'^assets/([a-z0-9_]+)/(?:(models)/(item/.+|block/.+)\.json|(textures)/(.+)\.png|lang/(en_us|ru_ru)\.json)$')
 QUOTED = r'"((?:\\.|[^"\\])*)"'
 COLOR = re.compile(r'[§&][0-9a-fklmnor]', re.I)
 
@@ -73,7 +73,7 @@ def read_assets(archives):
                 continue
             ns, model, item, texture, raw, locale = match.groups()
             if model:
-                models[f'{ns}:item/{item}'] = (jar, path)
+                models[f'{ns}:{item}'] = (jar, path)
             elif texture:
                 textures[f'{ns}:{raw}'] = (jar, path)
             else:
@@ -100,13 +100,21 @@ def model_layers(models, model, seen):
         return {}
 
 
-def item_icon(models, textures, item):
+def item_icon(models, textures, item, *, block_fallback=False):
     ns, name = item.split(':')
     model = f'{ns}:item/{name}'
     layers = model_layers(models, model, set())
     texture_names = [layers[k] for k in sorted(layers) if re.fullmatch(r'layer\d+', k)]
     if not texture_names:
         texture_names = [model]
+        if block_fallback:
+            layers = model_layers(models, f'{ns}:block/{name}', set()) | layers
+            for key in ('front', 'north', 'side', 'all', 'top', 'texture', 'pane', 'particle'):
+                if key in layers:
+                    texture_names = [layers[key]]
+                    break
+            else:
+                texture_names = [f'{ns}:block/{name}', model]
     sprite = Image.new('RGBA', (SPRITE_SIZE, SPRITE_SIZE))
     drawn = False
     for name in texture_names:
