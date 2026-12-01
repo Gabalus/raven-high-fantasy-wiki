@@ -265,7 +265,8 @@ def configured_tooltips(game, catalogue, en, recipe_counts, archives, tags, mods
             add(id, 'effects', f'Weapon skill: {display(skill)}')
     equipment_configs = sorted(config.glob('*/equipment*.json'))
     equipment_configs += [config / name for name in ('additional_rpg_jewelry/items_v2.json',
-                                                       'relics/items_v2.json', 'more_relics/items.json')]
+                                                       'relics/items_v2.json', 'more_relics/items.json',
+                                                       'paladins/shields.json', 'arsenal/shields.json')]
     for file in equipment_configs:
         ns = file.parent.name
         for group, records in config_json(file.relative_to(config)).items():
@@ -288,6 +289,8 @@ def configured_tooltips(game, catalogue, en, recipe_counts, archives, tags, mods
                         add_attributes(piece, attributes.get('attributes', []))
                     continue
                 add_attributes(id, stats.get('attributes', []))
+                if group == 'shields' and isinstance(stats.get('durability'), int):
+                    add(id, 'stats', f'Base durability: {stats["durability"]}')
                 conditional = stats.get('conditional_attributes', {})
                 if conditional.get('required_mod') in mods:
                     add_attributes(id, conditional.get('attributes', []))

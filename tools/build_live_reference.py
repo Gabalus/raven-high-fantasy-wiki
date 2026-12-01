@@ -8,6 +8,7 @@ from zipfile import ZipFile
 
 from PIL import Image
 from item_use_details import equipment_facts
+from item_exact_details import add_exact_details, registered_durabilities
 from read_pack_reference import extract_recipes, configured_tooltips, read_data, pack_order
 from build_wiki_data import ROOT, COLUMNS, SPRITE_SIZE, COLOR, display, item_icon, read_assets, translated, write_data, SAMPLE_ITEMS
 
@@ -212,6 +213,7 @@ def main():
     mode.add_argument('--capture', type=Path)
     mode.add_argument('--tooltips-only', action='store_true')
     parser.add_argument('--server-celestial', type=Path)
+    parser.add_argument('--server-equipment-config', type=Path)
     parser.add_argument('--javap', type=Path)
     parser.add_argument('game',type=Path)
     parser.add_argument('vanilla',type=Path)
@@ -248,6 +250,8 @@ def main():
                                            server_celestial=args.server_celestial)
             sparse, filled = equipment_facts(catalogue, tooltips, archives, list(pack_order(args.game)), tags, dataset,
                                              assets[2]['en_us'], args.javap)
+            add_exact_details(tooltips, catalogue, assets[2]['en_us'], args.server_equipment_config)
+            registered_durabilities(args.javap, assets[0], catalogue, tooltips)
             print(f'Added source-backed item details to {len(filled)} of {len(sparse)} sparse cards.')
             if sparse - filled:
                 print('Remaining:', ' '.join(sorted(sparse - filled)))

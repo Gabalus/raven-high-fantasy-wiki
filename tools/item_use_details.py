@@ -7,6 +7,7 @@ import subprocess
 from zipfile import ZipFile
 
 from build_wiki_data import display
+from item_exact_details import valoria_base_stats, valoria_tiers
 
 
 LOOT_PATH = re.compile(r'data/(\w+)/loot_tables?/(chests|entities|archaeology|gameplay)/(.+)\.json')
@@ -96,6 +97,7 @@ def valoria_constructor_details(javap, archives, wanted, en, result):
         return
     output = subprocess.run([str(javap), '-v', '-p', '-classpath', str(jar.filename), target],
                             check=True, capture_output=True, text=True, encoding='utf-8', errors='replace').stdout
+    tiers = valoria_tiers(javap, jar)
     main, bootstrap = output.split('\nBootstrapMethods:', 1)
     registrations = re.findall(r'// String ([a-z0-9_]+)\s+\d+: invokedynamic.*?// InvokeDynamic #(\d+):get:',
                                main[main.index('  public static void load('):], re.M)
@@ -118,6 +120,10 @@ def valoria_constructor_details(javap, archives, wanted, en, result):
         if id not in wanted:
             continue
         body = methods.get(factories.get(bootstrap_index), '')
+        if stats := valoria_base_stats(body, tiers):
+            result[id]['stats'] = stats
+        if 'EntityTypeRegistry.AQUARIUS_ARROW:' in body and ('ConfigurableBowItem' in body or 'ConfigurableCrossbow' in body):
+            result[id]['effects'] = ['Fires Aquarius arrows that slow targets.']
         role = re.search(r'// class [\w/]+/(\w+Item)(?:\$Builder)?\b', body)
         if role and role[1] in class_roles:
             result[id]['native'] = [class_roles[role[1]]]
@@ -134,6 +140,7 @@ def valoria_constructor_details(javap, archives, wanted, en, result):
 def equipment_facts(catalogue, tooltips, archives, packs, tags, dataset, en, javap=None):
     fields = ('stats', 'effects', 'requirements', 'setBonuses')
     wanted = {id for id in catalogue if not any(tooltips.get(id, {}).get(field) for field in fields)}
+    wanted.update(item for item in catalogue if re.fullmatch(r'paladins:\w+_kite_shield', item))
     result = defaultdict(dict)
     valoria_constructor_details(javap, archives, wanted, en, result)
 
