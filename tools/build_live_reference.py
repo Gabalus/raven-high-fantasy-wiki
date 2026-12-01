@@ -9,6 +9,7 @@ from zipfile import ZipFile
 from PIL import Image
 from item_use_details import equipment_facts
 from item_exact_details import add_exact_details, registered_durabilities
+from item_review_details import add_review_details
 from read_pack_reference import extract_recipes, configured_tooltips, read_data, pack_order
 from build_wiki_data import ROOT, COLUMNS, SPRITE_SIZE, COLOR, display, item_icon, read_assets, translated, write_data, SAMPLE_ITEMS
 
@@ -255,6 +256,7 @@ def main():
             print(f'Added source-backed item details to {len(filled)} of {len(sparse)} sparse cards.')
             if sparse - filled:
                 print('Remaining:', ' '.join(sorted(sparse - filled)))
+        add_review_details(tooltips, catalogue)
     write_data('tooltip-data.js','ravenTooltips',tooltips)
     if not args.tooltips_only:
         dataset['recipeCount'] = len(recipe_rows)

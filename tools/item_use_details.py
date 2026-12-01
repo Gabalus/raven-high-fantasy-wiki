@@ -227,7 +227,7 @@ def documented_item_details(wanted, en, result):
         'iceandfire:dread_queen_staff': 'Staff of the Dreaded Queen from Ice and Fire.',
         'iceandfire:fishing_spear': 'Fishing spear from Ice and Fire.',
         'iceandfire:lich_staff': 'Dread Lich Staff from Ice and Fire.',
-        'iceandfire:tide_trident_inventory': en.get('item.iceandfire.tide_trident.desc_1', 'Thrown trident.'),
+        'iceandfire:tide_trident_inventory': 'Inventory model entry. See the Tide Trident for thrown-weapon stats.',
         'immersive_portals:portal_wand': 'Use to place and configure an Immersive Portals portal.',
         'irons_spellbooks:dev_staff': 'Development staff model from Iron’s Spells ’n Spellbooks.',
         'irons_spellbooks:spell_book': 'Spellbook. The available spells depend on the stack’s inscriptions.',

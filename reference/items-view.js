@@ -33,10 +33,10 @@
     }
     const labels = element('div', undefined, 'item-labels');
     const title = element('h3', item.name);
-    const label = element('span', item.kind || item.category, 'item-type');
-    labels.append(title, label);
+    const type = tooltip?.craftingComponent ? 'Crafting component' : item.kind || item.category;
+    labels.append(title, element('span', type, 'item-type'));
     if (tooltip?.badges?.length) {
-      const badges = [...new Set(tooltip.badges)].filter(badge => badge.toLowerCase() !== (item.kind || item.category).toLowerCase());
+      const badges = [...new Set(tooltip.badges)].filter(badge => badge.toLowerCase() !== type.toLowerCase());
       for (const badge of badges.slice(0, 3)) labels.append(element('span', badge, 'item-type item-runtime-badge'));
     }
     heading.append(frame, labels);
@@ -93,7 +93,8 @@
     const terms = query.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
     const results = data.filter(row => {
       const tooltip = tooltips[row.id];
-      const details = [tooltip?.effects, tooltip?.requirements, tooltip?.setBonuses].flat().filter(Boolean);
+      const details = [tooltip?.effects, tooltip?.requirements, tooltip?.setBonuses, tooltip?.native].flat().filter(Boolean);
+      if (tooltip?.craftingComponent) details.push('Crafting component');
       const text = `${row.name} ${row.ru} ${row.id} ${row.sections.flat().join(' ')} ${details.join(' ')}`.toLocaleLowerCase();
       return (!category.value || row.category === category.value) && terms.every(term => text.includes(term));
     });
