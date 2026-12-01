@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find Raven High Fantasy equipment, game icons, and base tooltip details.">
+<meta name="theme-color" content="#11121b">
+<title>Item catalog · Raven High Fantasy Wiki</title>
+<link rel="stylesheet" href="../style.css">
+<script defer src="../search-index.js"></script>
+<script defer src="../wiki.js"></script>
+<script defer src="../reference/item-data.js"></script>
+<script defer src="../reference/items-view.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+<a class="brand" href="../index.html"><span class="crest" aria-hidden="true"><b>R</b></span><span class="brand-name">Raven High Fantasy</span></a>
+<div class="header-actions">
+<button type="button" class="search-trigger" aria-label="Search wiki"><span class="mag" aria-hidden="true">⌕</span><span>Search wiki</span><kbd>Ctrl K</kbd></button>
+<a class="locale" href="../ru/start.html" aria-label="Read in Russian">RU</a>
+<button type="button" class="menu-toggle" aria-controls="sidebar" aria-expanded="false">Menu</button>
+</div>
+</header>
+<div class="shell">
+<aside class="sidebar" id="sidebar"><nav aria-label="Wiki pages"><a class="side-link" href="../index.html"><span class="side-icon" aria-hidden="true">⌂</span>Wiki home</a><p class="nav-heading">Player guides</p><a class="side-link" href="../getting-started.html"><span class="side-icon" aria-hidden="true">✧</span>Getting started</a><a class="side-link" href="../progression.html"><span class="side-icon" aria-hidden="true">◇</span>Progression</a><a class="side-link" href="../weapons.html"><span class="side-icon" aria-hidden="true">⚔</span>Weapons</a><a class="side-link" href="../tools.html"><span class="side-icon" aria-hidden="true">⛏</span>Tools &amp; supplies</a><a class="side-link" href="../armor.html"><span class="side-icon" aria-hidden="true">⬟</span>Armor &amp; upgrades</a><a class="side-link" href="../curios.html"><span class="side-icon" aria-hidden="true">◉</span>Curios &amp; artifacts</a><a class="side-link" href="../magic.html"><span class="side-icon" aria-hidden="true">✦</span>Magic &amp; spellcasting</a><a class="side-link" href="../combat.html"><span class="side-icon" aria-hidden="true">⟡</span>Combat &amp; runes</a><a class="side-link" href="../exploration.html"><span class="side-icon" aria-hidden="true">◈</span>Exploration &amp; quests</a><a class="side-link" href="../server.html"><span class="side-icon" aria-hidden="true">▤</span>Server guide</a><p class="nav-heading">Reference</p><a class="side-link" href="../reference/items.html" aria-current="page"><span class="side-icon" aria-hidden="true">◆</span>Item catalog</a><a class="side-link" href="../changelog.html"><span class="side-icon" aria-hidden="true">▤</span>Changelog</a><a class="side-link" href="../reference/classes-and-schools.html"><span class="side-icon" aria-hidden="true">♜</span>Classes &amp; schools</a><a class="side-link" href="../reference/spell-studies.html"><span class="side-icon" aria-hidden="true">✦</span>Spell Studies</a><a class="side-link" href="../reference/atlas-tree.html"><span class="side-icon" aria-hidden="true">◇</span>Atlas nodes</a><a class="side-link" href="../reference/weapon-skills.html"><span class="side-icon" aria-hidden="true">⚔</span>Weapon skill lookup</a><a class="side-link" href="../reference/mods.html"><span class="side-icon" aria-hidden="true">▤</span>Mod inventory</a><a class="side-link" href="../sources.html"><span class="side-icon" aria-hidden="true">☷</span>Sources &amp; coverage</a><p class="nav-heading">Русский</p><a class="side-link" href="../ru/start.html"><span class="side-icon" aria-hidden="true">✧</span>Краткое руководство</a><a class="side-link" href="../ru/progression.html"><span class="side-icon" aria-hidden="true">◇</span>Прогрессия</a><a class="side-link" href="../ru/equipment.html"><span class="side-icon" aria-hidden="true">⬟</span>Экипировка</a><a class="side-link" href="../reference/spell-studies-ru.html"><span class="side-icon" aria-hidden="true">✦</span>Изучение заклинаний</a></nav></aside>
+<main class="content" id="main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Wiki</a><span aria-hidden="true">/</span><span>Reference</span></nav>
+<header class="article-head"><h1>Item catalog</h1></header>
+<div class="reading item-reading"><article class="article" data-item-browser>
+<p>Look up equipment by name, item ID, or weapon skill. The cards use item textures from the installed pack. Search accepts English and Russian item names.</p>
+<p>Cards show documented base information, including configured weapon skills and recipes where available. Hover the exact stack in JEI or your inventory for its live affixes, sockets, enchantments, and stat requirements.</p>
+<div class="item-browser-controls">
+<label for="item-query">Find an item<input type="search" id="item-query" placeholder="Name, skill, or item ID"></label>
+<label for="item-category">Category<select id="item-category"><option value="">All</option><option>Weapons</option><option>Armor</option><option>Tools</option><option>Curios</option><option>Magic</option><option>Supplies</option></select></label>
+</div>
+<div id="item-results" class="item-board"></div>
+<nav class="item-pager" aria-label="Item catalog pages"><p id="item-count" aria-live="polite"></p><button id="item-prev" type="button">Previous</button><button id="item-next" type="button">Next</button></nav>
+<noscript><p>JavaScript is required to search and display the item catalog.</p></noscript>
+</article></div>
+<footer class="footer"><span>Raven High Fantasy · Player wiki</span><a href="../sources.html">Sources &amp; coverage</a></footer>
+</main>
+</div>
+<dialog id="wiki-search" aria-label="Search the wiki">
+<div class="dialog-head"><input type="search" id="query" aria-label="Search query" placeholder="Search the wiki…" autocomplete="off"><button type="button" class="dialog-close" aria-label="Close search">Esc</button></div>
+<div class="search-results" id="results" aria-live="polite"></div>
+</dialog>
+</body>
+</html>
