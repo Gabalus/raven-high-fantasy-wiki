@@ -7,8 +7,8 @@ import re
 from zipfile import ZipFile
 
 from PIL import Image
-from read_pack_reference import extract_recipes, configured_tooltips
-from build_wiki_data import ROOT, COLUMNS, SPRITE_SIZE, COLOR, display, item_icon, read_assets, translated, write_data
+from read_pack_reference import extract_recipes, configured_tooltips, read_data
+from build_wiki_data import ROOT, COLUMNS, SPRITE_SIZE, COLOR, display, item_icon, read_assets, translated, write_data, SAMPLE_ITEMS
 
 
 STATIONS = {
@@ -173,15 +173,51 @@ def build_recipe_atlas(ids, catalogue, assets):
     return article_items
 
 
+def add_relic_catalogue_items(catalogue, assets):
+    models, textures, langs = assets
+    en, ru = langs['en_us'], langs['ru_ru']
+    additions = []
+    for key, name in en.items():
+        match = re.fullmatch(r'item\.(relics_rpgs|more_relics)\.([a-z0-9_]+)', key)
+        if not match:
+            continue
+        id = ':'.join(match.groups())
+        if id in catalogue:
+            continue
+        sprite = item_icon(models, textures, id)
+        if sprite is not None:
+            additions.append((id, name, sprite))
+    if not additions:
+        return
+    atlas_path = ROOT / 'assets/item-sprites.png'
+    first = max(record['icon'] for record in catalogue.values()) + 1
+    height = ((first + len(additions) + COLUMNS - 1) // COLUMNS) * SPRITE_SIZE
+    atlas = Image.new('RGBA', (COLUMNS * SPRITE_SIZE, height))
+    with Image.open(atlas_path) as previous:
+        atlas.paste(previous, (0, 0))
+    for n, (id, name, sprite) in enumerate(additions, first):
+        atlas.paste(sprite, ((n % COLUMNS) * SPRITE_SIZE, (n // COLUMNS) * SPRITE_SIZE))
+        catalogue[id] = dict(id=id, name=name, ru=translated(ru, 'item', id), category='Curios',
+                             kind='Relic', icon=n, sections=[])
+    atlas.save(atlas_path, optimize=True)
+    rows = sorted(catalogue.values(), key=lambda row: (row['id'] not in SAMPLE_ITEMS, row['name'].casefold(), row['id']))
+    write_data('item-data.js', 'ravenItems', rows)
+    print(f'Added {len(additions)} relics to the catalog.')
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--capture',type=Path)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--capture', type=Path)
+    mode.add_argument('--tooltips-only', action='store_true')
     parser.add_argument('game',type=Path)
     parser.add_argument('vanilla',type=Path)
     args=parser.parse_args()
     catalog_text=(ROOT/'reference/item-data.js').read_text(encoding='utf-8-sig')
     catalogue={row['id']:row for row in json.loads(catalog_text.split(' = ',1)[1].strip().rstrip(';'))}
-    if args.capture:
+    if args.tooltips_only:
+        dataset = json.loads((ROOT/'reference/crafting-data.json').read_text(encoding='utf-8'))
+    elif args.capture:
         recipe_rows = jsonl(args.capture/'recipes.jsonl')
         tooltip_rows = jsonl(args.capture/'tooltips.jsonl')
         expected = int((args.capture/'recipe-count.txt').read_text())
@@ -189,22 +225,29 @@ def main():
             raise ValueError('The runtime export is incomplete.')
     else:
         recipe_rows = list(extract_recipes(args.game, args.vanilla))
-    dataset, used=collect_recipes(recipe_rows)
+    if not args.tooltips_only:
+        dataset, used = collect_recipes(recipe_rows)
     count={}
     for record in dataset['recipes']:
         count[record[1]]=count.get(record[1],0)+1
     with ExitStack() as stack:
         archives=[stack.enter_context(ZipFile(p)) for p in (args.vanilla,*sorted((args.game/'mods').glob('*.jar')))]
         assets = read_assets(archives)
-        dataset['items']=build_recipe_atlas(used | set(catalogue), catalogue, assets)
+        if not args.capture:
+            add_relic_catalogue_items(catalogue, assets)
+        if not args.tooltips_only:
+            dataset['items'] = build_recipe_atlas(used | set(catalogue), catalogue, assets)
         if args.capture:
             tooltips=collect_tooltips(tooltip_rows,count)
         else:
-            tooltips=configured_tooltips(args.game, catalogue, assets[2]['en_us'], count)
-    dataset['recipeCount'] = len(recipe_rows)
+            _, tags, mods = read_data(args.game, args.vanilla)
+            tooltips = configured_tooltips(args.game, catalogue, assets[2]['en_us'], count, archives, tags, mods)
     write_data('tooltip-data.js','ravenTooltips',tooltips)
-    (ROOT/'reference/crafting-data.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8',newline='\n')
-    print(len(tooltips),'catalog entries;',len(recipe_rows),'recipe definitions;',len(dataset['items']),'recipe and catalogue item references.')
+    if not args.tooltips_only:
+        dataset['recipeCount'] = len(recipe_rows)
+        (ROOT/'reference/crafting-data.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8',newline='\n')
+    fields = ('stats', 'effects', 'requirements', 'setBonuses')
+    print(sum(any(t.get(key) for key in fields) for t in tooltips.values()), 'catalog items with tooltip details.')
 
 
 if __name__=='__main__':

@@ -24,7 +24,7 @@ SAMPLE_ITEMS = {
     'irons_spellbooks:scroll': ('Magic', 'Spell scroll', [('Use', 'Cast the specific scroll directly or inscribe an eligible spell into a book. Its school and level depend on the stack.')]),
     'minecraft:iron_sword': ('Weapons', 'Iron sword', []),
     'minecraft:shield': ('Armor', 'Off-hand defense', [('Block', 'Hold use and face the incoming attack. Leave your off hand free for the shield.')]),
-    'minecraft:iron_chestplate': ('Armor', 'Chest armor', [('Defense', 'Use JEI to check this pack’s equip requirements before committing iron to a full set.')]),
+    'minecraft:iron_chestplate': ('Armor', 'Chest armor', [('Defense', 'Wear it in the chest armor slot.')]),
     'minecraft:iron_pickaxe': ('Tools', 'Mining tool', [('Use', 'Carry a repairable pickaxe and check the block’s harvest requirement before mining it.')]),
     'minecraft:spyglass': ('Tools', 'Scouting tool', [('Use', 'Scan distant structures before approaching. Use chapter clues and tracking items to confirm the target.')]),
     'celestial_artifacts:fang_necklace': ('Curios', 'Necklace', [('When equipped', 'Grants attack speed. Read the equipped tooltip for the exact value in your build.')]),
@@ -190,6 +190,8 @@ def build_items(models, textures, langs, recipes):
     for item in sorted(set(names) | set(skills) | set(SAMPLE_ITEMS)):
         ns, key = item.split(':')
         category = SAMPLE_ITEMS.get(item, ('', '', []))[0]
+        if not category and ns in ('relics_rpgs', 'more_relics'):
+            category = 'Curios'
         if not category:
             category = 'Weapons' if item in skills else next((kind for kind, pattern in CATEGORY.items()
                                                               if re.search(pattern, key)), '')

@@ -41,7 +41,7 @@
     }
     heading.append(frame, labels);
     card.append(heading);
-    for (const [caption, key] of [['Stats', 'stats'], ['Requirements', 'requirements'], ['Effects and abilities', 'effects'], ['Item details', 'native']]) {
+    for (const [caption, key] of [['Stats', 'stats'], ['Requirements', 'requirements'], ['Effects and abilities', 'effects'], ['Set bonuses', 'setBonuses'], ['Item details', 'native']]) {
       if (tooltip?.[key]?.length) card.append(tooltipSection(caption, tooltip[key]));
     }
     if (tooltip?.expanded?.length) {
@@ -53,6 +53,8 @@
     }
     for (const [label, body] of item.sections) {
       if (label === 'Base recipe' && tooltip?.recipes) continue;
+      if (label === 'Defense' && tooltip?.stats?.length) continue;
+      if (label === 'When equipped' && (tooltip?.stats?.length || tooltip?.effects?.length)) continue;
       if (tooltip?.effects?.length && ['Seraph’s Draw', 'Release timing'].includes(label)) continue;
       const section = element('div', undefined, 'item-tooltip-section');
       section.append(element('h4', label), element('p', body));
@@ -90,7 +92,9 @@
   function render() {
     const terms = query.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
     const results = data.filter(row => {
-      const text = `${row.name} ${row.ru} ${row.id} ${row.sections.flat().join(' ')} ${(tooltips[row.id]?.effects || []).join(' ')}`.toLocaleLowerCase();
+      const tooltip = tooltips[row.id];
+      const details = [tooltip?.effects, tooltip?.requirements, tooltip?.setBonuses].flat().filter(Boolean);
+      const text = `${row.name} ${row.ru} ${row.id} ${row.sections.flat().join(' ')} ${details.join(' ')}`.toLocaleLowerCase();
       return (!category.value || row.category === category.value) && terms.every(term => text.includes(term));
     });
     page = Math.min(page, Math.max(0, Math.ceil(results.length / pageSize) - 1));

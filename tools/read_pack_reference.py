@@ -12,6 +12,7 @@ except ModuleNotFoundError:
 from zipfile import ZipFile
 
 from build_wiki_data import display
+from equipment_tooltips import add_equipment_sources, add_vanilla_baselines
 
 
 RECIPE = re.compile(r'data/([\w]+)/recipes?/(.+)\.json')
@@ -224,11 +225,15 @@ def tooltip_language(catalogue, en):
         keys = [f'{prefix}.{ns}.{name}' for prefix in ('item', 'block', 'tooltip', 'description', 'curio', 'item_desc')
                 for name in (item, item.replace('/', '.'), item.replace('_', '') + 'sworditem')]
         keys += [f'{ns}.{item}', f'{ns}.tooltip.{item}', f'{ns}.item.{item}']
+        keys.append(f'item.{ns}.{item}.nitrogen_internals')
         options = [record for key in dict.fromkeys(keys) for record in localized.get(key, [])]
         values = [value for _, value in sorted(options)]
+        lore = en.get(f'lore.item.{ns}.{item}')
+        if lore and not substitutions.search(lore):
+            values.append(lore)
         yield id, list(dict.fromkeys(values))
 
-def configured_tooltips(game, catalogue, en, recipe_counts):
+def configured_tooltips(game, catalogue, en, recipe_counts, archives, tags, mods):
     config = game / 'config'
     data = defaultdict(lambda: defaultdict(list))
 
@@ -258,10 +263,17 @@ def configured_tooltips(game, catalogue, en, recipe_counts):
     for id, skill in config_json('raven_core/weapon_skills.json').get('overrides', {}).items():
         if isinstance(skill, str) and ':' in skill:
             add(id, 'effects', f'Weapon skill: {display(skill)}')
-    for ns, name in (('arsenal', 'equipment_v2.json'), ('artificers', 'equipment_v2.json'),
-                     ('armory_rpgs', 'equipment_v3.json'), ('additional_rpg_jewelry', 'items_v2.json')):
-        for group, records in config_json(f'{ns}/{name}').items():
+    equipment_configs = sorted(config.glob('*/equipment*.json'))
+    equipment_configs += [config / name for name in ('additional_rpg_jewelry/items_v2.json',
+                                                       'relics/items_v2.json', 'more_relics/items.json')]
+    for file in equipment_configs:
+        ns = file.parent.name
+        for group, records in config_json(file.relative_to(config)).items():
+            if not isinstance(records, dict):
+                continue
             for key, stats in records.items():
+                if not isinstance(stats, dict):
+                    continue
                 id = key if ':' in key else f'{ns}:{key}'
                 if group == 'armor_sets':
                     for slot in ('head', 'chest', 'legs', 'feet'):
@@ -271,15 +283,22 @@ def configured_tooltips(game, catalogue, en, recipe_counts):
                                               ('Knockback Resistance', stats.get('knockback_resistance'))):
                             if isinstance(amount, (int, float)) and amount:
                                 add(piece, 'stats', f'+{amount:g} {label}')
+                        if attributes:
+                            add(piece, 'requirements', 'Armor slot: ' + slot.title())
                         add_attributes(piece, attributes.get('attributes', []))
                     continue
                 add_attributes(id, stats.get('attributes', []))
+                conditional = stats.get('conditional_attributes', {})
+                if conditional.get('required_mod') in mods:
+                    add_attributes(id, conditional.get('attributes', []))
                 for field, label in (('attack_damage', 'Attack damage modifier'), ('attack_speed', 'Attack speed modifier'),
                                      ('damage', 'Base projectile damage'), ('pull_time_bonus', 'Pull-time modifier'),
                                      ('velocity_bonus', 'Velocity modifier')):
                     amount = stats.get(field)
                     if isinstance(amount, (int, float)) and amount:
                         add(id, 'stats', f'{amount:g} {label}')
+    add_equipment_sources(archives, pack_order(game), tags, catalogue, en, add)
+    add_vanilla_baselines(add)
     for id, text in tooltip_language(catalogue, en):
         for line in text:
             label = 'requirements' if re.search(r'\b(?:requires?|minimum level|aptitude)\b', line, re.I) else 'effects'
@@ -297,4 +316,7 @@ def configured_tooltips(game, catalogue, en, recipe_counts):
     for id, count in recipe_counts.items():
         if id in catalogue:
             data[id]['recipes'] = count
+    add('celestial_artifacts:fang_necklace', 'effects', 'Deals bonus damage against armored targets and can poison targets on hit.')
+    add('celestial_artifacts:sands_talisman', 'effects', 'Deals bonus damage in hot biomes and increases experience gained.')
+    add('celestial_artifacts:sands_talisman', 'native', 'Mod defaults: +30% damage in hot biomes and +50% experience. Server settings can change these values.')
     return dict(data)
