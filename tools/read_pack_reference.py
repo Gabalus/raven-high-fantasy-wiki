@@ -233,7 +233,7 @@ def tooltip_language(catalogue, en):
             values.append(lore)
         yield id, list(dict.fromkeys(values))
 
-def configured_tooltips(game, catalogue, en, recipe_counts, archives, tags, mods):
+def configured_tooltips(game, catalogue, en, recipe_counts, archives, tags, mods, *, server_celestial=None):
     config = game / 'config'
     data = defaultdict(lambda: defaultdict(list))
 
@@ -318,5 +318,18 @@ def configured_tooltips(game, catalogue, en, recipe_counts, archives, tags, mods
             data[id]['recipes'] = count
     add('celestial_artifacts:fang_necklace', 'effects', 'Deals bonus damage against armored targets and can poison targets on hit.')
     add('celestial_artifacts:sands_talisman', 'effects', 'Deals bonus damage in hot biomes and increases experience gained.')
-    add('celestial_artifacts:sands_talisman', 'native', 'Mod defaults: +30% damage in hot biomes and +50% experience. Server settings can change these values.')
+    if server_celestial:
+        celestial = tomllib.loads(server_celestial.read_text(encoding='utf-8-sig'))
+        charm, necklace = celestial['charm'], celestial['necklace']
+        add('celestial_artifacts:sands_talisman', 'stats',
+            f'+{charm["sandsTalismanDamageBonus"] * 100:g}% damage in hot biomes')
+        add('celestial_artifacts:sands_talisman', 'stats', f'+{charm["sandsTalismanExpBonus"] * 100:g}% experience')
+        add('celestial_artifacts:fang_necklace', 'stats', f'+{necklace["fangNecklaceDamageBonus"] * 100:g}% damage against armored targets')
+        add('celestial_artifacts:fang_necklace', 'effects',
+            f'{necklace["fangNecklacePoisonChance"] * 100:g}% chance on hit to apply poison for {necklace["fangNecklacePoisonDuration"]:g}s.')
+        add('celestial_artifacts:treasure_hunter_necklace', 'effects',
+            f'{necklace["treasureHunterNecklaceChance"] * 100:g}% chance while fishing in eligible biomes to catch structure loot. '
+            f'Cooldown {necklace["treasureHunterNecklaceCoolDown"] / 20:g}s.')
+    else:
+        add('celestial_artifacts:sands_talisman', 'native', 'Mod defaults: +30% damage in hot biomes and +50% experience.')
     return dict(data)

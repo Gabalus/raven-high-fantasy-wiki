@@ -41,7 +41,7 @@
     }
     heading.append(frame, labels);
     card.append(heading);
-    for (const [caption, key] of [['Stats', 'stats'], ['Requirements', 'requirements'], ['Effects and abilities', 'effects'], ['Set bonuses', 'setBonuses'], ['Item details', 'native']]) {
+    for (const [caption, key] of [['Stats', 'stats'], ['Requirements', 'requirements'], ['Effects and abilities', 'effects'], ['Set bonuses', 'setBonuses'], ['Item details', 'native'], ['How to get it', 'obtain']]) {
       if (tooltip?.[key]?.length) card.append(tooltipSection(caption, tooltip[key]));
     }
     if (tooltip?.expanded?.length) {
